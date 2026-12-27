@@ -36,7 +36,7 @@ flowchart TB
     B1["Integrated geographic reasoning"] -.-> B
     C1["Computational geographic modeling"] -.-> C
     D1["GIS · spatial computation · location intelligence"] -.-> D
-    E1["Artificial Learning + Location Intelligence + governed reasoning"] -.-> E
+    E1["Administrative Learning + Location Intelligence + governed reasoning"] -.-> E
 ```
 
 ---
