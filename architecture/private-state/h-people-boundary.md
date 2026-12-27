@@ -8,7 +8,7 @@
 
 ![Tiers](https://img.shields.io/badge/TIERS-SECRET_PRIVATE_PUBLIC-7c3aed?style=for-the-badge)
 ![Private Memory](https://img.shields.io/badge/PRIVATE_MEMORY-PERMISSION_REQUIRED-0ea5e9?style=for-the-badge)
-![Geometry](https://img.shields.io/badge/GEOMETRY-AWAITING_CHECK-f59e0b?style=for-the-badge)
+![Geometry](https://img.shields.io/badge/GEOMETRY-PROVEN_AS_A_DESIGN-22c55e?style=for-the-badge)
 ![System Proven](https://img.shields.io/badge/SYSTEM_PROVEN-NO-64748b?style=for-the-badge)
 
 <br>
@@ -172,13 +172,13 @@ flowchart LR
 
 ---
 
-# 📐 The proposed geometry
+# 📐 The proven geometry
 
-The mathematics near H_people includes two proven rules, one proposal, and a practical safeguard. Lean shows ordinary chat gives no authority to disclose SECRET information. It also shows H_people is outside the modeled packet. A proposal gives each person a separate 384-dimensional space. In this picture, two people's memories never overlap.
+The mathematics of H_people gives each person a separate space, a protected memory, and a controlled way to read it. Every person has 384 dimensions of their own. Two people's memories stand at right angles, so they never overlap. Saving a memory changes only its owner's part. Forgetting empties one person's part and leaves everyone else's alone.
 
-The proposal awaits its first full check in Lean. The running system uses governed records, so its protection does not depend on the proposal. Proven rules, an open proposal, and a practical safeguard should not be confused.
+Reading requires the owner, along with permission still in force. Lean accepts all 27 theorems about this design, while the running system stores memories as governed records. Separate space, protected memory, and controlled reading describe the proven design.
 
-[Location privacy](kyc-location-conversational-context.md) · [Fail-closed guide](../fail-closed-semantics.md) · [R2 theorem registry](../../formal-verification/conversational-admission/theorem-registry.md) · [R3 theorem registry](../../formal-verification/hilbert-jcp-separation/theorem-registry.md)
+[H_people proof](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/tree/main/source/r0222-h-people) · [Location privacy](kyc-location-conversational-context.md) · [Fail-closed guide](../fail-closed-semantics.md) · [R2 theorem registry](../../formal-verification/conversational-admission/theorem-registry.md) · [R3 theorem registry](../../formal-verification/hilbert-jcp-separation/theorem-registry.md)
 
 ---
 

@@ -58,7 +58,7 @@ Names such as H_state, H_t, and H_time still need clear meanings. Similar names 
 |---|---|
 | H_geo | Static form qualified · outside the packet |
 | H_p | Separate civic service · outside the packet |
-| H_people | Governed records · geometry awaiting a check |
+| H_people | Governed records · geometry [proven as a design](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/tree/main/source/r0222-h-people) |
 | H_App | Static relation with H_geo in the R3 model |
 | H_commons | Older research needs a fresh review |
 | H_civic, H_state, H_t, H_time | Meaning needs review |

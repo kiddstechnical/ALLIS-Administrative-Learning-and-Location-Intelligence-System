@@ -51,7 +51,7 @@ flowchart BT
 
 The claims about R0222 rest on matching files, passing questions, and checked proofs. All 607 program files match the approved release. The match does not prove the code correct. Three acceptance questions pass. Three questions cannot measure every possible answer.
 
-Lean accepts 667 stated theorems, and a GitHub computer rebuilds them. The owner holds both approval roles, so the release has no independent review. Files, questions, and proofs support the release within clear edges.
+Lean accepts 694 stated theorems, and a GitHub computer rebuilds them. The owner holds both approval roles, so the release has no independent review. Files, questions, and proofs support the release within clear edges.
 
 | ID | Claim | Status |
 |---|---|---|
@@ -59,8 +59,9 @@ Lean accepts 667 stated theorems, and a GitHub computer rebuilds them. The owner
 | `REL-002` | All 607 installed program files match the approved release | `OBSERVED` |
 | `REL-003` | Three acceptance questions pass, including one about private memory | `DEMONSTRATED` |
 | `REL-004` | Twenty-one models contribute to each ordinary answer | `DEMONSTRATED` |
-| `REL-005` | Lean accepts 667 distinct stated theorems | `MACHINE_CHECKED` |
-| `REL-006` | A GitHub computer rebuilds all 111 proof files with the same results | `MACHINE_CHECKED` |
+| `REL-005` | Lean accepts 694 distinct stated theorems | `MACHINE_CHECKED` |
+| `REL-006` | A GitHub computer rebuilds all 112 proof files with the same results | `MACHINE_CHECKED` |
+| `REL-007` | In the H_people design, two people's memories never overlap | `MACHINE_CHECKED` |
 
 [Activation record](../acceptance/closeout/r0222-production-activation.md) · [Lean companion](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean)
 

@@ -7,7 +7,7 @@
 <br>
 
 ![Allis](https://img.shields.io/badge/ALLIS-LIVE_ON_LOCAL_COMPUTER-22c55e?style=for-the-badge)
-![Lean](https://img.shields.io/badge/LEAN-667_STATED_THEOREMS-7c3aed?style=for-the-badge)
+![Lean](https://img.shields.io/badge/LEAN-694_STATED_THEOREMS-7c3aed?style=for-the-badge)
 ![Rebuild](https://img.shields.io/badge/REBUILD-PASS_ON_GITHUB-22c55e?style=for-the-badge)
 ![Dgm](https://img.shields.io/badge/DGM-HALTED-f59e0b?style=for-the-badge)
 ![System Proven](https://img.shields.io/badge/SYSTEM_PROVEN-NO-64748b?style=for-the-badge)
@@ -199,7 +199,7 @@ flowchart BT
 
 # 🟪 Mathematical evidence
 
-The mathematics behind ALLIS is checked, public, and limited. Lean, a program for checking proofs, accepts all 667 distinct stated theorems. A GitHub computer rebuilds the complete set with the same results. The original files are available in a public repository. The [public run](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/actions/runs/52038667578) lets any reader see the outcome.
+The mathematics behind ALLIS is checked, public, and limited. Lean, a program for checking proofs, accepts all 694 distinct stated theorems. A GitHub computer rebuilds the complete set with the same results. The original files are available in a public repository. The [public run](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/actions/runs/52047642270) lets any reader see the outcome.
 
 The theorems describe rules under stated assumptions. They do not promise a correct answer every time, and an independent review remains open. Checked, public, and limited describes the mathematics fairly.
 
@@ -209,7 +209,8 @@ The theorems describe rules under stated assumptions. They do not promise a corr
 | **R2 · Conversational admission** | Can a browser choose its own identity? | [Six principal results](formal-verification/conversational-admission/theorem-registry.md) |
 | **R3 · Hilbert separation** | Can static map data enter live conversation on its own? | [Fourteen principal results](formal-verification/hilbert-jcp-separation/theorem-registry.md) |
 | **H384 · Common carrier** | What shared space do the vectors live in? | [Twelve results](formal-verification/h384/theorem-registry.md) |
-| **Complete project** | Where is each theorem? | [Inventory of 667](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/blob/main/theorems/december-inventory.md) |
+| **H_people · Separate memories** | Can one person's memory overlap another's? | [Twenty-seven results](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/tree/main/source/r0222-h-people) |
+| **Complete project** | Where is each theorem? | [Inventory of 694](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/blob/main/theorems/december-inventory.md) |
 
 ---
 
@@ -230,7 +231,7 @@ flowchart TB
     R3["🟪 Lean R3<br/>Hilbert/JCP separation"]:::lean
 
     FE["🟢 Release R0222<br/>December program files"]:::runtime
-    GW["🧮 Lean project<br/>667 stated theorems"]:::runtime
+    GW["🧮 Lean project<br/>694 stated theorems"]:::runtime
 
     P["🌐 Step 17<br/>publication reference set"]:::pub
 
@@ -277,7 +278,7 @@ Partners bring knowledge, equipment, and care. ALLIS, Ms. Allis, and MountainSha
 | Automatic restart after a power loss | Not available |
 | DGM | Halted |
 | Live H_geo in conversation | Not active |
-| Proposed H_people geometry | Awaiting its first full check |
+| H_people geometry in the running system | Not used · the design is proven in Lean |
 | Automated web research | Planned |
 | Independent human review | Open |
 

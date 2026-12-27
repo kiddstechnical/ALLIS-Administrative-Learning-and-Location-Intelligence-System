@@ -7,7 +7,7 @@
 <br>
 
 ![R0222](https://img.shields.io/badge/R0222-LIVE-22c55e?style=for-the-badge)
-![Lean](https://img.shields.io/badge/LEAN-667_PASS-7c3aed?style=for-the-badge)
+![Lean](https://img.shields.io/badge/LEAN-694_PASS-7c3aed?style=for-the-badge)
 ![Dgm](https://img.shields.io/badge/DGM-HALTED-f59e0b?style=for-the-badge)
 ![System Proven](https://img.shields.io/badge/SYSTEM_PROVEN-NO-64748b?style=for-the-badge)
 
@@ -21,7 +21,7 @@
 
 # 🧩 One picture from many records
 
-The current system joins a running release, a mathematical record, and a set of older studies. Release R0222 is the system in operation. It holds 607 program files, 21 models, and nine running parts. Lean supports its rules with 667 stated theorems. Each theorem covers its own assumptions.
+The current system joins a running release, a mathematical record, and a set of older studies. Release R0222 is the system in operation. It holds 607 program files, 21 models, and nine running parts. Lean supports its rules with 694 stated theorems. Each theorem covers its own assumptions.
 
 Older studies explain where many of the rules began. DGM and Step 17 keep their own dates and limits. Release, mathematics, and older studies form one picture from many records.
 
@@ -30,7 +30,7 @@ Older studies explain where many of the rules began. DGM and Step 17 keep their 
 | Running release | R0222 | Live locally |
 | Program files | 607 | All match |
 | Models | 21 and one separate writer | In use |
-| Mathematics | 667 stated theorems | Pass |
+| Mathematics | 694 stated theorems | Pass |
 | Private memory | Permission needed for each use | Closed by default |
 | Hilbert domains | H_geo, H_p, H_people | Outside live conversation |
 | DGM | Step 12 model | Halted |

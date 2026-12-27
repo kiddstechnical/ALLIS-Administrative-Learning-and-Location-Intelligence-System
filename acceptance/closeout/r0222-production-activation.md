@@ -71,26 +71,27 @@ flowchart TB
 
 # 🟪 The mathematics
 
-The mathematics of the release covers three sets, passes two checks, and answers one kind of question. The signed release, the full project, and LiveTurn overlap. Together they hold 667 distinct stated theorems. Lean accepts every one of them on the owner's computer. A GitHub computer repeats the check with the same results.
+The mathematics of the release covers four sets, passes two checks, and answers one kind of question. The signed release, the full project, LiveTurn, and H_people each cover a different scope. Together they hold 694 distinct stated theorems. Lean accepts every one of them on the owner's computer. A GitHub computer repeats the check with the same results.
 
-The proofs show whether the written rules follow from their assumptions. File matching answers the separate question of which programs are installed. Three sets, two checks, and one kind of question frame the mathematical record.
+The proofs show whether the written rules follow from their assumptions. File matching answers the separate question of which programs are installed. Four sets, two checks, and one kind of question frame the mathematical record.
 
 | Set | Files | Stated theorems |
 |---|---:|---:|
 | Signed release | 29 | 47 |
 | Full project | 81 | 647 |
 | LiveTurn | 1 | 15 |
-| **Distinct total** |  | **667** |
+| H_people | 1 | 27 |
+| **Distinct total** |  | **694** |
 
 ---
 
 # ⛔ What remains open
 
-The release still has work ahead in daily use, new features, and outside review. It does not restart on its own after the computer restarts. Other people cannot yet reach it online, and private memory lacks a simple permission button. H_geo remains outside live conversation. DGM is halted, and the proposed H_people geometry awaits its first full check.
+The release still has work ahead in daily use, new features, and outside review. It does not restart on its own after the computer restarts. Other people cannot yet reach it online, and private memory lacks a simple permission button. H_geo remains outside live conversation. DGM is halted, and the H_people geometry remains a proven design outside the running system.
 
 No independent person has reviewed the complete set of proofs. The proofs also do not promise a correct answer every time. Daily use, new features, and outside review form the open work.
 
-[Final report](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/blob/main/source/r0222/ALLIS-FINAL-LEAN-REPORT.md) · [Public rebuild](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/actions/runs/52038667578) · [Release fingerprints](../../CURRENT.md#-identities) · [Nonclaims](../../claims/nonclaims-and-residuals.md)
+[Final report](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/blob/main/source/r0222-h-people/ALLIS-FINAL-LEAN-REPORT.md) · [Public rebuild](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/actions/runs/52047642270) · [Release fingerprints](../../CURRENT.md#-identities) · [Nonclaims](../../claims/nonclaims-and-residuals.md)
 
 ---
 

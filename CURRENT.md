@@ -7,7 +7,7 @@
 <br>
 
 ![Allis](https://img.shields.io/badge/ALLIS-LIVE_ON_LOCAL_COMPUTER-22c55e?style=for-the-badge)
-![Lean](https://img.shields.io/badge/LEAN-667_STATED_THEOREMS-7c3aed?style=for-the-badge)
+![Lean](https://img.shields.io/badge/LEAN-694_STATED_THEOREMS-7c3aed?style=for-the-badge)
 ![Rebuild](https://img.shields.io/badge/REBUILD-PASS_ON_GITHUB-22c55e?style=for-the-badge)
 ![Dgm](https://img.shields.io/badge/DGM-HALTED-f59e0b?style=for-the-badge)
 ![System Proven](https://img.shields.io/badge/SYSTEM_PROVEN-NO-64748b?style=for-the-badge)
@@ -24,7 +24,7 @@
 
 The present state of ALLIS rests on a live release, a set of 21 models, and a public mathematical record. Release R0222 runs on a local computer with nine program parts. All 607 installed program files match the approved release. Twenty-one models take part in each ordinary answer. A separate writer joins their work into one reply.
 
-Lean accepts 667 distinct stated theorems about the rules. A label such as PASS covers only the scope named beside it. A live release, 21 working models, and public mathematics describe ALLIS today, while the whole system remains unproven.
+Lean accepts 694 distinct stated theorems about the rules. A label such as PASS covers only the scope named beside it. A live release, 21 working models, and public mathematics describe ALLIS today, while the whole system remains unproven.
 
 | Subject | Present state | Record |
 |---|---|---|
@@ -34,8 +34,8 @@ Lean accepts 667 distinct stated theorems about the rules. A label such as PASS 
 | Models | 21 · 14 on the graphics card · 7 on the processor | [From question to answer](README.md#-from-question-to-answer) |
 | Waiting line | 1 active question · up to 12 waiting | [Activation](acceptance/closeout/r0222-production-activation.md) |
 | Private memory | Closed until a person grants permission | [H_people boundary](architecture/private-state/h-people-boundary.md) |
-| Lean proofs | **PASS** · 667 stated theorems · 0 `sorry` | [Lean companion](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean) |
-| Rebuild on another computer | **PASS** · 111 of 111 files | [Public run](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/actions/runs/52038667578) |
+| Lean proofs | **PASS** · 694 stated theorems · 0 `sorry` | [Lean companion](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean) |
+| Rebuild on another computer | **PASS** · 112 of 112 files | [Public run](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/actions/runs/52047642270) |
 | DGM | **HALTED** | [Step 12 record](acceptance/closeout/dgm-step12-close.md) |
 | Whole-system proof | **NOT CLAIMED** | [Nonclaims](claims/nonclaims-and-residuals.md) |
 
@@ -63,13 +63,13 @@ flowchart LR
 
 Private memory stays safe through a closed door, a separate permission, and clear storage rules. Ordinary conversation does not open private memory. Signing in never counts as permission to read or share SECRET information. A permission names its purpose and closes after its use. A simple button for granting permission is not available yet.
 
-ALLIS stores private memories as records with rules attached. The proposed H_people geometry is a separate idea and awaits its first full check. A closed door, a separate permission, and clear storage rules protect private memory.
+ALLIS stores private memories as records with rules attached. The H_people geometry is a separate design with a completed proof in Lean. A closed door, a separate permission, and clear storage rules protect private memory.
 
 ---
 
 # 🟪 Mathematics
 
-The mathematics of ALLIS offers complete proofs, a public inventory, and clear limits. Lean accepts all 667 stated theorems with no unfinished steps. The project declares no axioms of its own. The [theorem inventory](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/blob/main/theorems/december-inventory.md) names the standard principles behind each result. Each subject also has a registry with plain meanings.
+The mathematics of ALLIS offers complete proofs, a public inventory, and clear limits. Lean accepts all 694 stated theorems with no unfinished steps. The project declares no axioms of its own. The [theorem inventory](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/blob/main/theorems/december-inventory.md) names the standard principles behind each result. Each subject also has a registry with plain meanings.
 
 A proof covers the rule written in Lean and its listed conditions. Matching a rule to a running program takes separate evidence. Complete proofs, an open inventory, and honest limits give the mathematics its value.
 
@@ -92,7 +92,7 @@ The Judge Context Packet, or JCP, carries approved context to the models in four
 |---|---|---|
 | H_geo | No | Static form qualified |
 | H_p | No | Separate civic projection |
-| H_people | No | Governed private records · geometry proposed |
+| H_people | No | Governed private records · geometry proven as a design |
 
 ---
 
@@ -103,7 +103,6 @@ The Judge Context Packet, or JCP, carries approved context to the models in four
 | Automatic restart | Open |
 | Simple permission button for private memory | Open |
 | Online access for other people | Open |
-| H_people geometry check | Open |
 | Live H_geo | Deferred to a later release |
 | Cognition theorem family | Open |
 | Automated web research | Planned |
