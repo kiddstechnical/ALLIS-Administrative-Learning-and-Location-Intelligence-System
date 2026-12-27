@@ -22,6 +22,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+Step 17 preserves a historical governed-publication milestone with a 25-of-25 acceptance matrix and completion of steps zero through seventeen. Its evidence concerns an authorized read-only publication surface and the observed network and graphical interface relationships. Earlier restart and rollback evidence belongs to the publication qualification. The original completion seal and publication identities remain unchanged.
+
+The December release reports local conversational operation rather than public conversational access. Automatic recovery of the December system after restart remains outstanding. The historical publication service does not establish a current public conversation endpoint. These distinctions preserve both the earlier acceptance result and the latest operational limitations.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > Publication Step 17 is **complete**.
 >

@@ -21,6 +21,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The historical qualified baseline manifest identifies distinct source, proof, trust, governance, and publication objects. Their identities remain valid within their recorded evidence scopes. The December host report records agreement across 607 installed program files and the approved release. The complete final signed manifest remains necessary for independent verification of each file identity.
+
+The December production baseline does not reduce the historical objects to one universal commit. DGM remains halted, and live H_geo admission remains deferred. The earlier browser and publication results retain their separate observation periods. The following manifest preserves the earlier qualified identities and their limitations.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > ALLIS does not have one source commit that can serve as the universal current baseline for every technical claim.
 >

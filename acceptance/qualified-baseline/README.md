@@ -19,6 +19,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The qualified baseline collection preserves multiple engineering objects with different evidentiary roles. A source identity, proof identity, publication object, and runtime observation establish different relationships. The December launch adds a separately approved local production release. Its full signed manifest remains necessary for independent identification of every release object.
+
+The earlier baseline descriptions below retain their original qualification periods. Historical DGM results do not establish active DGM execution in December. Historical publication continuity does not establish current public conversational access. The December activation record provides the latest recorded operational status without replacing the earlier object identities.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > This directory does not define one Git commit as the universal ALLIS baseline.
 >

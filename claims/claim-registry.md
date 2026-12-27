@@ -24,6 +24,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The December release supports a recorded local production claim with three successful acceptance questions and nine reported running components. Ordinary synthesis receives contributions from 21 model participants and uses a separate LM Synthesizer. Protected-memory retrieval was demonstrated under limited authorization, and the test consumed its permission. DGM is halted, while live H_geo admission remains deferred.
+
+The final host report records 667 distinct stated theorems, zero uses of sorry, and zero ALLIS-declared axioms. It also records installed-file agreement across 607 program files. These observations do not establish complete implementation refinement, universal answer accuracy, or independent review. The earlier claim identifiers below retain their original evidence scopes, and SYSTEM_PROVEN remains NO.
+
+[Production activation](../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > This registry records **what may be claimed, for what scope, at what validation level, against which qualified object, and with which evidence boundary**.
 >

@@ -21,6 +21,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+This Step 12 closeout preserves the historical authorized-adoption qualification. T12D-A remains machine-checked without a positive production application observation. T12D-B and T12D-C retain their bounded correspondence results, while P12C-09 remains disproven. The original negative result forms part of the accepted mathematical evidence.
+
+DGM is halted in the December production release. Its historical qualifications do not establish active autonomous learning or approved production modification. The exact final disabling mechanism has not been independently inspected during this documentation review. No new DGM execution or theorem promotion accompanies this revision.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > Step 12 is **closed**.
 >

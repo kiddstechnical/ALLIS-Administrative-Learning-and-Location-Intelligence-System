@@ -23,6 +23,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The December R0222 local production activation adds a separate acceptance milestone to the closeout collection. Three acceptance questions passed, followed by a clean test shutdown and an authorized start of the production services. Nine components were reported running, including the supervisor. The final host report records 667 distinct stated theorems checked.
+
+Earlier closeouts remain valid within their individual evidence periods. DGM Step 12 describes bounded authorized-adoption research, while DGM remains halted in the current release. The earlier publication closeout does not establish public access to December conversation. The original records below retain their individual qualifications and limitations.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > This folder contains bounded acceptance closeout records.
 >

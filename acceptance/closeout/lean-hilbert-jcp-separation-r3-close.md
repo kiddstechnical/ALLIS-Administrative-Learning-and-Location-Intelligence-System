@@ -21,6 +21,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The R3 closeout records fourteen principal mathematical checks concerning Hilbert-domain separation and conversational admission. Its final qualification reports zero proof holes and zero final theorem-level axiom dependencies within this result set. The four-field JCP model below belongs to its original source and correspondence record. The adopted H384 carrier does not independently authorize live admission of other mathematical domains.
+
+Live H_geo admission remains deferred in the December release. Protected person-linked memory operates through governed records, while the proposed H_people geometry awaits full host qualification. The final December proof count does not establish complete live Hilbert integration. The original R3 results remain available through the formal verification reading guide.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > This file is the public acceptance/closeout record for the qualified Lean R3 Hilbert/JCP Separation workstream.
 >

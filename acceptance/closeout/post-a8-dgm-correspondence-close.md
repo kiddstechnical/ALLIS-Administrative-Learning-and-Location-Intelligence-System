@@ -22,6 +22,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The post-A8 closeout preserves the later historical correspondence observations for T12D-B and T12D-C. Those observations concern invalid authorization and an empty incoming spool within the qualified source set. The positive application observation required for T12D-A was deliberately not performed. P12C-09 remains a formal disproof of unconditional terminal completion.
+
+DGM is halted in the December release, so this record does not identify an active adoption service. Its earlier source and runtime relationships remain bounded by their observation period. The December host file-identity checks do not independently extend the historical DGM correspondence. No authorized application or new DGM qualification accompanies this documentation revision.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > This is a **successor closeout** for the bounded post-A8 DGM correspondence work.
 >

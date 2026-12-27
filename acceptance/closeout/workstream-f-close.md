@@ -21,6 +21,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+Workstream F preserves the historical closure of five bounded proof obligations under separate close authorization. The qualified source remained unchanged during its recorded closeout. Its original evidence identities and authority-consumption record remain specific to the accepted scope. The December production activation represents a later and distinct engineering milestone.
+
+The final December report includes a wider mathematical inventory and a separate installed-file identity check. Neither result expands Workstream F into a universal correctness statement. Earlier proof obligations retain their original meaning and evidence boundaries. The mathematical companion provides a separate route through later result families.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > Workstream F is **formally closed**.
 >

@@ -21,6 +21,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The R2 closeout records six principal mathematical results concerning authenticated conversational admission. Its final qualification reports zero proof holes and zero final theorem-level axiom dependencies for those six results. The December release reports authenticated local conversation and separately authorized protected-memory retrieval. These operational observations do not replace the original R2 model-to-source evidence.
+
+The December theorem inventory covers a wider collection of mathematical results. Its reported 667 distinct stated theorems cannot be added to the October principal count. The companion repository provides a separate reading path for the mathematical evidence. Independent reproduction requires the original Lean source project and dependency definitions.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > This file is the public acceptance/closeout record for the qualified Lean R2 Conversational Admission workstream.
 >

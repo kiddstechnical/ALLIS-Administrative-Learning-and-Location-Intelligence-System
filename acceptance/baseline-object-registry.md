@@ -21,6 +21,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The December release adds a new production evidence period to the qualified-object registry. Its host report records agreement across 607 installed program files and 32 release proof artifacts. Earlier source, trust, and publication identities remain tied to their original workstreams. The final signed release manifest remains necessary for independent identification of every December object.
+
+The registry below preserves its original object identifiers and evidence relationships. Its earlier browser limitation preceded the October signed-in browser closeout. DGM is halted in the December release, and earlier adoption qualifications do not establish current execution. The December activation record controls the latest operating status.
+
+[Production activation](../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > This registry adds the new qualified R2/R3 objects and their correspondence identities to the composite baseline **without rewriting predecessor identities**.
 >
