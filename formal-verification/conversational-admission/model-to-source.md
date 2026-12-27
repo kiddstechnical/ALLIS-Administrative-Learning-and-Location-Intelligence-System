@@ -21,6 +21,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The R2 crosswalk connects six principal conversational admission results with the qualified frontend and Gateway source. Authenticated identity remains distinct from browser-provided information. The December launch records authenticated local conversation and separately authorized protected-memory retrieval. Its acceptance observations do not independently repeat the earlier source comparison.
+
+The source objects below retain their original identities and evidence periods. The final installed-file agreement report describes a separate approved release. Exact December implementation correspondence requires the original release source and signed manifest. The companion provides mathematical context while preserving this historical crosswalk.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md) · [Lean companion](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean)
+
+---
+
 > [!IMPORTANT]
 > This document is the **model-to-source crosswalk** for Lean R2 Conversational Admission.
 >

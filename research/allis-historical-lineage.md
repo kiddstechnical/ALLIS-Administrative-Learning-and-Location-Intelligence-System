@@ -20,6 +20,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The research lineage connects Quantarithmia, Polymathmatic Geography, GBIM, and associated computational geography with the development of ALLIS. Its intellectual foundation concerns quantitative abstraction, place, relationships, and the administrative use of information. The December release provides a recorded local operational milestone for the Administrative Learning and Location Intelligence System. The historical research remains valuable without becoming current implementation evidence.
+
+Geographic concepts explain the purpose and development of the architecture. The adopted H384 carrier represents a bounded mathematical milestone, while live H_geo admission remains deferred. DGM is halted in the current release, and proposed research applications require their own qualification. The original lineage below retains its historical terminology and intellectual sequence.
+
+[Production activation](../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../formal-verification/README.md) · [Lean companion](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean)
+
+---
+
 > [!IMPORTANT]
 > This document preserves the **research and intellectual lineage** of ALLIS independently of present implementation authority.
 >

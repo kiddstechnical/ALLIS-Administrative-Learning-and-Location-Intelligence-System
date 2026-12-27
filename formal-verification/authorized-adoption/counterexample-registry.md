@@ -21,6 +21,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The original P12C-09 proposition requires unconditional terminal completion within the bounded adoption model. The CE-001 counterexample establishes a case where terminalization fails and the record remains claimed. Later Lean R1 qualification checks the counterexample and disproof within the translated model. The negative mathematical result remains part of the engineering evidence.
+
+DGM is halted in the December release, so this counterexample does not independently establish a current operational fault. The original Step 12 classification and later Lean qualification retain distinct meanings. A refined proposition requires its own statement and verification. The companion provides a reading path through the preserved result without changing its disposition.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md) · [Lean companion](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean)
+
+---
+
 > [!IMPORTANT]
 > This registry preserves a **valid negative formal result**.
 >

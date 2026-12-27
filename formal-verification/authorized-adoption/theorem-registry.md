@@ -21,6 +21,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The original Step 12 registry records twelve formal propositions with eleven positive dispositions and one disproof. The later Lean R1 workstream examines the principal three theorems and the P12C-09 disproof. These inventories overlap and preserve different validation meanings. The original proposition identities and classifications remain unchanged below.
+
+DGM is halted in the December release. Mathematical validity does not independently establish operational authority or active adoption. The final December report counts 667 distinct stated theorems across a wider project. The companion organizes the principal results without replacing the original registry.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md) · [Lean companion](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean)
+
+---
+
 > [!IMPORTANT]
 > This registry records **what formal propositions the evidence establishes and at what validation level**.
 >

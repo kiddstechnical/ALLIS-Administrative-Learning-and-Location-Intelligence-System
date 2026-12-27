@@ -21,6 +21,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+This protocol describes a proposed experiment concerning the preservation of referential relationships. Its competing explanations and dataset requirements define conditions for later examination. The December local conversational acceptance does not constitute execution of this experiment. No new dataset, experimental effect, or validated conclusion accompanies the production release.
+
+The research remains distinct from the adopted mathematical carrier and the final host proof inventory. A formal relationship within a specified model does not establish an empirical effect. The original experimental plan retains its prospective status and methodological requirements. Future results require a separately qualified experimental record.
+
+[Production activation](../../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../../formal-verification/README.md) · [Lean companion](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean)
+
+---
+
 > [!IMPORTANT]
 > This document is an **experimental plan**.
 >

@@ -23,6 +23,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The R3 closeout records the bounded mathematical qualification of the historical separation between Hilbert domains and the Judge Context Packet. Static H_geo qualification and live admission remain distinct relationships. The original fourteen checks retain their stated assumptions and dispositions. The December release does not establish live H_geo admission.
+
+The adopted H384 carrier remains a separate mathematical milestone. The proposed H_people geometry awaits full host qualification despite the recorded protected-memory demonstration. The wider December report does not independently qualify a future live Hilbert composition. The companion provides a reading path through the original mathematical results.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md) · [Lean companion](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean)
+
+---
+
 > [!IMPORTANT]
 > This closeout records a **bounded Lean R3 formal-verification workstream** for the present Hilbert/JCP relationship.
 >

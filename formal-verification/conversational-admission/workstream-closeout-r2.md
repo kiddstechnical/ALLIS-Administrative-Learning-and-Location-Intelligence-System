@@ -21,6 +21,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The R2 closeout establishes a bounded mathematical result set for ordinary authenticated conversational admission. Its six principal results retain their original qualification and zero final theorem-level axiom dependencies. The December launch records a later local operational milestone. The protected-memory acceptance permission was separately granted and consumed.
+
+The original closeout remains distinct from the later source and runtime correspondence records. The December host report does not independently reproduce the earlier qualification within this documentation review. Ordinary conversation does not establish standing permission for protected disclosure. The companion provides a separate mathematical reading path through the six principal results.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md) · [Lean companion](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean)
+
+---
+
 > [!IMPORTANT]
 > This closeout records a **bounded Lean proof workstream** for ordinary authenticated conversational admission.
 >

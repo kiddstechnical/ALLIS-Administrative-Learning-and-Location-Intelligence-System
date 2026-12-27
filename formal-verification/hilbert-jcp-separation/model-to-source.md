@@ -21,6 +21,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The R3 crosswalk relates fourteen principal checks to the historically qualified Judge Context Packet. Its four top-level fields and associated source relationships retain their original evidence period. The adopted H384 carrier provides a separate mathematical foundation. Live H_geo admission remains deferred in the December release.
+
+The protected-memory demonstration does not establish a new top-level Hilbert field or the proposed H_people geometry. Static geographic qualification remains distinct from authorization for live conversational use. Exact December packet correspondence requires inspection of the final release source. The original crosswalk remains preserved for bounded mathematical review.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md) · [Lean companion](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean)
+
+---
+
 > [!IMPORTANT]
 > This document is the **R3 model-to-source correspondence record**.
 >

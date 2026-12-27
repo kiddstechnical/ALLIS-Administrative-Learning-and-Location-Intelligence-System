@@ -22,6 +22,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The fourteen principal R3 checks describe distinct mathematical relationships among static geographic qualification, packet structure, and live admission. Their original identifiers and statements remain preserved individually. The qualified set reports fourteen kernel checks, zero proof holes, and zero final theorem-level axiom dependencies. The later adoption of H384 does not independently extend the admission results.
+
+Live H_geo admission remains deferred in the December release. Protected person-linked information operates through governed records, while the proposed H_people geometry awaits full host qualification. The wider December theorem count does not establish universal live Hilbert integration. The companion indexes the principal R3 checks for specialized academic examination.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md) · [Lean companion](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean)
+
+---
+
 > [!IMPORTANT]
 > R3 is a formal domain.
 >

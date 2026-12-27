@@ -21,6 +21,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The referential geometry research asks whether warranted inference depends upon preservation of relevant relationships among informational objects. The experimental plan distinguishes a hypothesis, an approved protocol, and a verified result. The December conversational launch does not establish the proposed experimental effect. No completed dataset or experimental result is established by the available production record.
+
+The geographic significance concerns the relationships connecting information to place, meaning, and reference. The adopted H384 carrier does not independently validate the research hypothesis. The original prospective plan remains available below and in the protocol record. Future execution requires a defined dataset, approved procedure, and independent evaluation.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md) · [Lean companion](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean)
+
+---
+
 > [!IMPORTANT]
 > This document is an **experimental plan**.
 >

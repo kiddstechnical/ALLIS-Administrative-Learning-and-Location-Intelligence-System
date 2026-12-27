@@ -21,6 +21,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The bounded adoption model distinguishes candidate evaluation, external permission, application, and recorded completion. Its original machine-executed evidence precedes the later Lean R1 proof-assistant qualification. The later mathematical checks preserve the principal result set without changing the original validation classifications. The model does not establish universal correctness for every production change.
+
+DGM is halted in the December release. The model remains relevant to the research and administrative foundations of governed change. The final host verification inventory does not independently establish positive authorized application. The mathematical companion provides a separate route through the principal results and their limitations.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md) · [Lean companion](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean)
+
+---
+
 > [!IMPORTANT]
 > This document defines the **bounded Step-12 production authorized-adoption formal model**.
 >

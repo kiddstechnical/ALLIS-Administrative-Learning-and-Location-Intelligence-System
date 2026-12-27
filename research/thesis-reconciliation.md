@@ -25,6 +25,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The thesis corpus preserves the geographic, administrative, mathematical, and intellectual development of ALLIS across fifty-five chapters and Appendix A. The December release supplies a later operational reference for evaluating the historical research. Earlier terminology, research entities, and proposed applications remain part of the intellectual record. They do not independently identify the final installed system.
+
+The current name is Administrative Learning and Location Intelligence System, with ALLIS as the continuing system identity. DGM is halted, live H_geo admission remains deferred, and the proposed H_people geometry awaits host qualification. The reported mathematical verification remains distinct from experimental research and operational authority. The historical thesis crosswalk below retains its explanatory purpose and earlier evidence periods.
+
+[Production activation](../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../formal-verification/README.md) · [Lean companion](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean)
+
+---
+
 > [!IMPORTANT]
 > The thesis is a **research, explanatory, and intellectual-lineage record**.
 >
