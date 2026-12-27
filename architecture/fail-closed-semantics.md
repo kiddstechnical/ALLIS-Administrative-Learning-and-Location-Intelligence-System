@@ -24,6 +24,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The December record distinguishes admitted conversation from protected operations requiring separate authority. An invalid or missing permission can prevent execution without establishing a defect in ordinary conversation. The launch acceptance used bounded permissions and reported a clean completion. The historical failure and recovery examples below retain their original evidence scope.
+
+DGM is halted, and its historical terminal-totality counterexample remains valid within the bounded model. Authorization does not guarantee successful completion of every operation. Current local activation does not establish recovery after every interruption. Automatic restart recovery remains outstanding.
+
+[Production activation](../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > **Fail-closed does not mean “return one generic failure state.”**
 >

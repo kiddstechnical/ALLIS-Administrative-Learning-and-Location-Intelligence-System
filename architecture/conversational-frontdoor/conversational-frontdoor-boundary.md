@@ -22,6 +22,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The December release supports authenticated local conversation through governed admission and collective computation. All 21 participating models contribute to ordinary synthesis, with a separate LM Synthesizer. One active question is processed at a time, and the queue is designed for up to twelve waiting questions. The protected-memory acceptance question exercised a limited authorization.
+
+The earlier browser path and its associated diagrams retain their historical scope. Public access to the December conversational release remains outstanding. The final record does not establish comprehensive concurrent-user capacity or automatic restart recovery. The historical interface names below require exact release correspondence before use as a current endpoint inventory.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > This document describes the **ordinary ALLIS conversational front door**.
 >

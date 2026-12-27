@@ -21,6 +21,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The live release separates authenticated identity from permission to retrieve protected information. Person-linked location information requires its own applicable authorization and permitted disclosure. The December acceptance record reports a bounded protected-memory demonstration. It does not establish unrestricted access to identity or location records.
+
+Earlier onboarding and identity evidence retains its specific qualification scope. Synthetic authentication and isolated storage tests do not establish every current operational relationship. The final record does not provide a complete source correspondence inventory for every earlier onboarding component. Geographic context remains distinct from ownership and authority.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > Exact authoritative location belongs to the protected KYC/SECRET identity domain.
 >

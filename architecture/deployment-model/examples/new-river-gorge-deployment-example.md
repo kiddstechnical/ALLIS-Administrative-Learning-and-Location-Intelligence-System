@@ -19,6 +19,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The New River Gorge example illustrates a possible geographic application of ALLIS. It does not constitute a qualified operational deployment of the December release. The example connects place, information, administrative responsibility, and evidence within a defined geographic setting. Its proposed relationships remain distinct from current production authorization.
+
+The December release operates locally and retains its own acceptance record. Public conversational deployment remains outstanding. Live H_geo admission is deferred, regardless of the geographic relevance of this example. A future site-specific implementation requires separate evidence and approval.
+
+[Production activation](../../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > This document is a **deployment example**.
 >

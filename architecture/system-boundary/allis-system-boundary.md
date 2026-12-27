@@ -24,6 +24,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The December release establishes local authenticated conversation, governed admission, collective computation, and separate final synthesis. Its protected-memory capability was demonstrated within a limited permission. The 21 model participants and separate synthesizer form the reported ordinary-answer path. The exact final internal process inventory requires the release manifest.
+
+The protected crossings below explain admission, change, and publication as distinct administrative boundaries. DGM is halted, and historical publication qualification does not establish current public conversation. Live H_geo admission remains deferred despite the adopted H384 carrier. The historical packet schema and source relationships remain bounded by their recorded correspondence.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > ALLIS is a **governed computational platform**.
 >

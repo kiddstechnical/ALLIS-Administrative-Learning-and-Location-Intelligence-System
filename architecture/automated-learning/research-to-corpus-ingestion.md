@@ -21,6 +21,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The following material describes proposed relationships between external research and governed knowledge. Local production acceptance does not establish automated ingestion into the knowledge corpus. Live H_geo admission remains deferred, and the proposed H_people geometry awaits host qualification. Candidate information and qualified persistent information remain separate administrative objects.
+
+The geographic and temporal scope of each source remains relevant to admission. Evidence quality does not independently permit a durable change. DGM remains halted in the December release. The proposed ingestion sequence requires its own implementation and qualification record before operational promotion.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > This document separates **web retrieval** from **corpus admission**.
 >

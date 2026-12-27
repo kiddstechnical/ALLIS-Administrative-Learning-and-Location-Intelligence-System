@@ -21,6 +21,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The H384 carrier is formally adopted, superseding the earlier planning status for the common carrier. The named Hilbert domains still require separate qualification and admission. H_geo retains static qualification, with live integration deferred. The proposed H_people geometry awaits full host qualification.
+
+The December mathematical report does not establish a complete live Hilbert composition. Static geographic evidence and current geographic computation require separate correspondence. The original domain-by-domain plan remains useful for future review. DGM remains halted while its future completion dependencies are outstanding.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > This document defines the **next Hilbert-by-Hilbert qualification phase**.
 >

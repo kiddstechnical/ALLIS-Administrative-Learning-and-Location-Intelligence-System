@@ -23,6 +23,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The December launch records two approval roles for the exact release, held by one owner. Separate cryptographic roles do not constitute independent academic review. Authentication and ordinary conversation remain distinct from permission to retrieve protected memory. The acceptance permission for protected memory was limited and consumed.
+
+A valid mathematical result does not independently authorize an operation. The historical authority model retains distinct inward, write, and publication functions. DGM remains halted, and publication qualification retains its earlier scope. The following relationships explain the intended authority structure without claiming exhaustive final software correspondence.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > ALLIS does not treat trust as a single permission attached to a person, service, model, record, or process.
 >

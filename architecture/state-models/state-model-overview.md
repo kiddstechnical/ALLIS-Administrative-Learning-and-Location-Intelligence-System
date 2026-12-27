@@ -23,6 +23,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+ALLIS separates semantic, geographic, temporal, person-linked, evidentiary, and authority relationships. The December release demonstrates local conversation and scoped protected-memory use. Its person-linked information is stored as governed records, rather than the proposed H_people geometry. The H384 carrier is formally adopted, while live H_geo admission remains deferred.
+
+The state model retains the distinction between information and permission to act. DGM is halted, so the earlier adoption pathways remain historical qualification objects. Publication authority remains separate from conversational inference. The exact correspondence of each historical state representation with the final release requires additional source evidence.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > ALLIS represents many kinds of state.
 >

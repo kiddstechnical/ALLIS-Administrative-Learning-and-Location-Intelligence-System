@@ -22,6 +22,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The December acceptance record reports protected-memory retrieval under scoped authorization. The live system stores protected information as governed records, rather than the proposed per-person Hilbert geometry. Ownership and permission remain separate from ordinary authenticated conversation. The test permission was consumed, and a user-facing permission control remains outstanding.
+
+The proposed H_people construction assigns a 384-dimensional mathematical sector to each person. Its complete host qualification remains pending, and its inclusion in the signed release is not established. A mathematical separation of sectors does not establish privacy throughout the software implementation. The following historical private-state model retains its original evidence scope.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > H_people is a **protected person-linked-state boundary**.
 >

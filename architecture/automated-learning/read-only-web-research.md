@@ -21,6 +21,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The scheduled web-research process remains a proposed capability in this document. Local conversational production does not establish a live web-research service. The December record does not demonstrate the proposed evaluation schedule or conversational research fallback. External source retrieval and durable admission remain distinct operations.
+
+Source origin, retrieval date, geographic scope, and evidentiary quality inform the proposed research process. A retrieved statement remains a candidate until its permitted use is established. The read-only boundary prevents external changes within the proposed model. Future evaluation requires evidence from the actual implementation.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > This document defines the **future read-only web-research mechanism** for ALLIS.
 >

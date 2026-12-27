@@ -21,6 +21,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+H384 has been formally adopted as a 384-dimensional real Euclidean carrier. Its geometry provides an inner product, norm, and distance for the specified mathematical model. The December report includes the broader mathematical project, with the signed proof subset recorded separately. The following plan preserves the original research questions and earlier status language.
+
+The adopted carrier does not establish every named domain as a linear subspace. Exact real arithmetic and floating-point implementation require different forms of evidence. Live H_geo admission remains deferred, and the proposed H_people geometry awaits full host qualification. Current mathematical counts appear in the formal verification reading guide.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > This document defines the next shared mathematical/formal target for the ALLIS Hilbert work.
 >

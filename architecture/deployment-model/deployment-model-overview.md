@@ -21,6 +21,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The December production milestone establishes local operation under recorded owner approval. A location-specific deployment remains separate from the general architecture of ALLIS. Public conversational access and automatic recovery after a restart remain outstanding. A partner, site, or geographic area does not independently create system authority.
+
+The deployment examples describe potential applications and boundaries of responsibility. The final acceptance record supports the observed local conditions, rather than every proposed deployment. Resource measurements remain specific to the equipment and workload examined. Each new deployment requires its own qualification and permission.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > An ALLIS deployment is a **bounded instantiation of the governed platform**.
 >

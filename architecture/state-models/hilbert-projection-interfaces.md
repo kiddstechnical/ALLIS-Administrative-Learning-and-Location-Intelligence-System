@@ -21,6 +21,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The H384 carrier has moved from proposed formalization to recorded adoption. The typed projection interfaces below retain their prospective status unless supported by separate evidence. A shared mathematical dimension does not establish semantic equivalence or subspace closure. Live H_geo admission remains deferred.
+
+The geographic and person-linked domains retain distinct meanings and permissions. The December release stores protected memory as governed records, not the proposed H_people geometry. A valid mathematical representation cannot independently authorize its use in conversation. Each interface requires separate source and operational correspondence.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > This document defines a **prospective typed interface model** for named H_* objects.
 >

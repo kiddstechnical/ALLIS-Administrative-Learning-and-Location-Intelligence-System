@@ -20,6 +20,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The live release separates identity, admission, computation, and permission to use protected information. A conversational answer does not confer authority to change protected state or publish information. The December acceptance record reports scoped protected-memory use, ordinary collective computation, and separate final synthesis. The historical authority planes explain these distinct administrative functions.
+
+DGM is halted in the current release. Its earlier authorized-adoption model remains a bounded mathematical and engineering result. The historical publication plane retains its separate qualification, without establishing current public conversational access. The diagrams below describe conceptual relationships and earlier qualifications, rather than an inventory of current operating processes.
+
+[Production activation](../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > The organizing rule of the ALLIS authority architecture is:
 >

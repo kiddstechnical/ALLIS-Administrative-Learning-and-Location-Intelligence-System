@@ -21,6 +21,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The following graph describes a proposed research and information-admission process. The December release demonstrates collective conversation, not a complete automated learning cycle. DGM is halted, and live H_geo admission remains deferred. Retrieval, evaluation, admission, and persistent change require separate evidence and permission.
+
+The geographic scope, origin, and validity of information remain central to the proposed design. A candidate research result does not acquire authority through relevance alone. Current production acceptance does not establish automated research or corpus ingestion. The original graph remains a research model for future qualification.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > This document defines the **intended Automated Learning Graph**.
 >

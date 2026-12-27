@@ -21,6 +21,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The historical cognition investigation examined existing prefrontal, iContainers, and psychology connections. Its objective was to restore the flow of information through existing components, rather than construct an unrelated cognitive system. The December release reports collective computation and separate final synthesis. The available release evidence does not establish every internal cognition connection described below.
+
+The cognitive terminology identifies computational functions, not biological consciousness. Historical producer names and packet relationships remain useful evidence for source comparison. The exact final process inventory and complete source correspondence require the original release manifest. The following material retains its earlier qualification scope.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > This document records the **actual cognition composition and rejoin boundary** that the next Lean theorem family should formalize.
 >

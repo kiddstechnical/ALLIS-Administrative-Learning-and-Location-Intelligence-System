@@ -21,6 +21,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+Local conversational production and the December Lean report are completed milestones in the recorded scope. The release retains 21 model participants and separate synthesis for ordinary answers. Outstanding operational capabilities include automatic restart recovery, a user-facing protected-memory permission control, and public conversational access. These capabilities require separate qualification.
+
+DGM is halted, and live H_geo integration is deferred. The proposed H_people geometry awaits full host qualification. Earlier roadmap stages remain useful for explaining the sequence of research, but are not a current schedule. Further work requires a new defined scope and its own evidence.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > This document makes the intended engineering order explicit.
 >
