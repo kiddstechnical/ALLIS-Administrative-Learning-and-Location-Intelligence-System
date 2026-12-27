@@ -20,9 +20,9 @@
 
 # 📚 Four different states
 
-A corpus is a reviewed collection of information. This plan separates four states: a web result, a research candidate, an admitted record, and a qualified Hilbert record. Each state asks for more evidence than the one before it. The process is a design and does not run in the present release.
+Information gains standing as it moves from a web result to a candidate to an admitted record. A web result shows only what a source says. It carries no approval from ALLIS. A candidate adds the source, date, place, and purpose. Those details make a fair review possible.
 
-A web result shows only what a source says. A candidate adds enough detail for a fair review. An admitted record has passed the rules of one collection. A qualified Hilbert record meets the added rules of a named domain.
+An admitted record passes the rules of one collection. A named Hilbert domain may ask for still more evidence. Result, candidate, and admitted record are different states and should keep different names.
 
 ```mermaid
 flowchart LR
@@ -39,9 +39,9 @@ flowchart LR
 
 # 🔍 The review
 
-Reviewers look at the source, date, place, subject, and kind of information. They also check for privacy concerns and conflicts. An old statistic may still have value as history while failing as current evidence. A policy from one county may not apply in the next.
+A fair review looks at quality, fit, and permission. Quality includes the source, the method, and any conflict with other evidence. A polished page can still contain a weak claim. Fit includes the right place, date, and subject. An old statistic may be good history and poor current evidence.
 
-Approval is a separate step. Good evidence alone cannot place a record in permanent storage. When approval exists, ALLIS writes a receipt with the source, collection, time, and file fingerprint. The original source stays connected to every later copy.
+Permission decides whether the record may be stored. Approval creates a receipt with the source, collection, time, and fingerprint. Quality, fit, and permission must agree before a record enters.
 
 ```mermaid
 flowchart TB
@@ -73,9 +73,9 @@ flowchart TB
 
 # 🗂️ Keeping the record honest
 
-Records can agree, conflict, or replace one another. ALLIS keeps those relationships in view. A newer record does not silently erase an older one. Later searches show the source and date beside the result.
+An honest collection preserves sources, shows changes, and respects doubt. The original source stays connected to every later copy. A searcher can see where a fact began. A newer record does not silently erase an older one. The collection shows whether two records agree, conflict, or replace each other.
 
-Some gaps stop the review. A missing source, an unclear privacy level, or an absent approval blocks entry. The item may remain in a research archive, apart from ordinary answers. The first trial should use public, low-risk information with a clear origin.
+A missing source or unclear privacy level blocks entry. The item may stay in a research archive, away from ordinary answers. Sources, changes, and doubt all remain visible in a careful collection.
 
 | Problem | Result |
 |---|---|

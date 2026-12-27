@@ -21,17 +21,17 @@
 
 # 👋 What the mathematics does
 
-Lean is a program for checking mathematical reasoning. A person writes a rule and its proof, and Lean checks each step. ALLIS uses it to test rules about permission, identity, privacy, and place. All 667 distinct stated theorems in the project pass.
+The mathematics of ALLIS tests rules, states assumptions, and avoids larger promises. A person writes a rule and its proof in Lean. Lean checks each step, and all 667 stated theorems pass. Every theorem begins with conditions. Those conditions work like survey markers at the edge of a parcel.
 
-A theorem works like a survey line. It holds firmly between its marked points, and it says nothing about the land beyond them. The assumptions are those points. Readers should check them before using the result.
+A theorem says nothing about land beyond the markers. It cannot promise a correct answer every time. Tested rules, stated assumptions, and modest promises make the mathematics useful.
 
 ---
 
 # 🔢 Reading the numbers
 
-The project has overlapping sets of theorems. The signed release contains 47, the full project contains 647, and the LiveTurn file contains 15. Together they hold 667 distinct theorems, because many appear in more than one set. Adding the three numbers would count some twice.
+The numbers describe three sets, their overlap, and Lean's helper facts. The signed release has 47 stated theorems, and the full project has 647. LiveTurn adds a file with 15. Many theorems appear in more than one set. The distinct total is therefore 667 and not the sum of all three.
 
-Lean also creates small helper facts on its own. Counting those facts gives 1,193. None of the work contains an unfinished proof. A computer supplied by GitHub rebuilds all 111 files with the same results.
+Lean also creates small helper facts, bringing the count to 1,193. A GitHub computer rebuilds all 111 files with the same results. Sets, overlap, and helper facts explain why the numbers differ.
 
 | Set | Files | Stated theorems |
 |---|---:|---:|
@@ -44,9 +44,9 @@ Lean also creates small helper facts on its own. Counting those facts gives 1,19
 
 # 🧭 Where to go next
 
-The registries begin with everyday questions. Each one gives the exact theorem name, a plain meaning, and the limits. One registry records a statement shown to be false. The false result matters because it marks an honest edge of the design.
+Readers can explore the mathematics through questions, original files, or a fresh rebuild. The registries begin with questions about identity, change, and place. Each answer names its theorem and limits. The original Lean files are in a separate public repository. An inventory links to every stated theorem.
 
-The original Lean files are in a separate public repository. It also holds a complete inventory and rebuild instructions. A reader with a computer can repeat the check. A complete review by an independent person remains open.
+A rebuild repeats the check on another computer. A complete review by an independent person remains open. Questions, files, and rebuilds offer three ways into the same record.
 
 | Question | Record |
 |---|---|

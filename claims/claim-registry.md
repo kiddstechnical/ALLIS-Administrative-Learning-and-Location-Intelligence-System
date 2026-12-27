@@ -20,9 +20,9 @@
 
 # 🧾 How to read a claim
 
-A claim is a statement ALLIS is prepared to support. Each one has a short name, a plain meaning, and a level of evidence. The level tells a reader how far the statement may travel. A tested claim should not be repeated as a proven one.
+A claim in this registry has a plain meaning, a level of evidence, and a limit. The plain meaning tells what the project is prepared to say. A short ID makes the statement easy to find. The level shows whether support comes from a test, a proof, or an observation. A tested claim should not be repeated as a proven one.
 
-Labels also have a date and a place. A match with a running program belongs to the day of the check. A result about one source commit does not cover another. The [nonclaims page](nonclaims-and-residuals.md) lists the limits side by side.
+The limit ties the claim to its date, source, and conditions. The [nonclaims page](nonclaims-and-residuals.md) gathers those limits in one place. Meaning, evidence, and limit should always travel together.
 
 ```mermaid
 flowchart BT
@@ -49,9 +49,9 @@ flowchart BT
 
 # 🟢 The running release
 
-These claims describe release R0222. They rest on the launch record, the final report, and the GitHub rebuild. The files match the approved release, and the three questions pass. The models and the writer complete each accepted answer.
+The claims about R0222 rest on matching files, passing questions, and checked proofs. All 607 program files match the approved release. The match does not prove the code correct. Three acceptance questions pass. Three questions cannot measure every possible answer.
 
-The evidence has clear edges. Three questions cannot measure every answer. A file match does not prove the code correct. The same owner holds both approval roles, so the approval is not an independent review.
+Lean accepts 667 stated theorems, and a GitHub computer rebuilds them. The owner holds both approval roles, so the release has no independent review. Files, questions, and proofs support the release within clear edges.
 
 | ID | Claim | Status |
 |---|---|---|
@@ -124,7 +124,9 @@ The evidence has clear edges. Three questions cannot measure every answer. A fil
 
 # 🔐 DGM Step 12
 
-DGM is halted. These claims describe its model and recorded tests.
+The DGM claims cover a model, a set of matches, and an exception. The model studies eleven source files. It decides twelve statements about controlled change. Two programs match the source files at the recorded date. Two safety rules also match observed behavior.
+
+The exception shows a claimed task can stay unfinished. DGM is halted, so these claims do not describe an active program. Model, matches, and exception give the full shape of the DGM record.
 
 | ID | Claim | Status |
 |---|---|---|

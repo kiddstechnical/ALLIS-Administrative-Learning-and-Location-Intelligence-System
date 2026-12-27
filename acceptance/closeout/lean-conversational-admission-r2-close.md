@@ -20,9 +20,9 @@
 
 # ✅ Result
 
-The R2 project accepts six rules about signed-in conversation. The server supplies identity, and the browser cannot change it. Two people remain two people. Conversation creates no power to govern and no permission to reveal SECRET information.
+Lean R2 accepts rules about identity, separation, and authority in conversation. The server supplies the identity of a signed-in person. The browser cannot change it. Two different identities remain separate. A missing user number also stays missing.
 
-Lean accepts all six rules without unfinished steps or axioms. The result covers the model described in the registry. It does not approve a release or judge an answer. The December rebuild gives the same result.
+Conversation creates no power to govern. It gives no permission to reveal SECRET information. Identity, separation, and authority are the subjects of all six accepted rules.
 
 ---
 

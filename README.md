@@ -22,9 +22,9 @@
 
 # 👋 Welcome to ALLIS
 
-ALLIS is an administrative intelligence system built around place, evidence, and permission. It answers questions while keeping track of where information comes from and who may use it. Twenty-one language models contribute to each ordinary answer, and a separate writer combines their work. The system runs on a local computer in West Virginia.
+ALLIS is an administrative intelligence system built on place, evidence, and permission. Every place carries its own history, people, and rules, so an answer for one county may be wrong for the next. ALLIS keeps the location beside the information to protect its meaning. Evidence shows where a claim begins and how far it can travel. Each record names its source, its date, and its limits.
 
-Geography gives ALLIS its foundation. Every place carries its own history, people, and rules, so information about a place needs context before anyone acts on it. ALLIS treats knowing something and having permission to use it as two separate matters. This repository explains how the system works, what the evidence supports, and where the limits lie.
+Permission decides who may use the information and for what purpose. A person may sign in and still need separate approval to open a private memory. Place, evidence, and permission together form the foundation of ALLIS.
 
 ---
 
@@ -46,9 +46,9 @@ Geography gives ALLIS its foundation. Every place carries its own history, peopl
 
 # 🌈 The authority planes
 
-ALLIS moves information through a series of guarded steps. Private information enters through an inward boundary, where identity, source, and permission are checked. The models then reason over approved information and produce a candidate answer or change. A useful candidate still needs its own permission before it affects anything.
+ALLIS guards information as it enters, as it changes, and as it leaves. Entry begins with identity, source, and purpose. The models reason only after those checks. Change begins with a proposal and needs its own approval. A useful idea still waits at this gate until someone authorizes it.
 
-Two gates protect the results. The write gate controls changes inside the system, and the outward gate controls what the public can see. Each gate asks a different question, so passing one never opens the other. The diagram follows information from a person or place to a public page.
+Leaving the system calls for another review. Only the approved parts of a record move to a public page. Entry, change, and departure each have a gate, and passing one never opens another.
 
 ```mermaid
 flowchart TB
@@ -94,9 +94,9 @@ flowchart TB
 
 # 💬 From question to answer
 
-A signed-in person sends a question through the Unified Gateway. The Gateway confirms the person's identity on the server, so a browser cannot choose a different one. ALLIS works on one question at a time and holds up to twelve more in a waiting line. This arrangement keeps the computer steady and keeps each answer with its owner.
+An answer in ALLIS moves through a guarded entrance, many models, and one final writer. The Unified Gateway confirms the signed-in person on the server. It works on one question at a time and holds up to twelve more in line. Fourteen models run on the graphics card, and seven run on the processor. Each of the 21 models gives its own response.
 
-Fourteen models run on the graphics card and seven run on the processor. Each model gives its own response, and all twenty-one responses go to the LM Synthesizer. The Synthesizer writes one final answer from the full set. If a required model leaves its work unfinished, the final answer waits rather than moving ahead without it.
+The LM Synthesizer reads the full set and writes one answer. If a required model leaves its work unfinished, the answer waits. A guarded entrance, many models, and one writer turn a question into a reply.
 
 ```mermaid
 flowchart TB
@@ -127,9 +127,9 @@ flowchart TB
 
 # 👤 Private and public information
 
-ALLIS sorts information about people into three tiers: SECRET, PRIVATE, and PUBLIC. Signing in confirms who a person is, but it does not open private memory. Reading private memory requires a separate permission with a defined purpose and limit. A one-time permission closes after its single use.
+ALLIS protects information by sorting it, asking permission, and controlling what becomes public. Information about people falls into three tiers: SECRET, PRIVATE, and PUBLIC. Exact home locations stay in the SECRET tier. Reading private memory requires permission with a clear purpose. A one-time permission closes after a single use.
 
-Publishing follows its own path. Information becomes public only after review, approval, and placement on a read-only page. Public pages show finished records and offer no route back into the private system. Exact home locations stay in the SECRET tier, even when a general area is enough to answer a question.
+Publishing requires review and approval before a record reaches a read-only page. Public pages offer no route back into the private system. Sorting, permission, and careful publishing keep information in its proper place.
 
 [H_people boundary](architecture/private-state/h-people-boundary.md) · [Location privacy](architecture/private-state/kyc-location-conversational-context.md) · [Fail-closed rules](architecture/fail-closed-semantics.md)
 
@@ -137,9 +137,9 @@ Publishing follows its own path. Information becomes public only after review, a
 
 # 🔐 How change is controlled
 
-A proposed change passes through eight steps before it reaches a protected part of ALLIS. The steps cover testing, approval, target checks, one-time use, and a lasting receipt. The part making a proposal cannot approve its own proposal. A missing approval stops the change.
+Change in ALLIS depends on testing, independent approval, and a lasting record. Testing shows how a proposal behaves. A good test result still does not approve the change. The part making a proposal cannot approve its own work. A missing approval stops the change.
 
-The Darwin-Gödel Machine, or DGM, is the subsystem designed to propose improvements. DGM is halted, so it proposes and applies nothing in the running release. Its mathematical record remains available for study, including one proposition shown to be false. Keeping the false result in view makes the full record more trustworthy.
+A receipt records each completed step for later review. The Darwin-Gödel Machine, or DGM, is designed to propose improvements and is halted in the running release. Testing, independent approval, and lasting records keep change under control.
 
 ```mermaid
 flowchart TB
@@ -170,9 +170,9 @@ flowchart TB
 
 # 🪜 The validation ladder
 
-The word "proven" carries a narrow meaning in this repository. A feature can exist, run, and pass a test without having a mathematical proof. A proof can also be sound while the running program does something different. The ladder keeps these levels of evidence apart.
+The validation ladder separates what exists, what is tested, and what is proven. A feature can exist without anyone observing it at work. Its presence alone supports only a small claim. A test shows how the feature behaves under stated conditions. The result does not cover every place, time, or question.
 
-Each claim in the registry names its own level. A reader can see whether a result comes from a test, a proof, or a comparison with the running system. Moving up the ladder takes new evidence at every step. No claim borrows strength from a neighboring claim.
+A proof shows a rule follows from its assumptions. The running program still needs a comparison with the rule. Existence, testing, and proof are separate steps, and each claim names its own.
 
 ```mermaid
 flowchart BT
@@ -199,9 +199,9 @@ flowchart BT
 
 # 🟪 Mathematical evidence
 
-Lean is a proof assistant, a program used to check mathematical reasoning one step at a time. The ALLIS project contains 667 distinct stated theorems, and Lean accepts every one. A computer supplied by GitHub also rebuilds the complete set with the same results. The [public run](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/actions/runs/52038667578) shows the outcome.
+The mathematics behind ALLIS is checked, public, and limited. Lean, a program for checking proofs, accepts all 667 distinct stated theorems. A GitHub computer rebuilds the complete set with the same results. The original files are available in a public repository. The [public run](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/actions/runs/52038667578) lets any reader see the outcome.
 
-These theorems describe rules, such as who may read a memory or when an answer may move forward. They apply to the rules as written in Lean, under stated assumptions. They do not show the accuracy of every answer or the safety of the whole system. A review by an independent person remains open.
+The theorems describe rules under stated assumptions. They do not promise a correct answer every time, and an independent review remains open. Checked, public, and limited describes the mathematics fairly.
 
 | Theorem family | Question it answers | Registry |
 |---|---|---|
@@ -215,9 +215,9 @@ These theorems describe rules, such as who may read a memory or when an answer m
 
 # 🧩 One system, several records
 
-No single file or code version describes all of ALLIS. The source code, the proofs, the running programs, and the public pages each have their own identity. Each identity carries a hash, which works like a fingerprint for a file. A changed file produces a different fingerprint.
+ALLIS brings together source code, proofs, and running programs, each with its own identity. Source code shows how a part is written. A commit number identifies one version of it. Proofs show which rules hold under stated conditions. Their files have fingerprints, so a changed file is easy to spot.
 
-The diagram shows how these records join together. Workstream F, A5, Step 12, and Step 17 are names for separate bodies of evidence. The running release adds its own fingerprint for 607 installed program files. The [object registry](acceptance/baseline-object-registry.md) lists each record and its purpose.
+Running programs show what operates today. The release has a fingerprint for its 607 files, and the [object registry](acceptance/baseline-object-registry.md) lists the older records. Code, proofs, and programs stay separate, yet together they describe one system.
 
 ```mermaid
 flowchart TB
@@ -259,9 +259,9 @@ flowchart TB
 
 # 🗺️ Place matters
 
-ALLIS supports community work across different places, including projects in Mount Hope and the New River Gorge. Each local project brings its own data, partners, privacy needs, and rules. A project uses ALLIS without redefining it. Local approval stays with local people and institutions.
+Place gives ALLIS its local meaning, its local limits, and its local partners. Mount Hope and the New River Gorge offer different landscapes and needs. A map or rule from one may not fit the other. Each project sets its own privacy needs and approvals. Local authority stays with local people and institutions.
 
-ALLIS, Ms. Allis, and MountainShares are three separate systems. ALLIS is the engineering and research platform of Kidd's Technical Services. Ms. Allis is the advisory system for MountainShares, and MountainShares is a separate community economy. Permission in one system carries no weight in another.
+Partners bring knowledge, equipment, and care. ALLIS, Ms. Allis, and MountainShares remain three separate systems, even when they serve the same community. Meaning, limits, and partners all begin with place.
 
 [System boundary](architecture/system-boundary/allis-system-boundary.md) · [Deployment model](architecture/deployment-model/deployment-model-overview.md) · [Research corpus](research/research-corpus-production-crosswalk.md)
 

@@ -21,9 +21,9 @@
 
 # 📌 What the record shows
 
-The DGM study uses eleven source files from one commit. The commit fixes the exact version of every file. The model matches those files. The NBB and worker programs also match all eleven at the recorded date.
+The DGM source record gives a commit, a file count, and a public limit. The commit fixes one version of the source. A later version needs another review. The study uses eleven files. The model, the NBB, and the worker all match them at the recorded date.
 
-The public record does not list the private file paths. Readers can see the commit and the count, but they cannot repeat this file comparison from public material alone. The Lean proofs are public and can be rebuilt. The difference deserves a clear note.
+The public page does not list the private file paths. Outside readers cannot repeat this comparison from public material alone, though they can rebuild the Lean proofs. Commit, count, and public limit describe what is known about the source.
 
 | Comparison | Result |
 |---|---|

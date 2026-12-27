@@ -20,9 +20,9 @@
 
 # 🧭 What the record shows
 
-The governance view is the set of rules used to judge a change. A sealed copy has the fingerprint listed below. The copy used by the NBB program matches it at the final seal. A matching fingerprint means the two copies are identical.
+The governance record compares a sealed copy, a copy in use, and their fingerprints. The sealed copy preserves the rules chosen for the study. Its fingerprint appears below. The NBB program uses its own copy of those rules. At the final seal, the NBB copy matches.
 
-The record does not test the worker's copy of the view. It also does not show the rules are wise or complete. Those questions need separate review. A change to the rules calls for a new comparison.
+A matching fingerprint shows the two copies are identical. It does not show the rules are wise, and the worker's copy is not tested here. Sealed copy, working copy, and matching fingerprint are the substance of this record.
 
 ```mermaid
 flowchart LR

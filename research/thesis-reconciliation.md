@@ -21,9 +21,9 @@
 
 # 📖 How to use the thesis
 
-The thesis tells the research story behind ALLIS. It contains theory, designs, metaphors, and dated observations. A reader should first ask which kind of writing a chapter offers. The answer decides how much weight a sentence can carry.
+Reading the thesis well means knowing the kind of writing, its date, and its present use. Some chapters offer theory, while others describe a design. A theory should not be read as a test result. Several chapters contain observations from an earlier date. Those facts belong to their recorded day.
 
-Present facts belong to the current-state page. A chapter may describe a service, a count, or a test from an earlier date. Such a passage remains useful without describing today. When the two differ, the current-state page answers questions about the running system.
+Present facts appear on the current-state page. When the two differ, the current-state page answers questions about today. Kind, date, and present use guide a careful reader through all 55 chapters.
 
 | Kind of writing | How to read it |
 |---|---|
@@ -38,9 +38,9 @@ Present facts belong to the current-state page. A chapter may describe a service
 
 # 🏷️ Names and metaphors
 
-Several chapters use words from biology and thought. Names such as Blood-Brain Barrier, Hippocampus, and Consciousness Bridge describe software roles. They do not claim ALLIS has a body, feelings, or awareness. The metaphors help people picture a complex design.
+The names in the thesis include metaphors, changing terms, and separate systems. Blood-Brain Barrier, Hippocampus, and Consciousness Bridge are metaphors for software roles. They do not claim ALLIS has a body, feelings, or awareness. Some terms settle into one meaning over time. GBIM means the Geometric Belief Model on the present pages.
 
-Some names have also settled over time. GBIM means the Geometric Belief Model in the present pages. ALLIS, Ms. Allis, and MountainShares name three separate systems. A chapter's older wording should be read in its own setting.
+ALLIS, Ms. Allis, and MountainShares are three separate systems. Older wording should be read in its own setting. Metaphors, changing terms, and separate systems explain most of the unfamiliar names.
 
 ---
 

@@ -20,17 +20,17 @@
 
 # 💬 The match
 
-This record compares the R2 rules with the October conversation service. The service confirms the sign-in before it accepts a message. The server then adds the identity. A request without a sign-in is refused.
+The October service confirms sign-in, controls identity, and limits where identity travels. It refuses a request without a sign-in. The check comes before the message is accepted. The server adds the identity, and the browser cannot replace it. A missing user number stays `null`.
 
-The Gateway receives the identity but does not use it as an instruction. The models and the packet do not receive it. A missing user number stays `null`. These observations belong to the October programs identified below.
+The Gateway receives the identity but does not treat it as an instruction. The models and the packet do not receive it. Sign-in, identity, and travel follow the R2 rules in the reviewed programs.
 
 ---
 
 # 🔄 The December release
 
-The December release keeps the rule of server-set identity. Its files match their approved release. A line-by-line comparison with the R2 record remains separate work. The October fingerprints should not be used for December.
+The December release keeps the identity rule, matches its own files, and still needs a detailed comparison. The server remains the source of identity. A person cannot choose another identity through the browser. All 607 installed files match the approved release. Their fingerprints differ from those of the October programs.
 
-Any change to sign-in, the route, or the Gateway calls for another check. The proof does not need to change unless the rule changes. The comparison does need to change when the code changes. Both kinds of care matter.
+A line-by-line comparison with the R2 record remains separate work. Any change to sign-in or the Gateway calls for another check. A steady rule, matching files, and an open comparison describe December fairly.
 
 ---
 

@@ -20,9 +20,9 @@
 
 # 🔒 What the seal means
 
-The final seal gives the closing record one fingerprint. It fixes the results of twelve statements and fifteen formal duties. Eleven statements are proven, one is disproven, and none is undecided. Eight limits remain part of the sealed result.
+The final seal fixes the decisions, protects the record, and keeps the limits attached. Twelve statements have decisions, with eleven proven and one disproven. All fifteen formal duties are settled too. The fingerprint reveals any quiet change to the closing record. It does not make the findings broader.
 
-A seal protects the record from quiet changes. It does not make the results broader or permanent. A new program or model needs a new study. The seal keeps the old study clear for comparison.
+Eight limits remain part of the sealed result. A new program or model needs a new study. Decisions, protection, and limits give the seal its purpose.
 
 ```mermaid
 flowchart TB

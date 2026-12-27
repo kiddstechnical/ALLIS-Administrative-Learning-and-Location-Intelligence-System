@@ -21,9 +21,9 @@
 
 # 📍 The question
 
-Can reviewed map data enter live conversation on its own? The R3 family says no within its model. H_geo has a qualified static form, much like a finished map in a drawer. Live use would require opening the drawer with a separate key.
+R3 separates static maps, live conversation, and older evidence. A qualified static map works like a finished map in a drawer. Using it in conversation requires a separate key. The live packet admits no Hilbert domain. H_geo, H_p, and H_people all remain outside.
 
-The same family covers H_p and H_people. Neither one enters the modeled packet. The packet has four fields, and none belongs to a Hilbert domain. Older records cannot change the present answer.
+An older or static record cannot change the present answer. A new design would need new evidence. Static maps, live conversation, and older evidence each have their own place.
 
 | No. | Theorem | Plain meaning |
 |---:|---|---|
@@ -48,9 +48,9 @@ The same family covers H_p and H_people. Neither one enters the modeled packet. 
 
 # 📦 The packet
 
-The Judge Context Packet carries approved information to the models. Its fields cover the version, the request, the evidence, and West Virginia context. A new domain would need a new field and a new review. Leaving a field out is a decision with meaning.
+The Judge Context Packet has four fields, approved content, and a closed edge. The fields cover version, request, evidence, and West Virginia context. No other field appears in the model. Approved content has a purpose in the conversation. Its presence does not grant other permissions.
 
-Several theorems use recorded facts as inputs. For example, the model records the static map review as passed. Lean checks what follows from the record. It does not test the map data again.
+The closed edge keeps new domains from entering quietly. A new domain needs a field and a review. Four fields, approved content, and a closed edge define the packet.
 
 | Field | Purpose |
 |---|---|
@@ -63,9 +63,9 @@ Several theorems use recorded facts as inputs. For example, the model records th
 
 # ⛔ Scope limits
 
-The results describe the modeled packet. They do not forbid a future design with live H_geo. Such a design would need new rules, tests, and approval. The present proofs would still describe the present model.
+The limits of R3 involve recorded facts, future designs, and domain meaning. Some theorems begin with a recorded review of map data. Lean checks the logic and does not test the map again. The rules do not forbid a future live H_geo. Such a design would need new rules, tests, and approval.
 
-Different labels do not prove different mathematics. H_people and H_geo are separate names in the model, and their full meanings need more work. The shared H384 space does not settle the matter. Each domain still needs its own review.
+Different labels do not fully explain different domains. Each domain still needs its own mathematical and practical review. Recorded facts, future designs, and domain meaning remain outside the final promise.
 
 ---
 

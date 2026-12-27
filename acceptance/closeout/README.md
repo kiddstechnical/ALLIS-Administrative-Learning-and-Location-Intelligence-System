@@ -20,9 +20,9 @@
 
 # 📁 What a closing record does
 
-A closing record marks the end of a defined project. It names the question, the result, and the remaining limits. It works like the final page of a field study. The study ends, yet the landscape remains larger than the notes.
+A closing record states the question, reports the result, and marks the limits. The question sets the edge of the project. Work beyond the edge needs a new project and a new approval. The result includes findings the project hoped for and findings it did not. A disproven rule stays beside the proven ones.
 
-Closed does not mean the whole system is proven. It also does not permit more work under the same approval. A new question needs a new project. Negative results stay in the record beside the positive ones.
+The limits show what the project leaves open. Closed never means the whole system is proven. Question, result, and limits turn finished work into a useful record.
 
 | Record | Result |
 |---|---|

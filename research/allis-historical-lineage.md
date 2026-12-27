@@ -21,9 +21,9 @@
 
 # 🌱 A family of ideas
 
-Quantarithmia is the first idea in the line. It is an economic geographic theory about how systems become entangled. It looks at value, exchange, and need across a landscape. Mathematics helps describe those ties without replacing the people inside them.
+The lineage of ALLIS joins value, knowledge, and place. Quantarithmia studies value and exchange across a landscape. It asks how economic systems become entangled. Polymathmatic Geography gathers knowledge from many fields. History, mapping, economics, and mathematics can then examine one problem together.
 
-Polymathmatic Geography widens the view. It brings several fields to one place, much as a watershed gathers many streams. Social history, economics, mapping, and mathematics can then speak to the same problem. Place holds the conversation together.
+Place holds those ideas in a shared setting. It works like a watershed gathering many streams. Value, knowledge, and place carry the family of ideas forward.
 
 ```mermaid
 flowchart TB
@@ -43,9 +43,9 @@ flowchart TB
 
 # 🗺️ From theory to records
 
-GBIM is the Geometric Belief Model. It gives a statement about a place a structured record. The record can hold a source, a location, a time, and a level of confidence. A belief therefore stays connected to its origin.
+The path from theory to records gives a claim a location, a source, and a responsible use. GBIM, the Geometric Belief Model, connects a statement with its place. The same words may carry a different meaning somewhere else. GBIM also keeps the source, time, and level of confidence. A belief therefore stays connected to its origin.
 
-ALLIS carries the line into administration. Administrative work depends on knowing what is true, who may act, and where a rule applies. ALLIS turns those needs into evidence, permission, and location controls. The name stands for Administrative Learning and Location Intelligence System.
+ALLIS brings those records into administrative work. It asks who may act and where a rule applies. Location, source, and responsible use turn theory into practical information.
 
 | Idea | Main question |
 |---|---|
@@ -58,9 +58,9 @@ ALLIS carries the line into administration. Administrative work depends on knowi
 
 # 🔗 What the lineage shows
 
-The lineage explains the origin of ideas. It does not claim one computer program grew directly into the next. A theory can guide a design without appearing line by line in the code. The evidence pages handle claims about present programs.
+The lineage explains influence, preserves language, and respects evidence. Influence shows how one idea helps shape another. It does not mean one computer program directly becomes the next. Older language shows how the questions form. Present pages use one set of names to avoid confusion.
 
-Older words still have value. They show how the questions formed and how the work matured. Present pages use one set of names to avoid confusion. The original thesis remains unchanged for readers who want the full path.
+Evidence decides which claims describe the running system. A theory may guide a design without appearing in its code. Influence, language, and evidence each have a place in the story.
 
 [Thesis guide](thesis-reconciliation.md) · [Chapter 1](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/01-quantarithmia.md) · [Chapter 2](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/02-ms-allis-gbim.md)
 

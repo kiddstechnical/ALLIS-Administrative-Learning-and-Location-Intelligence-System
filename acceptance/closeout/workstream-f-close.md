@@ -20,9 +20,9 @@
 
 # ✅ Result
 
-Workstream F has five proof duties, named F1 through F5. All five are closed. The work belongs to one source commit, listed below. A one-time permission closes the project and cannot be used again.
+Workstream F closes five duties, uses one permission, and leaves the programs unchanged. The duties are named F1 through F5. All five belong to one source commit and carry a closed status. A one-time permission closes the project. Nobody can use the same permission again.
 
-Closing the project changes a record and not a program. No source, service, or public page changes in the final step. The result does not prove the whole system. More work under the F name would need a new scope and new approval.
+The final step changes a record and not a program. More work under the F name needs a new scope and a new approval. Five closed duties, one spent permission, and unchanged programs complete the record.
 
 ```mermaid
 flowchart LR

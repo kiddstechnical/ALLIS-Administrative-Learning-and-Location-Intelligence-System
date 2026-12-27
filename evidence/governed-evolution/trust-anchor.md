@@ -20,9 +20,9 @@
 
 # 🔑 What the record shows
 
-A signed approval needs a trusted public key for checking. The fingerprint below identifies the key used in the DGM study. The NBB and worker copies match it at the final seal. Both programs therefore check signatures against the same key.
+The public trust key helps check a signature, compare two programs, and protect the private key. A signature works like a seal on an envelope. The public key confirms who seals it and whether the contents have changed. Two programs in the study use the same public key. Their copies share one fingerprint, so both check a signature the same way.
 
-The public key can check a signature but cannot create one. The private signing key stays outside the programs and this repository. A valid signature confirms its signer and contents. The target, time, and purpose still need separate checks.
+The private key creates signatures and stays outside this repository. Anyone may see the public key without gaining the power to sign. Checking signatures, comparing programs, and protecting the private key make the public key useful and safe to share.
 
 ```mermaid
 flowchart LR

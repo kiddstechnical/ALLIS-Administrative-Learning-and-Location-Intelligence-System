@@ -20,9 +20,9 @@
 
 # ✅ What the record shows
 
-Step 17 meets every goal set for its public page. The goals cover source, privacy, matching copies, and recovery. They also cover the wall between public readers and the private system. The final record passes its own file check.
+The 25 goals cover a sound file, a safe service, and a steady recovery. A sound file has a source, an approval, and a fingerprint. Its public copy matches the original. A safe service is read-only and isolated. Visitors cannot use it to enter ALLIS.
 
-The project covers one publication path. It does not approve new public features. It also does not place the December conversation service online. A larger project would need its own goals and approval.
+A steady recovery survives a restart and returns to an earlier copy. The project approves no other public feature. Sound file, safe service, and steady recovery account for the finished work.
 
 | No. | Goal | Result |
 |---:|---|---|

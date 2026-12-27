@@ -20,9 +20,9 @@
 
 # 🧭 Drawing the line
 
-ALLIS stands for the Administrative Learning and Location Intelligence System. Its boundary includes the Gateway, the models, the evidence records, and the controls for change and publication. People, places, and institutions remain outside it. ALLIS works with information about them without owning them.
+The ALLIS boundary shows what the system contains, what it studies, and what it does not control. ALLIS contains the Gateway, the models, the evidence records, and the gates for change and publication. Those parts belong to the system. It studies information about people, places, and institutions. The information may enter only for a stated purpose.
 
-A clear edge keeps responsibility clear. The system can describe a property, yet the county and the owner keep their own powers. It can support a decision, yet a person or institution makes it. The diagram shows the edge and its crossings.
+ALLIS does not control the people or places described. A county keeps its powers, and an owner keeps a property. Contents, subjects, and limits draw a clear edge around ALLIS.
 
 ```mermaid
 flowchart TB
@@ -71,9 +71,9 @@ flowchart TB
 
 # 🧩 Three systems with separate roles
 
-ALLIS is the engineering and research platform of Kidd's Technical Services. Ms. Allis is a separate advisory system for MountainShares. MountainShares is a community economy with its own rules. The similar names do not merge the systems.
+ALLIS, Ms. Allis, and MountainShares have separate roles, rules, and authority. ALLIS is the administrative intelligence platform of Kidd's Technical Services. Its rules cover evidence, conversation, and controlled change. Ms. Allis is an advisory system for MountainShares. Her suggestion is not an approval.
 
-Permission stays within each system. Ms. Allis may explain or suggest, but a suggestion is not an approval. A vote in MountainShares does not change ALLIS. A sign-in to ALLIS gives no standing in MountainShares.
+MountainShares is a community economy with its own decisions. A MountainShares vote does not change ALLIS, and an ALLIS sign-in gives no standing there. Roles, rules, and authority remain separate even when the names sound alike.
 
 | System | Role |
 |---|---|
@@ -85,9 +85,9 @@ Permission stays within each system. Ms. Allis may explain or suggest, but a sug
 
 # 🛡️ What comes in
 
-Information enters for a stated purpose. ALLIS checks its source, subject, and permission before using it. Entry does not confirm a statement as true. It only means the statement may be considered.
+Information enters ALLIS through a check of source, permission, and privacy. Source shows where the information begins. Entry does not confirm a statement as true. Permission ties the information to a stated purpose. A new purpose needs a new decision.
 
-Private information passes through a stricter gate. Shared records may note the result of the check, but they do not carry the private words. An approved reader receives only what the task requires. Other parts of the system receive nothing.
+Privacy controls which parts may move beyond the gate. Shared records may show a result without showing private words. Source, permission, and privacy decide how information crosses the boundary.
 
 ```mermaid
 flowchart TD
@@ -135,9 +135,9 @@ flowchart TD
 
 # 🌐 What goes out
 
-An answer goes to the person who asked. A public page follows a separate path with its own review. Approved pages are read-only and reveal only selected fields. A visitor gains no access to the system behind the page.
+Information leaves ALLIS as a personal answer, a public record, or nothing at all. A personal answer goes only to the person who asked. It does not become a public page. A public record follows a separate review. Readers see selected fields on a read-only page.
 
-Publishing keeps the source and the uncertainty with the claim. A doubtful finding should not become certain because it looks polished. The two directions, reading and changing, stay apart. A public button cannot serve as a hidden control panel.
+Some information has no approval to leave. ALLIS keeps it inside and states the reason safely. Personal answers, public records, and protected information each follow a different road.
 
 ```mermaid
 flowchart TB
@@ -175,9 +175,9 @@ flowchart TB
 
 # ⏱️ Limits of place and time
 
-A local project may use only part of ALLIS. Leaving out a feature does not change the system's definition. A project may also add its own map, equipment, or partners. Those additions remain local.
+The boundary changes with the project, the program, and the passage of time. A project may use only part of ALLIS. Its local map and equipment do not redefine the platform. A program change may affect an earlier match. The changed part then needs a fresh check.
 
-Every check has a date. Programs change, permissions expire, and records grow old. An important change calls for a new comparison between the design and the running system. The boundary is a living line, checked over time.
+Time can make a permission expire or a record grow old. Dates help readers see which evidence is current. Project, program, and time make the boundary a line to check rather than assume.
 
 [Authority planes](../authority-planes.md) · [Deployment model](../deployment-model/deployment-model-overview.md) · [H_people boundary](../private-state/h-people-boundary.md)
 

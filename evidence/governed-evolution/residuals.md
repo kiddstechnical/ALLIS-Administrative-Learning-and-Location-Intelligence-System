@@ -20,9 +20,9 @@
 
 # ⛔ Eight limits
 
-Step 12 closes with eight limits in plain view. A limit does not always mean unfinished work. Some mark the edge of the study, while one records a false statement. Each has a stable name for later reference.
+The DGM limits cover missing observations, unproven safety, and a narrow setting. No real approved change has been observed. A proof cannot take the place of the missing event. Safety for every change is not proven. Whole-system safety is not proven either.
 
-The most practical limit concerns real use. No real approved change has been observed. Another limit reminds builders to plan for unfinished tasks. The rest prevent a small study from sounding larger than it is.
+The model covers eleven files from one commit. Its matches belong to their recorded date. Missing observations, unproven safety, and a narrow setting keep the study in proportion.
 
 | ID | Limit | Type |
 |---|---|---|

@@ -21,9 +21,9 @@
 
 # ✅ Result
 
-The R3 project accepts fourteen rules about Hilbert domains and the conversation packet. H_geo has a qualified static form. It does not enter live conversation. H_p and H_people also remain outside the packet.
+Lean R3 accepts rules about static maps, the conversation packet, and separate domains. H_geo has a qualified static form. The static form does not become live on its own. The modeled packet has four fields. None of the fields carries a Hilbert domain.
 
-Lean accepts all fourteen rules without unfinished steps or axioms. The result describes the packet as modeled. It does not prevent a future design with different rules. The December rebuild gives the same result.
+H_geo, H_p, and H_people remain outside the packet. Different labels keep them from being treated as one collection. Static maps, a clear packet, and separate domains define the fourteen accepted rules.
 
 ---
 

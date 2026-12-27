@@ -21,9 +21,9 @@
 
 # 🔗 Result
 
-This review compares eleven DGM source files with two running programs. Both programs match all eleven files at the recorded date. Two safety rules also match what observers see. A bad approval is rejected, and an empty work area causes no change.
+This review compares DGM files, observes two safety rules, and names one missing observation. Eleven source files form the basis of the comparison. Both running programs match all eleven at the recorded date. A bad approval is rejected. An empty work area causes no change.
 
-The review does not carry out a real approved change. T12D-A therefore keeps its machine-checked label. DGM is halted in the December release. A return would require a new comparison.
+A successful approved change has not been observed. T12D-A therefore keeps its machine-checked label, and DGM remains halted. Matching files, two observations, and one open question complete the review.
 
 ```mermaid
 flowchart LR

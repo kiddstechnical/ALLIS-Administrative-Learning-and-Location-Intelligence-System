@@ -20,9 +20,9 @@
 
 # 🔗 Why a match matters
 
-A proof can be sound while the code does something else. This record links each R2 rule to the code reviewed for it. The link works like comparing a map with the road itself. A change in the road calls for a new look.
+A match between rules and code depends on the right files, the right version, and a fresh review. The files cover the browser page, the chat route, the sign-in module, and the Gateway. Each rule has a place in them. The fingerprints identify the reviewed October version. They do not identify every December file.
 
-The reviewed code covers the browser page, the `/api/chat` route, the sign-in module, and the Gateway. The fingerprints below identify the reviewed release. They do not identify every part of the December release. A fresh comparison would bring this record up to date.
+Changed code needs another comparison. A sound proof cannot reveal a changed file. Files, version, and review keep the match reliable.
 
 | Rule | Code reviewed | Match |
 |---|---|---|
@@ -37,9 +37,9 @@ The reviewed code covers the browser page, the `/api/chat` route, the sign-in mo
 
 # 🧭 Two separate paths
 
-The message and the identity travel along different paths. The message comes from the browser and reaches the models. The identity comes from the server and stops at the Gateway. Keeping the paths apart protects both.
+The message, the identity, and the packet each follow their own path. The message begins in the browser and reaches the models. It carries the person's words. The identity begins on the server and stops at the Gateway. The Gateway does not read it as an instruction.
 
-The models never receive the identity as part of the question. The packet used for reasoning does not contain it either. The Gateway accepts the value but does not read it as an instruction. A helpful label therefore cannot turn into a hidden command.
+The packet carries approved context for reasoning. It does not contain the person's identity. Separate paths for message, identity, and packet prevent one from changing another.
 
 ---
 

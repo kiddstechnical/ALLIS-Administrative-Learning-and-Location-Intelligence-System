@@ -20,9 +20,9 @@
 
 # 💬 One front door
 
-Every ordinary question enters ALLIS through one route, `/api/chat`. The person signs in first, and the server holds the record of the sign-in. The question then moves to the Unified Gateway. Other routes, such as `/chatlight` and `/api/chat/async`, serve separate purposes.
+The front door has one route, one entry check, and one path to an answer. Every ordinary question enters through `/api/chat`. Other routes, such as `/chatlight` and `/api/chat/async`, serve separate purposes. The person signs in before the question moves ahead. The server keeps the record of the sign-in.
 
-The path after the Gateway is steady. Safety and policy checks come first, followed by the models and the LM Synthesizer. The finished answer returns to the same person. An incomplete path does not produce an answer labeled complete.
+Policy checks, models, and the LM Synthesizer follow in order. An incomplete path does not produce an answer labeled complete. One route, one check, and one path make the front door easy to follow.
 
 ```mermaid
 flowchart LR
@@ -57,17 +57,17 @@ flowchart LR
 
 # 🔑 Who is asking?
 
-The server decides who is asking. A name or number typed into the browser cannot replace the signed-in identity. If no trusted sign-in exists, ALLIS does not make one up. When the account has no single user number, the number stays empty.
+Identity in conversation comes from the server, stays separate, and never gets invented. The server decides who is asking. A name typed into the browser cannot replace the signed-in identity. Two people keep two identities throughout the exchange. Lean checks this rule in the R2 family.
 
-Two people keep two separate identities throughout the exchange. Lean checks these rules in the R2 family of six results. The proofs cover the rules as modeled. Separate records compare the rules with the running code.
+When an account has no single user number, the number stays empty. If no trusted sign-in exists, ALLIS does not make one up. Server control, separation, and honesty protect the person asking.
 
 ---
 
 # 🛡️ What a conversation cannot do
 
-Signing in opens a conversation and nothing more. It gives no power to approve a change, publish a record, or reveal SECRET information. A helpful answer also creates no lasting memory by itself. Each of those actions follows its own path.
+A conversation cannot approve a change, reveal a secret, or admit a closed domain. Signing in opens a conversation and nothing more. Approving a change follows a separate path. SECRET information also needs a separate authority. A helpful question does not unlock it.
 
-Map and people domains stay outside the packet sent to the models. H_geo, H_p, and H_people have no live field in it. A missing field means the domain is not admitted. It never means the domain is quietly present.
+H_geo, H_p, and H_people have no field in the packet sent to the models. A missing field means the domain is not admitted. Changes, secrets, and closed domains all stay beyond the reach of ordinary chat.
 
 ```mermaid
 flowchart TB

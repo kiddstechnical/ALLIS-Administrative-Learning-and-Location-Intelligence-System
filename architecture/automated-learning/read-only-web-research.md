@@ -20,33 +20,33 @@
 
 # 🌐 The plan
 
-This design lets ALLIS look for outside information when its own approved sources fall short. The approved sources always come first. A search begins only after ALLIS can name the missing fact. The feature is planned and does not run in the present release.
+Planned web research begins with local sources, seeks a missing fact, and changes nothing outside. Approved ALLIS sources always come first. A web search begins only when they fall short. The missing fact must have a name before the search starts. A clear need keeps the search from wandering.
 
-Reading is the only action allowed. The research tool cannot post, buy, send a message, or change an outside page. It also respects the access rules of each source. Passwords and keys stay out of research records and answers.
+The tool may read a page, but it cannot post, buy, or send. Passwords and keys stay out of research records. Local sources, a named need, and read-only access shape the whole plan.
 
 ---
 
 # ⏱️ The schedule
 
-A scheduler checks the list of open research needs about every five minutes. It does not roam the web on a timer. If the list is empty, nothing is searched. Each need carries a limit on sources, time, and search rounds.
+The research schedule sets a pace, limits the work, and handles delays. A scheduler checks the list of needs about every five minutes. If the list is empty, nothing is searched. Each need has a limit on sources, time, and search rounds. Repeated requests are joined together.
 
-Repeated requests are joined together. When a source is down, the tool waits longer before trying again. A failed search leaves the gap open. The scheduler has no power to save knowledge, publish a page, or change a protected record.
+When a source is down, the tool waits longer before trying again. A failed search leaves the gap open. Pace, limits, and patience keep the schedule under control.
 
 ---
 
 # 🧾 Sources and dates
 
-Each result keeps its address, title, publisher, dates, and search wording. Those details let a reader trace the claim back to its origin. Official and original sources come first when they are available. A statement from one place is not treated as evidence for another place.
+A useful source has a clear origin, a suitable place, and a current date. Origin includes the address, title, and publisher. Official and original sources come first when they are available. Place matters because a rule in one county may not apply in another. The record therefore names the area a source covers.
 
-Time matters as much as place. Breaking news ages within hours, while a law may stay current for years. Each need therefore sets its own limit for freshness. When good sources disagree, the answer shows the disagreement.
+Dates matter because news ages within hours, while a law may last for years. Each need sets its own limit for freshness. Origin, place, and date help a reader judge every source.
 
 ---
 
 # 💬 Using a result
 
-A checked result may help with the present answer and then disappear. This short use suits news, hours, and prices. It does not count as learning. Nothing moves into permanent storage without a separate review.
+A research result can support an answer, reveal a conflict, or leave a question open. A checked result may help with one answer and then disappear. This brief use does not count as learning. Good sources sometimes disagree. The answer should show the disagreement instead of hiding it.
 
-Finding nothing also has limits. A missing search result does not prove a fact is false. An unavailable page is different from an empty one. ALLIS names the difference in its answer.
+A search may also find nothing. Finding nothing does not prove a fact is false. Support, conflict, and an open question are all honest results.
 
 | Limit | Rule |
 |---|---|

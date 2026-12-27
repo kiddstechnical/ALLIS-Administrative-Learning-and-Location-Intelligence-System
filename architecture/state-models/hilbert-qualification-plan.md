@@ -20,17 +20,17 @@
 
 # 🔍 One domain at a time
 
-Each named domain needs its own review. H_geo describes places, while H_people protects information about individuals, so one test cannot settle both. The plan starts with meaning and then looks at source, use, privacy, and accuracy. H384 already supplies the common space beneath the reviews.
+The domain review plan starts with meaning, studies evidence, and ends with a clear status. Meaning comes first because H_geo and H_people hold different kinds of information. One test cannot settle both. Evidence includes the source, use, privacy, and accuracy of a domain. Older evidence may explain the design without proving present use.
 
-A review does not switch a domain on. It produces a clear record of what is known and what remains open. The present release keeps every Hilbert domain outside live conversation. Any change to this boundary needs a new release and new approval.
+The status tells whether a domain is open, limited, or outside live service. A finished review does not switch a domain on. Meaning, evidence, and status keep each review focused.
 
 ---
 
 # 🧾 Questions for every review
 
-A reviewer begins with plain questions. What is this domain, where does it come from, who uses it, and who may change it? The answers point to exact files and tests. An older record can explain a design without proving its present use.
+Every review asks what a domain is, how it works, and who may use it. A reviewer first writes a plain description. The description guides the rest of the work. The next questions trace the source code, records, and running parts. Exact files and tests support each answer.
 
-Accuracy means something different in each domain. Geographic records need the right place, scale, and date. Records about people need the right person, permission, and privacy level. No single score can cover both.
+The last questions cover privacy, permission, and conversation. Accuracy also needs a measure suited to the domain. What it is, how it works, and who may use it form the core of the review.
 
 | Review area | Main question |
 |---|---|
@@ -50,9 +50,9 @@ Accuracy means something different in each domain. Geographic records need the r
 
 # 🧭 The order of work
 
-H384 comes first and is complete as a shared space. H_geo, H_p, and H_people come next because they carry the clearest evidence and the greatest consequences. The remaining labels follow after their meanings are settled. Similar names such as H_t and H_time stay separate until evidence supports joining them.
+The order of review moves from H384 to the main domains and then to the unclear names. H384 comes first because it supplies the common space. Its twelve basic results already pass. H_geo, H_p, and H_people come next because their consequences are greatest. Each one needs its own evidence.
 
-A domain cannot approve its own review. Outside research cannot flow straight into a domain either. Each finished review may end with a limited use, a separate service, or no active use at all. An honest "not yet" is a valid result.
+Names such as H_state, H_t, and H_time still need clear meanings. Similar names stay separate until evidence supports joining them. Common space, main domains, and unclear names form the path ahead.
 
 | Domain | Present starting point |
 |---|---|

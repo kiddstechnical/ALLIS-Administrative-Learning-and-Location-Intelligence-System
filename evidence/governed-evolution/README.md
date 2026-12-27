@@ -20,9 +20,9 @@
 
 # 🔐 What this folder holds
 
-These pages support the DGM Step 12 study. The study follows a proposed change from testing to approval and use. It includes a source record, a trust record, a governance record, and a final seal. Together they show what was compared and when.
+The controlled-change folder identifies the files, checks the rules, and records the limits. Eleven source files form the study. One commit fixes their versions. Trust and governance records show which key and rules the programs use. Separate records compare the rules with observed behavior.
 
-DGM is halted in the running release. The evidence describes a design and two reviewed programs. It does not show a real approved change. The limits page keeps the missing evidence in view.
+The limits page names what the study cannot support. DGM is halted, and no real approved change is observed. Files, rules, and limits give the DGM evidence its shape.
 
 ```mermaid
 flowchart LR

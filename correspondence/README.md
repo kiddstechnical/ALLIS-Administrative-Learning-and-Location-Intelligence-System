@@ -20,9 +20,9 @@
 
 # 🔗 What correspondence means
 
-Correspondence is agreement between two descriptions of the same thing. A map can agree with a road, and a proof can agree with code. ALLIS checks each kind of agreement separately. A sound proof does not guarantee matching code.
+Correspondence compares a rule with code, code with a program, and a program with behavior. A review shows where the code carries out the rule. A sound proof does not guarantee matching code. Fingerprints show whether a program uses the reviewed files. Matching files do not prove every behavior.
 
-The check usually has three links. The first joins the rule to the source code. The second joins the code to a running program. The third joins the program to behavior someone observed.
+An observation shows what the program does under stated conditions. The observation covers only those conditions. Rule, code, program, and behavior form the chain checked by correspondence.
 
 ```mermaid
 flowchart TB
@@ -91,9 +91,9 @@ flowchart TB
 
 # 🧭 Records in this folder
 
-Each record covers one path. Some describe October programs, and their matches belong to October. The December release has a match for all 607 program files. Its links to each older rule still need separate review.
+The records in this folder have a subject, a date, and a limit. Each record follows one path, such as identity or publication. Its title names the subject. Many matches belong to October programs. The December release has a match for all 607 files, but its links to older rules need separate review.
 
-A match can end when a file changes. The older record then becomes history rather than a present fact. A new comparison restores the link. This routine keeps evidence honest over time.
+A changed file ends the earlier match. The older record then becomes history rather than a present fact. Subject, date, and limit tell a reader how to use each record.
 
 | Path | Record |
 |---|---|

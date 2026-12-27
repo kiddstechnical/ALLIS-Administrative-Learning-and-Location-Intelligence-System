@@ -21,9 +21,9 @@
 
 # ✅ Result
 
-Lean R1 covers the four principal results about authorized change. Lean accepts three theorems and one disproof. The proofs contain no unfinished steps. None of the four results depends on an axiom.
+Lean R1 confirms three theorems, one disproof, and a clean set of assumptions. The theorems cover a successful change, a bad approval, and an empty work area. Lean accepts all three. The disproof concerns the promise to finish every claimed task. Lean accepts the counterexample behind it.
 
-The December report checks the same results again, and a GitHub computer repeats the check. The meaning of each result stays the same. The proofs describe the Step 12 model rather than the whole system. DGM remains halted.
+None of the four results uses an axiom. None contains an unfinished step. Three theorems, one disproof, and clean assumptions make up the R1 result.
 
 | Result | Lean | Axioms |
 |---|---|---|
@@ -36,9 +36,9 @@ The December report checks the same results again, and a GitHub computer repeats
 
 # 🧭 How to read it
 
-A Lean pass confirms the reasoning. It does not give anyone permission to change a system. It also does not show a successful change in real operation. Separate records cover code and observations.
+A reader should separate a proof from permission, a program, and an observed event. A proof confirms reasoning within a model. It does not allow anyone to change a system. A program needs its own comparison with the model. Matching source files support the comparison.
 
-The original files are public in the Lean companion. Their names match the results in the table. A reader can rebuild them with Lean 4.34.0. The commits below identify the source of the original work.
+An observed event shows what happens in operation. No successful real change appears in this record. Permission, program, and observed event all need evidence beyond the proof.
 
 ---
 

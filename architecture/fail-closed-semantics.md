@@ -20,9 +20,9 @@
 
 # 🚦 Stopping safely
 
-Fail closed means a system stops when it lacks what it needs to continue safely. ALLIS applies this idea to privacy, change, publication, and conversation. A missing approval never becomes permission. The system also explains why it stopped, within the limits of privacy.
+Failing closed protects permission, privacy, and understanding. A missing approval never becomes permission. The system stops until the need is met. Privacy limits how much a stopped request may reveal. A message should not expose a hidden record.
 
-One word such as "failed" hides too much. A locked door, an empty room, and a washed-out road all stop a traveler for different reasons. ALLIS uses a separate label for each kind of stop. The labels help people choose the right repair.
+Understanding comes from a clear reason for the stop. A locked door, an empty room, and a washed-out road call for different repairs. Permission, privacy, and understanding all benefit from a safe stop.
 
 | State | Meaning |
 |---|---|
@@ -102,9 +102,9 @@ flowchart TD
 
 # 🔎 Similar states with different meanings
 
-Withheld and unavailable are easy to confuse. Withheld means approval is missing, while unavailable means a service cannot be reached. Saying "withheld" also does not confirm a record exists. ALLIS shares only as much detail as privacy allows.
+Withheld, unavailable, and reduced service may look alike, but each has its own meaning. Withheld means the needed approval is missing. The label does not confirm a record exists. Unavailable means a service or record cannot be reached. It says nothing about permission.
 
-Reduced service calls for its own approval. The system may answer without private memory when policy allows it. It may not skip the privacy rule and use the memory anyway. A smaller answer should say what is missing.
+Reduced service means policy allows a smaller answer. The answer should name what is missing and never sneak around a privacy rule. Separate labels for withheld, unavailable, and reduced service lead people to the right remedy.
 
 ```mermaid
 flowchart TD
@@ -136,9 +136,9 @@ flowchart TD
 
 # 🔐 Two tested examples
 
-Two DGM rules show the idea in practice. An invalid signature leads to no publication, no spent approval, and no receipt. An empty work area leads to no claim and no change. Lean checks both rules, and separate records describe matching observations.
+DGM offers examples of a rejected approval, an empty work area, and an unfinished task. An invalid signature leads to no publication and no spent approval. Lean checks the rule, and a recorded observation matches it. An empty work area leads to no claim and no change. This result also has a proof and an observation.
 
-A third result adds a warning. Claimed work does not always reach a final state, because the final step can fail. ALLIS therefore treats claimed work as unfinished until someone resolves it. DGM is halted in the running release, so these examples explain the design rather than daily activity.
+A claimed task can remain unfinished when its last step fails. People then need to review and recover it. Rejection, emptiness, and unfinished work show why one failure label is not enough.
 
 ```mermaid
 flowchart TD
@@ -165,9 +165,9 @@ flowchart TD
 
 # 🧭 Choosing a label
 
-The best label is the narrowest one supported by evidence. A known deadline problem is timed out rather than simply unavailable. Missing evidence is never success. A step outside the request is not a failure.
+A good status label is narrow, supported, and honest. A narrow label names the closest known cause. "Timed out" says more than "failed" when a deadline passes. A supported label rests on evidence. Missing evidence never counts as success.
 
-The same discipline applies to writing. A tested feature should not be called proven. A proof without a matching observation should not be called verified in operation. Uncertainty deserves a plain label in public pages too.
+An honest label also respects the limits of a test or proof. A tested feature should not be called proven. Narrow, supported, and honest labels help readers understand what happened.
 
 ```mermaid
 flowchart LR

@@ -20,9 +20,9 @@
 
 # 🔬 One clear exception
 
-The rule named P12C-09 made a broad promise. It said every claimed task would reach a completed or rejected state. One valid exception is enough to defeat a promise about every task. The record CE-001 supplies the exception.
+The counterexample tests a broad promise, supplies one exception, and settles the question. The rule P12C-09 says every claimed task reaches a final state. "Every" leaves no room for even one exception. In the example, a worker claims a task and the last step fails. The task remains claimed, neither completed nor rejected.
 
-In the example, a worker claims a task and then the final step fails. The task remains claimed. It has reached neither ending. Lean checks the example and confirms the broad promise is false.
+Lean checks the example and confirms the rule is false. The record keeps the name CE-001. A broad promise, one exception, and a settled answer make the finding clear.
 
 ```mermaid
 flowchart LR
@@ -50,9 +50,9 @@ flowchart LR
 
 # 🧭 What the exception teaches
 
-The result does not mean every task becomes stuck. Tasks can finish when the last step works. It means the design cannot promise a finish in every case. People need a way to find and recover unfinished work.
+The exception teaches builders to expect failure, plan recovery, and name rules carefully. The last step can work, but it can also fail. The design cannot promise a finish in every case. Recovery gives people a way to find unfinished work. They can then decide what should happen next.
 
-A narrower rule would say a task finishes when its final step succeeds. The narrower rule is a different statement and carries a different name. Changing the wording would not make the old promise true. The registry keeps both ideas apart.
+A narrower rule would cover only a successful last step. It would need a new name because the old rule stays false. Expecting failure, planning recovery, and naming rules carefully are the lasting lessons.
 
 | Field | Value |
 |---|---|
@@ -68,9 +68,9 @@ A narrower rule would say a task finishes when its final step succeeds. The narr
 
 # ⚖️ Limits of the finding
 
-The example lives inside the DGM Step 12 model. It does not report a real task lost in operation. It also does not show ALLIS to be unsafe or safe. It answers one question about one rule.
+The finding is limited to one model, one rule, and one kind of failure. The model belongs to DGM Step 12. DGM is halted in the running release. The rule asks whether every claimed task finishes. It does not ask whether ALLIS is safe.
 
-Negative results deserve the same care as positive ones. They warn builders where a design needs support. They also help readers judge the rest of the work. A record with no exceptions would be harder to trust.
+The failure occurs at the final step. The example does not report a real task lost in operation. One model, one rule, and one failure keep the finding in proportion.
 
 ---
 

@@ -20,9 +20,9 @@
 
 # 🗺️ One platform, many places
 
-A deployment is ALLIS set up for one place, group, or purpose. The platform supplies the shared rules for evidence, privacy, and permission. The deployment adds local data, equipment, people, and policies. Local details shape the project without changing the platform.
+A deployment joins a shared platform with local choices and a real place. The platform supplies common rules for evidence, privacy, and permission. Those rules travel from one project to the next. Local choices include data, equipment, people, and policies. They shape a project without changing the platform.
 
-Geography makes this distinction practical. A mountain town, a national park, and a university face different conditions. Their maps, partners, and equipment will differ too. The shared rules allow each place to be itself.
+A mountain town, a park, and a university face different conditions. Each one needs its own map and partners. Shared platform, local choices, and real place come together in every deployment.
 
 ```mermaid
 flowchart TB
@@ -60,9 +60,9 @@ flowchart TB
 
 # 🏛️ Local authority
 
-Outside authority stays outside. A town, landowner, agency, or nonprofit keeps the power to approve work within its own area. ALLIS records the approval but cannot create it. Approval at one site does not transfer to another.
+Local authority includes site approval, financial support, and community participation. A town, landowner, or agency approves work within its own area. Approval at one site does not transfer to another. A grant pays for a defined project. The money does not redefine the platform.
 
-Money and partnership also have limits. A grant pays for a defined project and does not redefine the platform. A partner can guide local work without controlling private records. Community members can report, teach, and maintain equipment without becoming system administrators.
+Community members can report, teach, and maintain equipment. Their work does not make them system administrators. Approval, support, and participation each have a purpose and a limit.
 
 ```mermaid
 flowchart LR
@@ -94,9 +94,9 @@ flowchart LR
 
 # 🪜 Eleven stages of a deployment
 
-Each deployment moves through eleven stages. An idea is not an approval, and an approval is not an installation. Equipment on a wall still needs setup and testing. Clear labels keep a plan from sounding like a finished service.
+A deployment moves from an idea to an approved project and then to a working service. An idea may be sound without having permission. Calling it proposed keeps the wording honest. An approved project still needs equipment, setup, and testing. Different parts may stand at different stages.
 
-Different parts can sit at different stages. The hardware may be installed while the network awaits a test. Records should name the stage of each part. A later stage needs its own evidence.
+A working service needs evidence from real use. A successful first day does not prove success everywhere. Idea, approved project, and working service should never share the same label.
 
 ```mermaid
 flowchart LR
@@ -122,9 +122,9 @@ flowchart LR
 
 # 🧾 Evidence and change
 
-Evidence begins with what exists and how it is configured. It then covers what ran, how it behaved, and what changed for people. Each layer answers its own question. A running device does not show a community benefit by itself.
+Deployment evidence covers presence, behavior, and change over time. Presence shows equipment or software is in place. It does not show the parts work. Behavior shows what happens during a test or daily use. The record names the time and conditions.
 
-Conditions also change over time. New software, equipment, or rules can call for a fresh check. Reduced service is allowed only when local policy permits it. Offline information should carry its date.
+Change over time may come from new software, equipment, or rules. A fresh check keeps old evidence from being used as new. Presence, behavior, and change give a fuller picture together.
 
 ```mermaid
 flowchart TB
@@ -149,9 +149,9 @@ flowchart TB
 
 # 🔁 Sharing a good idea
 
-A project in one place can teach another. Methods, forms, and maintenance habits often travel well. Permissions, partners, and equipment counts usually do not. A new community needs its own review before it adopts the design.
+A good idea can travel when people separate methods, local details, and fresh evidence. Methods, forms, and maintenance habits often work in more than one place. They give a new project a useful start. Permissions, partners, and equipment counts usually stay local. A new community should review each one for itself.
 
-Good transfer starts with four questions. What belongs to the platform, what belongs to the first place, which evidence still applies, and what needs a new test? Honest answers protect the second community from borrowed assumptions. They also make the first project more useful.
+Fresh evidence shows whether the idea works in its new setting. Success in one valley does not promise success in the next. Methods may travel, details may change, and evidence must begin again.
 
 ```mermaid
 flowchart LR

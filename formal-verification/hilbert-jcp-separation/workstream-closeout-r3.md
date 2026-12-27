@@ -21,9 +21,9 @@
 
 # ✅ Result
 
-Lean R3 covers fourteen rules about Hilbert domains and the conversation packet. Lean accepts all fourteen. The proofs have no unfinished steps and use no axioms. The December report and the GitHub rebuild agree.
+Lean R3 confirms a static relation, a closed packet, and separate labels. The static relation joins H_App and H_geo within the model. H_geo also has a qualified static layer. The packet has four fields and no Hilbert field. H_geo, H_p, and H_people do not enter.
 
-The results keep two facts together. H_geo has a qualified static form, and H_geo is not part of live conversation. Both statements are true at once. Dropping either one would tell only half the story.
+Separate labels keep H_geo apart from H_p and H_people. Lean accepts all fourteen rules without an axiom. Static relation, closed packet, and separate labels form the R3 result.
 
 | Subject | Results |
 |---|---:|
@@ -37,9 +37,9 @@ The results keep two facts together. H_geo has a qualified static form, and H_ge
 
 # 🧭 What stays open
 
-Live H_geo is deferred to a later release. It would need a packet field, a chain of approval, a match to its review record, and a match to its owner. The model lists those conditions. None of them is in place for live use.
+Open work includes live H_geo, program matching, and a future packet design. Live H_geo needs a field, approval, a matching review record, and a matching owner. None of those conditions is in place for live use. Program matching compares the rules with present code. A proof cannot inspect a computer by itself.
 
-The work also leaves the running program to other evidence. A proof cannot inspect a computer. A code comparison and a live observation answer those questions. Any new packet design calls for a new set of rules.
+A future packet may carry different information. It would need its own rules and tests. Live H_geo, program matching, and packet design remain separate tasks.
 
 ---
 

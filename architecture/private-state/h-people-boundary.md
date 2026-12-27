@@ -21,9 +21,9 @@
 
 # 👤 Information about people
 
-H_people is the protected area for information connected to a person. It is not a public directory or a general profile. A record's presence gives no one the right to read, use, or share it. Each of those actions needs its own permission.
+H_people protects information about individuals through a closed area, a clear purpose, and a separate permission. It is not a public directory or a general profile. Ordinary conversation leaves it closed. A record's presence gives no one the right to use it. Each request must state why the information is needed.
 
-The running release keeps private memory closed during ordinary conversation. A signed-in person needs a separate permission before ALLIS reads from it. The acceptance test shows one permitted reading under a one-time permission. A second reading requires a new permission.
+A signed-in person still needs permission before ALLIS reads a private memory. The acceptance test shows one permitted reading, and a second reading needs a new permission. A closed area, a clear purpose, and a separate permission protect the people behind the records.
 
 ```mermaid
 flowchart LR
@@ -54,9 +54,9 @@ flowchart LR
 
 # 🔒 Three tiers
 
-SECRET is the most protected tier. It covers identity records, exact locations, and similar material. Ordinary conversation cannot reveal it. Its release requires verified legal authority, a matching subject, the least necessary detail, and a permanent audit record.
+The three tiers of H_people are SECRET, PRIVATE, and PUBLIC. SECRET covers identity records, exact locations, and similar material. Its release needs verified legal authority, a matching subject, the least necessary detail, and an audit record. PRIVATE covers information a person may use in an approved conversation. Using a private fact does not make it public.
 
-PRIVATE covers information a person may use in an approved conversation. PUBLIC covers information meant for anyone to see. Using a private fact in an answer does not make it public. A move between tiers calls for a separate decision.
+PUBLIC covers information meant for anyone to see. A record still needs its source and date after it becomes public. SECRET, PRIVATE, and PUBLIC each call for a different level of care.
 
 | Tier | Example | Ordinary conversation |
 |---|---|---|
@@ -68,9 +68,9 @@ PRIVATE covers information a person may use in an approved conversation. PUBLIC 
 
 # 🔑 Identity, use, and sharing
 
-Identity must come from a trusted sign-in. A name typed into a message is only a claim. After identity, ALLIS checks the purpose, the scope, and the time. Sharing is a further question, since permission for one recipient does not cover another.
+Identity, use, and sharing are three separate decisions. Identity comes from a trusted sign-in. A name typed into a message is only a claim. Use depends on the purpose, scope, and time. An expired or withdrawn permission no longer works.
 
-An expired, withdrawn, or already used permission does not work. ALLIS then stops and names the reason in a safe way. It may continue without private information when policy allows. It does not look at the record first and ask later.
+Sharing depends on the person who will receive the information. Permission for one recipient does not cover another. Separate decisions about identity, use, and sharing prevent one yes from opening every door.
 
 ```mermaid
 flowchart TD
@@ -97,9 +97,9 @@ flowchart TD
 
 # ✂️ Using as little as possible
 
-Permission does not open the whole collection. ALLIS selects only the records needed for the stated purpose. It then removes extra detail before the information reaches an approved reader. A smaller piece carries less risk.
+Careful use means choosing fewer records, removing extra detail, and limiting where the information goes. Permission does not open the whole collection. ALLIS selects only what the purpose requires. It then removes details the answer does not need. A smaller piece carries less risk.
 
-Private text stays out of shared packets, public searches, maps, research, and ordinary logs. A shared record may show a status such as complete or withheld. It does not carry the private words or a person's direct identity. The diagram separates the safe record from the private content.
+Private words stay out of shared packets, public searches, maps, and ordinary logs. A shared record may show a status without showing the private content. Fewer records, less detail, and fewer destinations keep private information contained.
 
 ```mermaid
 flowchart LR
@@ -140,9 +140,9 @@ flowchart LR
 
 # 💾 Saving a memory
 
-Reading and saving are different actions. A possible memory first waits in a staging area. Reviewers check its source, ownership, consent, and time limit. Only an approved memory moves into lasting storage.
+Saving a memory requires a waiting area, a review, and a lasting approval. A possible memory first waits apart from permanent storage. Waiting never counts as approval. Reviewers check its source, ownership, consent, and time limit. A large group of waiting records earns no special treatment.
 
-Staging never counts as approval. A large or old group of waiting records earns no special treatment. Keeping a memory also does not grant permission to share it. Each record can expire or be withdrawn under its own rules.
+Approval allows a memory to move into lasting storage. The record can still expire or be withdrawn. Waiting, review, and approval make saving a careful choice.
 
 ```mermaid
 flowchart LR
@@ -174,9 +174,9 @@ flowchart LR
 
 # 📐 The proposed geometry
 
-Lean checks two rules related to this boundary. Ordinary chat gives no authority to disclose SECRET information, and H_people is not admitted to the modeled packet. Both results pass in the December report. They describe the rules as modeled, not every line of running code.
+The mathematics near H_people includes two proven rules, one proposal, and a practical safeguard. Lean shows ordinary chat gives no authority to disclose SECRET information. It also shows H_people is outside the modeled packet. A proposal gives each person a separate 384-dimensional space. In this picture, two people's memories never overlap.
 
-A further proposal gives each person a separate 384-dimensional space. In this picture, one person's memories never overlap with another's. The proposal awaits its first full check in Lean. The running system stores governed records instead, and its protection does not depend on the proposed geometry.
+The proposal awaits its first full check in Lean. The running system uses governed records, so its protection does not depend on the proposal. Proven rules, an open proposal, and a practical safeguard should not be confused.
 
 [Location privacy](kyc-location-conversational-context.md) · [Fail-closed guide](../fail-closed-semantics.md) · [R2 theorem registry](../../formal-verification/conversational-admission/theorem-registry.md) · [R3 theorem registry](../../formal-verification/hilbert-jcp-separation/theorem-registry.md)
 

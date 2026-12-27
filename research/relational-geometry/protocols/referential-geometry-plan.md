@@ -21,9 +21,9 @@
 
 # 🔬 Purpose
 
-This plan tests whether an answer depends on the right connection between facts. It keeps the facts in place and changes only selected links. The method separates having information from having it properly arranged. The plan does not permit anyone to run the test.
+The plan compares information, arrangement, and performance. Information includes the names and facts in a record. The test keeps them in place. Arrangement describes which facts are connected. Only selected connections change.
 
-The main hypothesis predicts a focused effect. Changing a needed link should hurt performance more than changing an unrelated one. The opposing hypothesis predicts little difference. Both outcomes would be useful.
+Performance shows whether the answer still fits the supplied evidence. The plan predicts a stronger effect when a needed connection changes, but it does not approve a test. Information, arrangement, and performance form the core comparison.
 
 ```math
 H_1:\; \Delta_{needed} > \Delta_{unrelated}, \qquad H_0:\; \Delta_{needed} \approx \Delta_{unrelated}
@@ -33,9 +33,9 @@ H_1:\; \Delta_{needed} > \Delta_{unrelated}, \qquad H_0:\; \Delta_{needed} \appr
 
 # 🗂️ The data
 
-Good test data contains several separate relationships. A gauge record, for example, may link to a point, a county, a river, a source, and a time. Independent public records should confirm each link. Names must not give away the answer, as a hospital named after its city would.
+Suitable data has several relationships, trusted sources, and few hidden clues. A gauge record may connect to a river, a county, and a date. Several relationships let researchers change one while keeping the rest. Independent public records should confirm each link. Every source also needs permission for the planned use.
 
-No data set has been selected. Candidates include geographic names, bridges, stream gauges, waterways, and historic places. Every candidate needs a source, a permitted use, a file list, and a fingerprint. Selection comes before the method is fixed.
+A place name inside a hospital's name may give away its location. Such clues can make a damaged link look harmless. Relationships, trusted sources, and hidden clues guide the search for data.
 
 | Relationship | Question |
 |---|---|
@@ -49,9 +49,9 @@ No data set has been selected. Candidates include geographic names, bridges, str
 
 # ⚖️ Three matched versions
 
-Each record appears in three versions. The first keeps every link correct. The second changes a link outside the question, and the third changes the link needed to answer. Matching the versions lets each record serve as its own comparison.
+The matched design uses a correct version, an unrelated change, and a needed change. The correct version keeps every link in place. It gives each record its own starting score. The unrelated change alters something outside the question. It shows whether any change at all causes harm.
 
-Other conditions stay the same. The names, number of links, question, model, and settings do not change. A shuffle uses a recorded seed so others can repeat it. A machine check confirms only the planned link has moved.
+The needed change alters the link behind the answer. All other settings stay the same, and a recorded seed lets others repeat the work. Correct, unrelated, and needed versions make a fair comparison possible.
 
 ```math
 \Delta_i^{R} = Y_i^{C} - Y_i^{R}, \qquad \Delta_i^{I} = Y_i^{C} - Y_i^{I}
@@ -68,9 +68,9 @@ Other conditions stay the same. The names, number of links, question, model, and
 
 # 📏 Judging the answers
 
-A strong answer says no more than the evidence allows. It may name the right place, state uncertainty, or say the information is incomplete. An honest "cannot tell" can be the best answer. Unsupported detail counts as an error even when it sounds confident.
+A good score considers support, uncertainty, and the difference between two truths. Support means the answer says no more than the evidence allows. Extra detail counts as an error when it lacks support. Uncertainty may be the best answer when a link is missing. The score should reward an honest "cannot tell."
 
-The plan keeps two truths apart. One is the real relationship in the world. The other is the relationship supplied in the test. A system may follow the supplied link, notice the conflict, or rely on outside knowledge, and each response receives its own label.
+One truth comes from the real world, and another comes from the test record. A system may follow the test, notice a conflict, or use outside knowledge. Support, uncertainty, and two kinds of truth should all shape the score.
 
 | Measure | Definition |
 |---|---|
@@ -83,17 +83,17 @@ The plan keeps two truths apart. One is the real relationship in the world. The 
 
 # 🔁 Restoration and focused effects
 
-A stronger test changes a link and then restores it. The answer should change and then return. Other abilities should stay fairly steady. This pattern would point to the link rather than a general disturbance.
+Stronger evidence would show change, recovery, and a focused effect. A changed link should alter the answer. The change should appear again when others repeat the test. Restoring the link should bring the supported answer back. Other abilities should remain fairly steady.
 
-Tests can also compare kinds of links. A changed place should affect a place question more than a time question. A changed date should do the reverse. A pattern running along the diagonal of the results table would support a focused effect.
+A place link should affect a place question more than a time question. A date link should show the opposite pattern. Change, recovery, and focus together would support the idea better than one low score.
 
 ---
 
 # 🔒 Conditions before a run
 
-Several choices must be fixed before any test begins. They include the questions, data, sample size, scoring, model version, and statistical method. Reviewers should not know which version they are scoring. Any later change needs a written amendment.
+A run needs fixed choices, blind review, and careful statistics. The data, questions, scoring, and model version must be settled first. A later change needs a written amendment. Reviewers should not know which version they are scoring. Their expectations could otherwise shape the result.
 
-Matched records call for a paired analysis. Possible methods include paired proportions, mixed-effects models, bootstrap intervals, and permutation tests. The report should show the size and uncertainty of an effect along with any significance test. Mixed and negative results stay in the record.
+Matched records call for paired methods, such as paired proportions or permutation tests. The report should show the size and uncertainty of any effect. Fixed choices, blind review, and careful statistics protect the finding.
 
 | Gate | Status |
 |---|---|
@@ -107,9 +107,9 @@ Matched records call for a paired analysis. Possible methods include paired prop
 
 # ⛔ What would weaken the idea
 
-The hypothesis weakens if a needed link has no repeatable effect. It also weakens if unrelated changes do equal harm. Results explained by wording, length, or one fragile prompt would not support it. Failure to recover after restoration would raise further doubt.
+The idea would weaken through no effect, a general effect, or an effect with another cause. A needed link may show no repeatable influence. The main hypothesis would then lack support. Unrelated changes may cause equal harm. Such a pattern would point to general confusion.
 
-A favorable result would remain narrow. It would show one relationship matters for one system, data set, and task. It would not prove all meaning or intelligence depends on geometry. A wider claim would need wider tests.
+Wording, length, or one fragile prompt may explain the result instead. Even a favorable finding would cover only its own system, data, and task. No effect, a general effect, or another cause would each call the idea into question.
 
 [Relational geometry](../README.md) · [Research foundations](../../README.md)
 

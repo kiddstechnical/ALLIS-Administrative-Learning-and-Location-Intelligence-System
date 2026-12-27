@@ -20,9 +20,9 @@
 
 # 🧠 Three streams of reasoning
 
-ALLIS design work describes three reasoning streams: prefrontal, iContainers, and psychology. Each stream looks at a question from its own angle. The rejoin boundary is the place where their results come together. Think of three creeks meeting before they reach the river.
+Three streams of reasoning enter, meet, and leave as one packet. The streams are named prefrontal, iContainers, and psychology. Each one looks at a question from its own angle. They meet at the rejoin boundary, much like creeks meeting before a river. One step gathers them, and another evaluates the combined result.
 
-The combined result passes through three steps. The first step gathers the inputs, the second evaluates them, and the third emits one packet named `llm_packet`. The packet then follows the ordinary path through the Gateway. No second answer system is needed.
+The final step emits a packet named `llm_packet`. The packet follows the ordinary path through the Gateway. Three streams, one meeting place, and one packet describe the design.
 
 ```mermaid
 flowchart TB
@@ -40,9 +40,9 @@ flowchart TB
 
 # 🔗 What the boundary protects
 
-Matching names do not prove matching meanings. A variable called `psychinfo` still needs a clear link to the psychology result in the model. Reviewers trace each value from its source to its use. Producing a packet also differs from having the packet used.
+The rejoin boundary protects meaning, structure, and authority. Matching names do not prove matching meanings. Reviewers trace each value from its source to its use. The Judge Context Packet keeps its four modeled fields. A cognition result cannot add a new field on its own.
 
-The Judge Context Packet keeps its four modeled fields. A cognition result may travel inside an approved field, but it cannot add a new field on its own. Reasoning gives no permission to publish, change, or disclose anything. A failed stream needs a clear label rather than a hidden gap.
+Reasoning gives no permission to publish or change anything. A failed stream needs a clear label rather than a hidden gap. Meaning, structure, and authority stay intact when the streams come together.
 
 | Source name | Meaning in the model |
 |---|---|
@@ -54,9 +54,9 @@ The Judge Context Packet keeps its four modeled fields. A cognition result may t
 
 # 📐 The mathematics
 
-The Lean project includes models for cognitive composition, dual cortex, and threshold review. Those models pass the December report. They describe rules for combining results under stated conditions. They do not complete the link between every rule and the running program.
+The mathematics of cognition has models, a passing check, and unfinished links. Lean includes models for composition, dual cortex, and threshold review. They describe rules for combining results. The December report accepts those models under their stated conditions. A pass does not place them in the running release.
 
-The full theorem family remains open. Future work needs an exact list of accepted inputs, failure rules, and outputs. Each result then needs a comparison with the source code and a live observation. The dual-cortex design is not part of the running release.
+The links to source code and live behavior remain incomplete. Future work needs an exact list of inputs, failure rules, and outputs. Models, a passing check, and open links describe the state of the theorem family.
 
 [Theorem inventory](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/blob/main/theorems/december-inventory.md) · [Gateway to synthesis](../../correspondence/conversational-path/gateway-to-synthesis.md) · [Roadmap](../roadmap/post-conversational-qualification-roadmap.md)
 

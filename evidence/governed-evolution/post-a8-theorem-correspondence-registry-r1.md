@@ -21,9 +21,9 @@
 
 # 🔗 What the record shows
 
-A rule earns the highest label only with three kinds of evidence. It needs a proof, matching code, and a fitting observation. T12D-B and T12D-C have all three at the recorded date. T12D-A lacks the observation.
+This registry separates complete matches, a partial match, and a false rule. T12D-B has a proof, matching code, and a fitting observation. T12D-C has all three as well. T12D-A has a proof and matching code. It lacks an observed success, so it keeps a lower label.
 
-P12C-09 has a different result, because Lean confirms a counterexample. The rule stays false no matter how the program behaves on a good day. The two reviewed programs match all eleven source files. DGM is halted in the December release.
+P12C-09 has a counterexample confirmed by Lean. Good behavior on one day cannot make the rule true. Complete, partial, and false results should never share a label.
 
 | Rule | Proof | Code | Observation | Label |
 |---|---|---|---|---|

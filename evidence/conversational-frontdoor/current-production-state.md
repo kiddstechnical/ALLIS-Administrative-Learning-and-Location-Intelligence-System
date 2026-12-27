@@ -20,17 +20,17 @@
 
 # 💬 The December release
 
-The December release answers signed-in questions on a local computer. Three acceptance questions pass, and nine program parts run together. All 607 program files match the approved release. The release does not serve the public.
+The December front door is local, tested, and careful with private memory. It answers signed-in questions on one computer. The public cannot reach it. Three acceptance questions pass, and nine program parts run together. All 607 program files match the approved release.
 
-One acceptance question uses private memory under a one-time permission. The permission closes after the test. Ordinary questions do not open private memory. The activation record gives the full result.
+One test question opens private memory with a one-time permission. Ordinary questions leave private memory closed. Local, tested, and careful describe the front door in December.
 
 ---
 
 # 🗓️ The October records
 
-The October records describe a separate web service. They show a signed-in question passing through the Gateway, the models, and the writer. They also show requests without a sign-in being refused. The fingerprints below belong to those programs.
+The October records show an earlier service, a complete path, and a safe recovery copy. The service is separate from the December release. Its programs have their own fingerprints. A signed-in question passes through the Gateway, models, and writer. A request without a sign-in is refused.
 
-These records explain the design of the front door. They do not describe the December files. An earlier version of the service remains stored for recovery. Its presence is a safety measure and not a sign of failure.
+An older version stays in storage for recovery. Keeping it is a safety measure and not a sign of failure. Earlier service, complete path, and recovery copy explain the October evidence.
 
 ---
 

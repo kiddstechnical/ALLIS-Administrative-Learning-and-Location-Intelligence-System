@@ -20,9 +20,9 @@
 
 # 🔗 The match
 
-The R1 model describes how a proposed change earns approval. This record compares the model with eleven source files. Each modeled idea has a place in the code. The review covers the approval, target, starting condition, one-time use, and receipt.
+The R1 match connects approval, target, and receipt with eleven source files. The code checks an approval before publication. The approval names the proposal and its time. A second check compares the target with the expected starting file. A changed target stops the process.
 
-The match belongs to one source commit. A different version would need another comparison. The record also does not show a program running the files. DGM is halted, so the match supports study rather than daily use.
+A receipt remains after a completed change. The match belongs to one source commit, and DGM is halted. Approval, target, and receipt each have a place in the reviewed code.
 
 ```mermaid
 flowchart LR

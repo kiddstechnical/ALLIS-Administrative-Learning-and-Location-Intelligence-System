@@ -21,9 +21,9 @@
 
 # 📐 A shared space
 
-Many ALLIS records turn the meaning of text into a list of 384 numbers. H384 gives those lists one clear mathematical home. It is the space of all lists with 384 real numbers. The design is adopted, and its twelve basic results pass in Lean.
+H384 gives ALLIS a shared space, a common measure, and a limited promise. The space contains every list of 384 real numbers. Many ALLIS records use a list of this length to represent meaning. A common measure lets people compare distance in the same way. A shared map grid offers a similar benefit.
 
-A shared space works like a shared map grid. The grid lets people measure distance in the same way, but it does not say what each point means. A school and a spring can share a grid without being alike. The source and purpose of each record still matter.
+The grid does not say what each point means. A school and a spring can share it without being alike. Shared space, common measure, and limited promise explain the purpose of H384.
 
 ```math
 H_{384} = \mathbb{R}^{384}
@@ -33,9 +33,9 @@ H_{384} = \mathbb{R}^{384}
 
 # 📏 What the design covers
 
-The adopted file defines the dimension, inner product, length, and distance. It also defines normalization, which scales a vector to a length of one. The zero vector stays zero because it has no direction. Each rule has a matching theorem.
+The H384 design covers dimension, distance, and scale. The dimension is 384. Lean proves it from the definition of the space. Distance comes from the length of the difference between two vectors. Length and angle come from the standard inner product.
 
-A second file shows the space is complete, a needed property of a Hilbert space. It also adds rules for comparison and permission. Two records need compatible sources before their distance has meaning. A small distance never grants permission.
+Scale changes a vector to a length of one. The zero vector stays zero because it has no direction. Dimension, distance, and scale all have matching theorems.
 
 | Subject | Status |
 |---|---|
@@ -50,9 +50,9 @@ A second file shows the space is complete, a needed property of a Hilbert space.
 
 # ⛔ Limits of the grid
 
-Computers store rounded numbers. A theorem about exact numbers therefore does not cover every stored vector. Runtime checks can support a limited claim about particular records. They cannot stand in for a general proof.
+The limits of H384 involve rounded numbers, domain names, and permission. Computers store rounded numbers, while the theorems use exact ones. Tests can support a claim about certain records but not every record. A name such as H_geo does not prove a collection is a linear subspace. Each domain would need its own mathematical evidence.
 
-The shared space also has no opinion about names. Calling a collection H_geo does not prove it forms a linear subspace. Such a claim would need its own rules for addition and scaling. Until then, each named domain is a governed view of information.
+A small distance between two records does not permit anyone to use them. Permission remains a separate decision. Rounded numbers, domain names, and permission all lie beyond the basic space.
 
 [H384 theorem registry](../../formal-verification/h384/theorem-registry.md) · [Projection rules](hilbert-projection-interfaces.md) · [Domain review plan](hilbert-qualification-plan.md)
 

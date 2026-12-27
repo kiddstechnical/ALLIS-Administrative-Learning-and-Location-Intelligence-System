@@ -20,9 +20,9 @@
 
 # 🌈 The main idea
 
-An authority plane is a boundary between two levels of permission. Information crosses the boundary only when the right approval exists for the exact crossing. The boundary can involve a program, a policy, or a person. It works much like a border on a map, where the rules change from one side to the other.
+An authority plane separates two places, asks a question, and requires an approval. It works like a border on a map, where the rules change from one side to the other. The border may involve a program, a policy, or a person. ALLIS asks whether information may enter, change, or leave. The question changes with the crossing.
 
-ALLIS asks a new question at each border. Can this information enter, can this change take place, and can this result leave? A yes at one border does not carry over to the next. The diagram shows the full journey.
+Approval must fit the exact crossing. A yes at one border does not carry over to the next. Separate places, clear questions, and fitting approval define every authority plane.
 
 ```mermaid
 flowchart TB
@@ -61,9 +61,9 @@ flowchart TB
 
 # ↔️ Three protected crossings
 
-Admission is the first crossing. It decides whether outside or private information may enter for a stated purpose. The second crossing covers change, so it decides whether a proposal may alter a protected record. Publication is the third, and it decides what may leave for public view.
+ALLIS protects three crossings: admission, change, and publication. Admission decides whether information may enter for a stated purpose. It does not confirm the information as true. Change decides whether a proposal may alter a protected record. The approval names the target, so one record's permission does not cover another.
 
-Each crossing uses its own approval. An approval names the actor, the subject, the action, the purpose, and the time. It also names the target, so permission for one record does not cover another. Once spent or expired, an approval no longer opens the crossing.
+Publication decides what may leave for public view. Only the approved fields make the trip. Admission, change, and publication each need their own approval.
 
 | Crossing | Question |
 |---|---|
@@ -96,9 +96,9 @@ flowchart LR
 
 # 🧬 The authority stack
 
-Several ideas often get blended together in ordinary software. Identity says who someone is, while authentication checks the claim. Authorization covers an action, and disclosure covers sharing information with a certain recipient. ALLIS keeps each of these apart.
+The authority stack separates identity, permission, and disclosure. Identity says who a person is, and authentication checks the claim. Neither one approves an action. Permission allows a certain action for a certain purpose. A verified person may still hear no.
 
-The separation prevents small steps from becoming large powers. A verified person still needs approval to act. A program able to check a signature holds no power to create one. A record of an action also does not prove the action had approval.
+Disclosure decides whether a certain recipient may see the information. A person may have access to a record without having the right to share it. Identity, permission, and disclosure stay apart so small steps do not become large powers.
 
 ```mermaid
 flowchart TB
@@ -129,9 +129,9 @@ flowchart TB
 
 # 🔐 Inside and outside
 
-The write side protects what may change inside ALLIS. The read side protects what may leave. A public page can show a finished record without gaining access to the system behind it. The two sides follow similar steps in opposite directions.
+The inside and outside of ALLIS have separate paths, separate checks, and separate evidence. The write side controls what may change inside. The read side controls what may leave. A change needs approval, a correct target, and a receipt. A public page needs approval, a reduced record, and a read-only route.
 
-DGM Step 12 supplies a studied example of the write side. Publication Step 17 supplies a studied example of the read side. Both are bounded records rather than proof of the whole system. DGM remains halted in the running release.
+DGM Step 12 studies the write side, while Step 17 studies the read side. Both are limited studies, and DGM remains halted. Paths, checks, and evidence differ because reading and changing are different acts.
 
 ```mermaid
 flowchart TB
@@ -161,9 +161,9 @@ flowchart TB
 
 # 🏘️ People, places, and institutions
 
-Local governments, universities, nonprofits, and communities keep their own authority. ALLIS can organize evidence for their decisions, but it does not make those decisions for them. Community knowledge enriches the record. Taking part in a community process does not grant technical control.
+People, places, and institutions keep their own voice, authority, and responsibility. Community knowledge enriches the record with details no map can show. Taking part does not grant technical control. Governments, universities, and nonprofits hold authority within their own areas. ALLIS can organize evidence for them, but it does not decide for them.
 
-Place works the same way. A record about a property gives ALLIS no authority over the property. Location adds meaning, and it can change which rules apply. Jurisdiction still belongs to the proper institution.
+A record about a property gives ALLIS no power over the property. Responsibility stays with the proper owner or institution. Voice, authority, and responsibility remain with the people and places themselves.
 
 ```mermaid
 flowchart LR
@@ -186,9 +186,9 @@ flowchart LR
 
 # 🚦 When a crossing stops
 
-A stopped crossing has a reason, and ALLIS keeps the reason visible. The request may be denied, withheld, unavailable, or still under review. Each result tells the reader something different. A missing approval never turns into a yes.
+A stopped crossing should be safe, clear, and recoverable. Safety means a missing approval never turns into a yes. The system holds its place until the need is met. Clarity means the [reason stays visible](fail-closed-semantics.md). A request may be denied, withheld, unavailable, or under review.
 
-Some work can stop partway through. A claimed task may stay claimed if its final step fails. People then need to review and recover the task. The [fail-closed guide](fail-closed-semantics.md) defines every stopping state.
+Recovery matters because work can stop partway through. A claimed task may need a person to review and finish it. Safe stopping, clear reasons, and a path to recovery make failure manageable.
 
 ```mermaid
 flowchart TD

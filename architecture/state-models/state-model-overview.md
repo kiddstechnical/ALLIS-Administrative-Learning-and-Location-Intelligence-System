@@ -20,9 +20,9 @@
 
 # 🧠 More than stored data
 
-State means the condition of something at a given moment. For ALLIS, it includes meaning, place, time, people, and origin. A single fact may belong to all five. A flood warning, for example, has words, an area, an end time, affected people, and a source.
+The state of information includes its meaning, its setting, and its origin. Meaning tells what a statement says. A flood warning, for example, describes danger and action. Setting includes the place, time, and people affected. A true warning may still be old or apply to another county.
 
-Keeping these pieces apart makes mistakes easier to spot. A correct fact can still be old. A current fact can apply to the wrong county. A true and current fact can still be private.
+Origin names the source and the path the information follows. A reader can then judge how much trust it deserves. Meaning, setting, and origin make information more than a stored line of text.
 
 ```mermaid
 flowchart TB
@@ -105,9 +105,9 @@ flowchart TB
 
 # 🔄 How state changes
 
-A proposed change begins as a candidate. Evaluation tests the candidate, and approval permits one exact change. The system also checks the target and its condition before it acts. A receipt records the result.
+A change moves from proposal to approval to result. A proposal begins as a candidate. Testing shows how it behaves but does not approve it. Approval permits one exact change to one exact target. If the target changes first, the old approval no longer fits.
 
-Nothing moves forward by accident. A tested candidate is still not approved, and an approved change is still not complete. If the target has changed in the meantime, the old approval no longer fits. The process then stops or begins again.
+The result receives its own record. A receipt shows what the system did and when. Proposal, approval, and result stay separate so nothing moves ahead by accident.
 
 ```mermaid
 flowchart LR
@@ -147,9 +147,9 @@ flowchart LR
 
 # 🟣 Unfinished work
 
-Some work can stop in the middle. A claimed task has started but lacks a final result. ALLIS keeps this condition visible instead of calling the task complete. A person can then decide how to recover it.
+Unfinished work needs a visible state, an honest rule, and a path to recovery. A claimed task has started but has no final result. ALLIS keeps the task visible instead of calling it complete. Lean confirms a claimed task can stay unfinished when its last step fails. The example rules out any promise of automatic completion.
 
-Lean contains a useful counterexample on this point. It shows a claimed record can remain unfinished when the final step fails. The finding rules out a promise of automatic completion. It also gives recovery a proper place in the design.
+A person can review the task and decide what to do next. Recovery then becomes part of the design rather than an afterthought. Visibility, honesty, and recovery keep unfinished work from being lost.
 
 ```mermaid
 flowchart TD
@@ -179,9 +179,9 @@ flowchart TD
 
 # 🌐 Becoming public
 
-An accepted record is not automatically public. It first needs a review for privacy, source, and purpose. Only the approved fields move into a public version. The public version receives its own fingerprint.
+A record becomes public through review, reduction, and a separate copy. Review checks privacy, source, and purpose. An accepted internal record does not skip this step. Reduction leaves only the approved fields. Private details remain behind.
 
-A public page is a view of a record and not the record's owner. Reading the page changes nothing inside ALLIS. A later correction creates a new version with its own date. Readers can then tell the versions apart.
+The public copy receives its own fingerprint and date. Reading it changes nothing inside ALLIS. Review, reduction, and a separate copy protect both the record and its readers.
 
 ```mermaid
 flowchart LR

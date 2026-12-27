@@ -22,9 +22,9 @@
 
 # 🟢 The release
 
-ALLIS release R0222 is live on a local computer. Its start time is December 26, 2026, at 5:23:55 PM Eastern Time. Three acceptance questions pass before the start, and the test ends with a clean stop. Nine program parts then run together.
+Release R0222 has a recorded start, a passing test, and matching program files. It begins on December 26, 2026, at 5:23:55 PM Eastern Time. Nine program parts then run together. Three acceptance questions pass before the start. One uses private memory under a one-time permission, which closes after the test.
 
-One of the three questions uses private memory under a one-time permission. The permission closes after the test. All 607 installed program files match the approved release. The owner signs both approval roles, so the approval is not an independent review.
+All 607 installed files match the approved release. The owner signs both approval roles, so the approval is not an independent review. A recorded start, a passing test, and matching files support the live release.
 
 | Subject | Result |
 |---|---|
@@ -40,9 +40,9 @@ One of the three questions uses private memory under a one-time permission. The 
 
 # 🧠 How it answers
 
-A signed-in question enters the Unified Gateway and joins the waiting line. Fourteen models work on the graphics card while seven work on the processor. All twenty-one answers go to the LM Synthesizer. The Synthesizer writes one reply for the person who asked.
+The release answers through a waiting line, two groups of models, and one writer. A signed-in question enters the Unified Gateway and takes its place. One question is active while up to twelve wait. Fourteen models work on the graphics card, and seven work on the processor. They run without network access, and their files are read-only.
 
-The models run without network access, and their files are read-only. The waiting line passed a trial with substitute models. The trial shows order and separation rather than full capacity. A larger test with many people remains open.
+The LM Synthesizer turns all 21 responses into one reply. A trial with substitute models tests the order of the line, but not its full capacity. Waiting line, models, and writer work together on every answer.
 
 ```mermaid
 flowchart TB
@@ -71,9 +71,9 @@ flowchart TB
 
 # 🟪 The mathematics
 
-The final report covers three overlapping sets of proofs. Lean accepts every stated theorem in each set. No proof is unfinished, and the project declares no axioms of its own. A GitHub computer repeats the full check with the same results.
+The mathematics of the release covers three sets, passes two checks, and answers one kind of question. The signed release, the full project, and LiveTurn overlap. Together they hold 667 distinct stated theorems. Lean accepts every one of them on the owner's computer. A GitHub computer repeats the check with the same results.
 
-LiveTurn describes how one question is answered. Its fifteen theorems sit outside the signed release files. They describe the design rather than inspect the running code. File matching and proof checking therefore answer different questions.
+The proofs show whether the written rules follow from their assumptions. File matching answers the separate question of which programs are installed. Three sets, two checks, and one kind of question frame the mathematical record.
 
 | Set | Files | Stated theorems |
 |---|---:|---:|
@@ -86,9 +86,9 @@ LiveTurn describes how one question is answered. Its fifteen theorems sit outsid
 
 # ⛔ What remains open
 
-The release runs only on the local computer. It does not restart on its own after the computer restarts. It has no simple permission button for private memory. Other people cannot yet reach it online.
+The release still has work ahead in daily use, new features, and outside review. It does not restart on its own after the computer restarts. Other people cannot yet reach it online, and private memory lacks a simple permission button. H_geo remains outside live conversation. DGM is halted, and the proposed H_people geometry awaits its first full check.
 
-DGM is halted, and H_geo remains outside live conversation. The proposed H_people geometry awaits its first full check. The proofs do not promise a correct answer every time. The whole system remains unproven.
+No independent person has reviewed the complete set of proofs. The proofs also do not promise a correct answer every time. Daily use, new features, and outside review form the open work.
 
 [Final report](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/blob/main/source/r0222/ALLIS-FINAL-LEAN-REPORT.md) · [Public rebuild](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/actions/runs/52038667578) · [Release fingerprints](../../CURRENT.md#-identities) · [Nonclaims](../../claims/nonclaims-and-residuals.md)
 

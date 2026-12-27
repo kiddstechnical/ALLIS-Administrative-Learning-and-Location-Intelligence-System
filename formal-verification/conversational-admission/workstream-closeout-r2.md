@@ -21,9 +21,9 @@
 
 # ✅ Result
 
-Lean R2 covers six rules for a signed-in conversation. Lean accepts all six. The proofs have no unfinished steps and use no axioms. The December report and the GitHub rebuild give the same result.
+Lean R2 protects identity, separation, and authority with six proven rules. Two rules place identity under server control. A third prevents an invented user number. Another rule keeps different sessions separate. It covers the entry point and not every database.
 
-The rules protect identity, separation, and permission. They do not measure the intelligence or truth of an answer. They also do not approve a release. Those questions belong to other records.
+The last two rules deny added authority. Chat cannot govern the system or release SECRET information. Identity, separation, and authority receive clear protection in the model.
 
 | Subject | Results |
 |---|---|
@@ -36,9 +36,9 @@ The rules protect identity, separation, and permission. They do not measure the 
 
 # 🧭 A high standard for proof
 
-The project sets a strict rule for principal results. A proof must do more than compile. It must also show which assumptions Lean uses. An unexpected axiom calls for a closer look before the result is accepted.
+A strong proof has complete steps, visible assumptions, and a repeatable result. Lean rejects a proof with a gap. All six R2 proofs are complete. The project checks which axioms each result uses. These six use none, while other project results name standard principles.
 
-This standard applies to the six results here. Other parts of the full project use standard Lean principles, and the inventory names them. Using such a principle is ordinary mathematics and not an error. Naming it helps readers judge the result.
+A GitHub computer repeats the R2 check. Readers can also rebuild the public files themselves. Complete steps, visible assumptions, and repeatable results set a high standard.
 
 ---
 

@@ -20,9 +20,9 @@
 
 # 🔬 The plan
 
-The Automated Learning Graph is a plan for filling gaps in what ALLIS knows. It begins when available information cannot answer a question well. ALLIS then names the missing piece and sets limits on the search. This feature is a design and does not run in the present release.
+The Automated Learning Graph is a plan to notice a gap, limit a search, and answer honestly. A gap appears when present information cannot answer a question well. ALLIS then names the missing piece. The search stays as small as the question allows. It sets limits on sources, time, and subject.
 
-A gap is an honest result, not a failure. The system may answer with what it has, ask for review, or say the information is unavailable. It never fills a gap with a guess dressed as fact. The search stays as small as the question allows.
+An honest answer may say the information is unavailable. A guess never takes the place of a fact. Noticing gaps, limiting searches, and answering honestly guide this planned feature.
 
 ```mermaid
 flowchart TB
@@ -54,9 +54,9 @@ flowchart TB
 
 # 🧪 From candidate to knowledge
 
-Every new item enters as a candidate. A candidate keeps its source, date, place, search wording, and a record of any changes. Reviewers compare it with the original need and with other sources. The result may be rejected, unresolved, useful for one answer, or ready for a later admission review.
+New information passes through origin, comparison, and approval before ALLIS can keep it. Every item begins as a candidate with a source, date, and place. Its search wording and later changes stay attached. Reviewers compare the item with the need and with other sources. Conflicting sources remain visible.
 
-Confidence and permission stay separate. A strong source can support an answer without earning a permanent place in the system. Admission needs its own approval, along with a receipt. Conflicting sources stay visible instead of being blended into one claim.
+Approval decides whether the item may be stored. A strong source may support one answer without earning a permanent place. Origin, comparison, and approval separate a candidate from lasting knowledge.
 
 ```mermaid
 flowchart LR
@@ -75,9 +75,9 @@ flowchart LR
 
 # 📍 Choosing the right home
 
-Meaning decides where accepted information belongs. A map feature may suit H_geo, while a government record may suit a civic collection. Similar vectors alone do not settle the choice. Some information belongs nowhere permanent, such as a weather report or a passing price.
+The right home for information depends on meaning, privacy, and duration. A map feature may suit H_geo, while a government record may suit a civic collection. Similar numbers do not settle the choice. Information about people calls for extra care. A public fact does not enter H_people on its own.
 
-Information about people calls for extra care. A fact found in public does not become part of H_people on its own. Research also cannot create or reveal a SECRET record. Each domain sets its own rules for entry.
+Some facts, such as a weather report, lose their value quickly. Those facts may serve one answer and then disappear. Meaning, privacy, and duration point each item toward its proper home.
 
 | Outcome | Meaning |
 |---|---|

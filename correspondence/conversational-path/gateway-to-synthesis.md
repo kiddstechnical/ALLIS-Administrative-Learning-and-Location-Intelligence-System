@@ -20,9 +20,9 @@
 
 # 🧠 The path
 
-The Unified Gateway accepts a question and sends it through a policy check named BBB. The question then goes to 21 models. Fourteen use the graphics card, and seven use the processor. The LM Synthesizer turns their responses into one answer.
+The path from question to answer includes a policy check, 21 models, and a final writer. The Unified Gateway accepts the question and sends it to a check named BBB. An unfinished check does not become a complete answer. Fourteen models use the graphics card, and seven use the processor. The service name `llm20production` is a label and not a count.
 
-The service name `llm20production` is a label and not a count. The December release has 21 models. An answer moves ahead only when the required work is complete. The final answer returns to its owner.
+The LM Synthesizer joins the responses into one reply. The reply returns to the person who asked. Policy check, models, and writer form the full path.
 
 ```mermaid
 flowchart LR
@@ -36,9 +36,9 @@ flowchart LR
 
 # 🧾 The evidence
 
-Two sets of evidence support this path. An October record shows a completed request through the services named above. The December acceptance test shows three completed questions. Each set belongs to its own programs and date.
+The evidence for this path comes from October, from December, and from its own stated limits. An October record shows a completed request through the named services. Its fingerprints belong to those programs. The December test shows three completed questions. Those results belong to release R0222.
 
-A completed path does not judge the answer's truth. It shows the parts worked in order. Accuracy needs questions with known answers and careful review. Such testing remains open.
+A completed path shows the parts work in order. It does not judge whether the answer is true. October evidence, December evidence, and clear limits should stay together.
 
 ---
 

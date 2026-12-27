@@ -20,9 +20,9 @@
 
 # 📍 Place without exposure
 
-Many questions depend on location. A person asking about "my county" needs an answer for the right county, not a display of a home address. This plan lets ALLIS use a general area while the exact location stays protected. The feature is planned and is not active in the present release.
+The location privacy plan protects an exact address, uses a general area, and relies on a verified source. A question about "my county" needs the right county and not a home address. The exact address stays in the SECRET tier. The general area gives the answer enough context. Nothing more detailed needs to move forward.
 
-The exact address comes from a verified identity record, often called a KYC record. It belongs to the SECRET tier of H_people. Technical access does not change the tier. A web clue or a guess never replaces the verified record.
+The address comes from a verified identity record, often called a KYC record. A guess or web clue never replaces it, and the feature remains planned. Protected address, general area, and verified source work together in the design.
 
 ```mermaid
 flowchart LR
@@ -38,9 +38,9 @@ flowchart LR
 
 # ✂️ Only the detail a question needs
 
-Geographers choose a scale to fit the question, and this plan does the same. A state law calls for a state. A county service calls for a county. Neither one calls for a street.
+The right level of detail depends on the question, the community, and the reader. A state law calls for a state. A county service calls for a county, and neither one calls for a street. Community size matters because a general area can still point to one person. A small town may need an even broader description.
 
-A general area can still identify someone in a small community. The review therefore considers the person and the place together. The model should receive the general area and never the raw address. Any larger use needs a new review.
+The reader matters because each recipient needs a separate permission. The model should receive the general area and never the raw address. Question, community, and reader decide how much detail is enough.
 
 | Question | Suitable detail |
 |---|---|
@@ -52,9 +52,9 @@ A general area can still identify someone in a small community. The review there
 
 # 🔐 Use is not disclosure
 
-ALLIS may use a place to choose the right answer without naming it. Using the place does not make it public. The first version should keep the area for one request and then discard it. Longer storage needs its own purpose, time limit, and approval.
+Using a location requires a purpose, a time limit, and a barrier to disclosure. The purpose explains why the answer needs a place. A new purpose calls for a new decision. The first version should keep the area for one request and then discard it. An older record also needs a date because people move.
 
-Location stays out of public search, research collections, and learning records. An old location may be wrong, so the record needs a date. A missing permission means ALLIS answers without the location. A mismatch between the person and the record stops the use entirely.
+ALLIS may use a place without naming it in the answer. The place never enters public search, research, or learning records. Purpose, time, and a firm barrier separate use from disclosure.
 
 [H_people boundary](h-people-boundary.md) · [Fail-closed guide](../fail-closed-semantics.md) · [Roadmap](../roadmap/post-conversational-qualification-roadmap.md)
 

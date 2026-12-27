@@ -20,17 +20,17 @@
 
 # 📌 A fixed point
 
-Surveyors begin from a known marker. ALLIS does the same with a reference record. The record names one exact version of a source, proof, or program. Later measurements can then refer to the same object.
+A reference record gives ALLIS a fixed point, a clear scope, and a basis for measurement. Surveyors begin from a known marker, and ALLIS begins from one exact version. A commit or fingerprint identifies it. The scope tells which source, proof, or program is under study. It also tells what lies outside.
 
-The marker and the measurements are different things. The record tells what was studied. The evidence tells what was found. A good marker does not guarantee a favorable result.
+Later measurements refer back to the same object. A good marker still does not guarantee a favorable result. Fixed point, scope, and measurement make later findings easier to trust.
 
 ---
 
 # 🧭 Choosing the right marker
 
-The question decides which record to use. A question about chat identity belongs with R2, and one about maps belongs with R3. The December release has its own fingerprints. Using the wrong marker leads to the wrong conclusion.
+Choosing a reference record depends on the question, the date, and the object. A question about chat identity belongs with R2. A question about maps belongs with R3. An October match should not stand in for a December match. The date protects readers from borrowed evidence.
 
-A change to an important file creates a new object. The older marker remains valid for its own work. The new object needs its own review. The diagram helps match a question with its record.
+A changed file creates a new object with its own fingerprint. The older marker remains valid for its own work. Question, date, and object lead a reader to the right record.
 
 ```mermaid
 flowchart TD

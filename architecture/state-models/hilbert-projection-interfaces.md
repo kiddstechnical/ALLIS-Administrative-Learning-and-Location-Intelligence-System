@@ -20,9 +20,9 @@
 
 # 🧭 What the names mean
 
-ALLIS uses names such as H_geo and H_people for different kinds of information. Each name refers to a governed view, much like a layer on a map. A road layer and a flood layer may share a grid while serving separate needs. The name alone does not prove any mathematical property.
+A named domain has a subject, a record, and a boundary. The subject tells what kind of information the domain holds. H_geo concerns places, while H_people concerns individuals. The record names the source, maker, user, and privacy level. Lean models part of this record.
 
-This page describes the common record for every domain. The record names the subject, source, maker, user, privacy level, and limits. A Lean module models part of this record and its permission rules. The live conversation does not use these domains.
+The boundary shows where the domain may operate. None of the named domains enters live conversation today. Subject, record, and boundary explain a domain better than its name alone.
 
 | Domain | Meaning | In live conversation |
 |---|---|---|
@@ -39,17 +39,17 @@ This page describes the common record for every domain. The record names the sub
 
 # 🔗 Fair comparison
 
-A distance between two vectors has meaning only under the right conditions. Both vectors need the same producer rules and compatible subjects. The comparison also needs its own permission. Lean checks these conditions in the `HilbertFoundations` module.
+A fair comparison needs the same method, a compatible meaning, and permission. Two vectors should come from the same producer rules. Different methods can give the same numbers for different reasons. Their subjects should also make sense together. A distance between unrelated records may have no useful meaning.
 
-One example uses two identical vectors from different producers. The numbers match, yet the comparison is still refused. The result teaches a useful lesson about data. Equal numbers do not guarantee equal meaning.
+Permission decides whether anyone may make the comparison. The Lean module `HilbertFoundations` includes an example where equal vectors are still refused. Method, meaning, and permission matter as much as the numbers.
 
 ---
 
 # 🛡️ Six separate permissions
 
-Quality and permission remain apart. A record may pass every check and still have no approval for a certain use. Saving, reading, using in context, sharing, entering the packet, and publishing are six different actions. Permission for one says nothing about the others.
+Permission in this design covers keeping, using, and sharing information. Keeping includes saving a record and retrieving it later. Those are two separate actions with separate approvals. Using includes support for an answer and entry into the packet. A useful record may still have no approval for either one.
 
-Private views also follow the least-detail rule. A view may hide, group, or shorten information before anyone sees it. Such a view need not be a linear projection in the mathematical sense. Any stronger claim must wait for a separate proof.
+Sharing includes disclosure to a person and publication to everyone. Approval for a private reader does not reach the public. Keeping, using, and sharing divide into six actions, and none approves another.
 
 | Action | Needs its own permission |
 |---|---|

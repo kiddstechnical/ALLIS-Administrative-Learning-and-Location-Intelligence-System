@@ -21,9 +21,9 @@
 
 # 📦 The match
 
-This record compares the R3 rules with the code building the conversation packet. The function `build_judge_context_v2` returns four fields. No field belongs to H_geo, H_p, or H_people. The reviewed candidate and running versions share the same structure.
+The R3 match covers the packet builder, its four fields, and the domains left outside. The function `build_judge_context_v2` creates the conversation packet. The reviewed versions share the same structure. The four fields carry the version, request, evidence, and West Virginia context. No field carries a map or people domain.
 
-The match belongs to the October programs. It shows absence from one packet and not absence from the whole system. H_geo still has a static form elsewhere. H_people still has protected records elsewhere.
+H_geo, H_p, and H_people remain outside this packet. They may still exist in other parts of the system. Builder, fields, and absent domains agree with the R3 rules at the recorded date.
 
 | Field | Present |
 |---|---|

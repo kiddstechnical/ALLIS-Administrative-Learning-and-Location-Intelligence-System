@@ -21,9 +21,9 @@
 
 # 🧩 One picture from many records
 
-The December release is the running system. Around it stand the proofs, the source records, the privacy rules, and the publication record. Each one supports a different part of the picture. No single record can stand in for the others.
+The current system joins a running release, a mathematical record, and a set of older studies. Release R0222 is the system in operation. It holds 607 program files, 21 models, and nine running parts. Lean supports its rules with 667 stated theorems. Each theorem covers its own assumptions.
 
-The release joins 607 program files, 21 models, and nine running parts. Lean supports the rules with 667 stated theorems. Older projects explain where many of the rules began. DGM and Step 17 have their own dates and limits.
+Older studies explain where many of the rules began. DGM and Step 17 keep their own dates and limits. Release, mathematics, and older studies form one picture from many records.
 
 | Layer | Present record | State |
 |---|---|---|
@@ -40,9 +40,9 @@ The release joins 607 program files, 21 models, and nine running parts. Lean sup
 
 # 🔗 What links to what
 
-A link between two records needs its own evidence. A proof links to code through a review. Code links to a running program through matching fingerprints. A behavior links to both through an observation.
+A strong claim links a rule to code, code to a program, and a program to behavior. A review joins the rule with the source code. The review shows where each idea appears. Matching fingerprints join the code with a running program. They show the same files are present.
 
-A gap in one link does not break the others. T12D-A has a proof but no live success on record, so its label stays lower. T12D-B and T12D-C have all three links at their recorded date. The ladder below keeps those levels in order.
+An observation joins the program with what it does. T12D-B and T12D-C have all three links, while T12D-A still lacks a live success. Rule, code, program, and behavior need every link before a claim earns the highest label.
 
 ```mermaid
 flowchart BT
@@ -69,9 +69,9 @@ flowchart BT
 
 # 🔄 When something changes
 
-An important change calls for a fresh look. The first step names the part affected. The next steps collect evidence, repeat the match, and issue a new record. The older record stays available.
+A change to ALLIS calls for a named part, fresh evidence, and a new record. The first step identifies what changed. A new program file, for example, has a new fingerprint. Fresh evidence shows how the changed part behaves. The release also needs its three-question test and owner approval again.
 
-The rule applies to the December release too. A new program file creates a new fingerprint. The release then needs its three-question test and owner approval again. This routine keeps the description close to the real system.
+A new record then takes its place beside the old one. Readers can see what was true before and what is true now. Naming the part, testing it, and recording it keep the description close to the real system.
 
 ```mermaid
 flowchart LR

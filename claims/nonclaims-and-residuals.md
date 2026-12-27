@@ -20,9 +20,9 @@
 
 # ⛔ Why limits matter
 
-Every good map shows where the survey ends. This page does the same for ALLIS. It names the claims the evidence does not support. A limit is not always a flaw, since some mark work outside a study's purpose.
+Limits help readers see what is unproven, what is unseen, and what is false. Unproven means the needed mathematics is missing. It does not mean the statement is false. Unseen means no one has observed the event. It does not mean the event is impossible.
 
-The words need care. "Not proven" is different from "false," and "not observed" is different from "impossible." One statement here is false, and the record says so. The rest are open, outside the study, or tied to a date.
+False means a counterexample defeats the statement. One rule in this record is false, and its name stays in view. Unproven, unseen, and false are different words because they describe different limits.
 
 ```mermaid
 flowchart TB
@@ -64,9 +64,9 @@ flowchart TB
 
 # 🟢 The running release
 
-The December release answers signed-in questions on a local computer. It does not serve the public or restart on its own. It has no simple permission button for private memory. The waiting line passed a trial with substitute models, so heavy use by many people remains untested.
+The December release has limits in access, testing, and mathematics. It answers signed-in questions on a local computer and does not serve the public. It also does not restart on its own. The waiting line passes a trial with substitute models. Heavy use by many people remains untested.
 
-The proofs cover rules and not every line of code. They do not promise a correct answer to every question. DGM is halted, H_geo is outside live conversation, and the proposed H_people geometry awaits its first full check. No independent person has reviewed the complete proof set.
+The proofs cover rules and not every line of code. DGM is halted, H_geo stays outside live conversation, and the H_people geometry awaits a full check. Access, testing, and mathematics all leave room for more work.
 
 | Limit | Present state |
 |---|---|
@@ -176,9 +176,9 @@ The proofs cover rules and not every line of code. They do not promise a correct
 
 # 🧭 Moving a limit
 
-A limit can move when new evidence arrives. The evidence must answer the exact open question. A new proof can settle a rule, while a new observation can settle a behavior. Neither one can settle both alone.
+A limit moves through a clear question, new evidence, and a preserved history. The question names the exact gap. A broad promise cannot be tested well. New proof can settle a rule. New observation can settle a behavior, but neither does both jobs.
 
-The old result stays in view after the change. Readers can then see what was known and when. A false statement does not become true through new wording. A better statement receives its own name and its own proof.
+The older result stays available after the change. A false statement keeps its name, and a better one receives a new name. Clear questions, fitting evidence, and preserved history let knowledge grow honestly.
 
 [Claim registry](claim-registry.md) · [Counterexample](../formal-verification/authorized-adoption/counterexample-registry.md) · [Roadmap](../architecture/roadmap/post-conversational-qualification-roadmap.md)
 

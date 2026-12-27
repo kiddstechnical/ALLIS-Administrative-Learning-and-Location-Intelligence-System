@@ -20,9 +20,9 @@
 
 # 📦 What the record shows
 
-The publication has a fixed name and two fingerprints. One fingerprint covers the complete file, and the other covers its main content. A changed letter would change them. Earlier publications remain stored beside the present one.
+A publication has a name, a file fingerprint, and a separate page build. The fixed name separates it from earlier publications. Older files remain stored beside it. One fingerprint covers the complete file, and another covers its main content. A changed letter would change them.
 
-The web page has a separate build name. Updating the page does not change the published file. A fingerprint shows sameness but not truth. The source and approval still support the contents.
+The web page has its own build name. Updating the page does not change the published file. Name, fingerprint, and page build identify different parts of the same public record.
 
 | Item | Value |
 |---|---|

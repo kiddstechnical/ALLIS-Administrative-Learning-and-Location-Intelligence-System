@@ -21,9 +21,9 @@
 
 # 🌐 The path
 
-An approved record becomes a public file with its own name and fingerprint. A small local service reads the file. An approved web route then carries it to the public page. Each step has its own check.
+A record reaches the public through a fixed file, an approved route, and a read-only page. The approved record becomes a file with its own name. A fingerprint identifies the exact contents. A small local service reads the file. The approved web route carries it outward.
 
-The direct file and the public file match byte for byte at the recorded date. The page reads the file but cannot change it. No route leads from the page into the private system. A new file or page build would need a new comparison.
+The page can show the file but cannot change it. The direct and public copies match at the recorded date. Fixed file, approved route, and read-only page complete the journey.
 
 ```mermaid
 flowchart LR

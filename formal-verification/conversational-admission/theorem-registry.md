@@ -21,9 +21,9 @@
 
 # 💬 The question
 
-Can someone become another person by typing a different name? The R2 family says no within its model. Identity comes from the signed-in session on the server. The words sent by the browser cannot change it.
+R2 answers questions about identity, separation, and power in conversation. The signed-in session supplies identity. Changing the browser message does not change the person. Two different identities stay separate after admission. A missing user number also stays missing.
 
-The same family sets two limits on conversation. Chat does not create power over the system, and it does not open SECRET information. These rules apply to the modeled entry point. Every other part of ALLIS needs its own evidence.
+Chat creates no power to govern the system. It gives no permission to reveal SECRET information. Identity, separation, and power are settled within the R2 model.
 
 | ID | Theorem | Plain meaning |
 |---|---|---|
@@ -38,9 +38,9 @@ The same family sets two limits on conversation. Chat does not create power over
 
 # 📐 The formal idea
 
-The model uses one function named `admitOrdinaryChat`. It takes a session and a message body and returns an admitted chat. The theorems describe what the admitted chat contains. Each one begins with a valid, signed-in session.
+The formal idea uses a session, a message, and an admitted chat. The session holds the signed-in identity. Each theorem begins by assuming the session is valid. The message holds words sent by the browser. Those words cannot replace the identity.
 
-TCHAT-D adds a second session. It assumes the two sessions belong to different identities. The result keeps those identities different after admission. It does not promise isolation in every database or program.
+The function `admitOrdinaryChat` creates the admitted chat. The theorems describe which facts the new chat carries. Session, message, and admitted chat are the main pieces of the model.
 
 ```lean
 theorem TCHAT_A_server_derived_authenticated_identity
@@ -53,9 +53,9 @@ theorem TCHAT_A_server_derived_authenticated_identity
 
 # ⛔ Scope limits
 
-A theorem about sign-in does not test every sign-in program. It assumes the session is already valid. The code behind the session needs its own review. New code calls for a new comparison.
+The R2 results have limits in sign-in, isolation, and answer quality. The model assumes a valid sign-in. Every real sign-in program needs its own test. TCHAT-D keeps two identities apart at admission. It does not promise separation in every database.
 
-The results also say nothing about the quality of an answer. An answer can come from the right account and still be wrong. Privacy in the wider system depends on more than one theorem. The table states only what the proofs support.
+None of the results judges whether an answer is correct. An answer can reach the right person and still be wrong. Sign-in, isolation, and answer quality all need evidence beyond R2.
 
 [Model to source](model-to-source.md) · [R2 record](workstream-closeout-r2.md) · [Source to runtime](../../correspondence/conversational-admission/source-to-runtime.md)
 

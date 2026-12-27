@@ -20,17 +20,17 @@
 
 # 🌄 Beginning with place
 
-ALLIS grows from economic geography, the study of how people, places, and resources shape one another. Its research asks how a community can use information without losing control of it. Appalachia gives the question a real landscape. Distance, history, trust, and need all leave a mark on the answer.
+ALLIS begins with economic geography, community need, and structured information. Economic geography studies how people, places, and resources shape one another. Appalachia gives those ideas a real landscape. Community need asks who has help, who lacks it, and what stands between them. Distance, history, and trust all affect the answer.
 
-The ideas come before the software. Quantarithmia studies value and exchange across places. Polymathmatic Geography joins many fields around a location. GBIM turns those relationships into structured records with a source, a place, and a time.
+Structured information gives each claim a source, place, and time. Quantarithmia, Polymathmatic Geography, and GBIM develop this path. Geography, need, and structured information form the roots of ALLIS.
 
 ---
 
 # 🧭 Reading the research
 
-Research explains why ALLIS exists and what it hopes to learn. It does not prove the running system works as intended. Some chapters describe tested tools, while others offer a theory or a metaphor. Each page here says which kind of work it presents.
+The research includes theory, dated observations, and proposed experiments. Theory offers a way to understand a problem. It does not prove software works. Dated observations describe earlier tools and tests. Their dates help readers avoid treating them as present facts.
 
-The thesis has 55 numbered chapters and one appendix. A separate plan proposes an experiment on relationships and meaning. The experiment has no results yet. The Lean companion holds the mathematical checks.
+A proposed experiment studies how relationships shape meaning. It has no results yet. Theory, observations, and proposals each deserve a different kind of reading.
 
 | Path | Page |
 |---|---|

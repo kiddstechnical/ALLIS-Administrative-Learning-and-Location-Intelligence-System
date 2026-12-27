@@ -20,9 +20,9 @@
 
 # 🗂️ Why ALLIS needs a registry
 
-ALLIS rests on many separate records. One identifies source code, another identifies a proof, and another identifies a running program. Each has its own name and purpose. This page helps a reader find the right one.
+The object registry names each record, explains its role, and preserves its history. Every entry has a short ID and a plain name. A reader can use the ID to find the same record on another page. One record may identify source code, while another identifies a proof or a program. Choosing the right role prevents a wrong conclusion.
 
-A new record never erases an older one. The older record still describes its own work and date. Think of a county map book, where a new edition joins the shelf without burning the last. The state column shows how each record should be read.
+A new record joins the list without erasing an older one. A county map book works the same way when a new edition joins the shelf. Names, roles, and history make the registry a dependable guide.
 
 | ID | Record | State |
 |---|---|---|
@@ -55,9 +55,9 @@ A new record never erases an older one. The older record still describes its own
 
 # 🔎 Reading the fingerprints
 
-A fingerprint is a long string made from a file's exact contents. Changing one letter produces a different string. Matching fingerprints show two files are identical. They do not show the file is correct or safe.
+A fingerprint identifies a file, reveals a change, and supports a comparison. It is a long string made from the exact contents of a file. Two copies of the same file have the same fingerprint. Changing one letter creates a different string. A quiet edit therefore becomes visible.
 
-Some entries below are commits, which identify a version of source code. Others identify files, reports, or program images. The December release has its own set in the current-state page. A reader should always match the record to the question at hand.
+Comparing two fingerprints shows whether two files are identical. The comparison does not show the file is correct or safe. Identity, change, and comparison are the three uses of the strings below.
 
 | Record | Fingerprint or commit |
 |---|---|

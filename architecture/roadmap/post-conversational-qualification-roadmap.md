@@ -20,9 +20,9 @@
 
 # 🛣️ Where things stand
 
-ALLIS is live on a local computer, and its mathematics is public. Those two milestones form a solid starting point. The roadmap names the work ahead without treating any of it as finished. Each phase needs its own tests, evidence, and approval.
+The roadmap begins with a live release, a public proof record, and a short list of practical needs. ALLIS runs on a local computer and answers signed-in questions. Its files match the approved release. The mathematics is public and rebuilt on a second computer. An independent review by a person remains open.
 
-The first group of tasks serves everyday use. ALLIS needs to restart on its own, offer a simple permission button for private memory, and become reachable by other people online. Each change creates a new release. A new release repeats the acceptance test before it goes live.
+Daily use still needs automatic restart, a simple permission button, and online access. Each change creates a new release and a new acceptance test. Live service, public proof, and practical needs mark the starting line.
 
 | Near-term work | Status |
 |---|---|
@@ -35,9 +35,9 @@ The first group of tasks serves everyday use. ALLIS needs to restart on its own,
 
 # 🧭 The longer path
 
-Later work grows from the common mathematical space to larger ideas. H384 is adopted, so the next step studies each named domain by itself. Live entry into conversation follows only after a domain earns it. Cognition, automated learning, and location privacy come afterward.
+The longer path moves through domains, learning, and controlled change. H384 already supplies the common mathematical space. Each named domain still needs its own review before live use. Learning includes cognition, web research, and careful storage of new facts. Those parts remain open or planned.
 
-DGM comes last for a practical reason. A system able to propose its own changes should rest on settled rules. Its running state is halted. A return would need new authority, new tests, and a clear reason.
+Controlled change comes last because it should rest on settled rules. DGM is halted and would need new authority to return. Domains, learning, and controlled change form a sensible order for later work.
 
 | Phase | Subject | Status |
 |---:|---|---|
@@ -71,9 +71,9 @@ flowchart TB
 
 # 📏 Rules for every phase
 
-Some phases can move side by side, but a later claim cannot rest on unfinished work. A proof needs a complete build with no gaps. A claim about a program needs a comparison with its code. A claim about behavior needs an observation.
+Every phase follows rules about evidence, accuracy, and scope. A proof needs a complete build with no gaps. A claim about a program also needs a comparison with its code. Accuracy covers the questions, places, and dates in a test. A good score does not promise every future answer.
 
-Accuracy deserves special care. A good test result covers the questions asked, at the time and place of the test. It does not promise every future answer will be right. The whole-system claim stays closed unless someone proves it.
+Scope keeps one finished phase from approving the next. The whole-system claim stays closed unless someone proves it. Evidence, accuracy, and scope keep the roadmap honest.
 
 [Current state](../../CURRENT.md) · [Nonclaims and residuals](../../claims/nonclaims-and-residuals.md)
 

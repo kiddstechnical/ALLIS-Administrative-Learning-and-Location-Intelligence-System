@@ -21,9 +21,9 @@
 
 # 👀 The idea in plain terms
 
-A map uses two or three numbers to place a point on the ground. H384 uses 384 numbers to place a point in a mathematical space. ALLIS models represent the meaning of a passage in this form, so related passages tend to sit closer together. Distance in this space describes similarity rather than miles.
+H384 offers a space, a way to measure, and a set of checked rules. A map uses two or three numbers to place a point on the ground. H384 uses 384 numbers to place a point in a mathematical space. Distance in this space helps describe how related two passages may be. It does not measure miles.
 
-H384 defines the space and the rules for measuring within it. Those rules cover length, distance, angle, and scale. Lean checks every rule listed on this page. The original source is available in the [Lean companion](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/blob/main/source/r0222/sources/full-project/H384.lean).
+Lean checks the rules for length, distance, angle, and scale. The original source is public in the [Lean companion](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/blob/main/source/r0222/sources/full-project/H384.lean). Space, measurement, and checked rules make H384 a common mathematical home.
 
 ```math
 H_{384} = \mathbb{R}^{384}, \qquad \langle x, y \rangle = \sum_{i=1}^{384} x_i y_i, \qquad d(x, y) = \lVert x - y \rVert
@@ -33,9 +33,9 @@ H_{384} = \mathbb{R}^{384}, \qquad \langle x, y \rangle = \sum_{i=1}^{384} x_i y
 
 # 📐 Geometry and normalization
 
-The first results describe the shape of the space. They give its dimension and define length and distance through ordinary coordinates. The remaining results explain normalization, which scales a vector to a length of one. Normalized vectors allow a fair comparison of direction.
+The twelve basic results explain shape, distance, and normalization. Shape begins with 384 coordinates. The dimension also equals 384. Distance comes from the length of a difference. The inner product provides the rule for length.
 
-The zero vector receives special care. It has no direction, so no scaling can give it a length of one. The definition returns zero in this case instead of leaving the answer unclear. All twelve results hold for exact real numbers.
+Normalization changes a nonzero vector to a length of one. The zero vector stays zero because it has no direction. Shape, distance, and normalization hold here for exact real numbers.
 
 | Result | Meaning |
 |---|---|
@@ -56,9 +56,9 @@ The zero vector receives special care. It has no direction, so no scaling can gi
 
 # 🧩 Rules built on the space
 
-A second module, `HilbertFoundations`, connects the space with source records and permission. Its results show how two vectors can share a space and still be unsuitable for comparison. A meaningful comparison needs the same producer, a compatible meaning, and permission. Good measurements alone do not satisfy those conditions.
+The `HilbertFoundations` module adds rules for comparison, use, and permission. A meaningful comparison needs the same producer and a compatible subject. Equal numbers alone are not enough. Use depends on the source and quality of a record. A qualified record still has no automatic approval.
 
-The same module keeps mathematics apart from authority. A vector can pass every quality check and still have no permission to be saved, shared, or used in a conversation. Each action needs its own approval. The table lists nine of the module's twenty-three results.
+Permission covers saving, sharing, and conversation as separate actions. The table lists nine of the module's twenty-three results. Comparison, use, and permission connect the space to responsible practice.
 
 | Result | Meaning |
 |---|---|
@@ -76,9 +76,9 @@ The same module keeps mathematics apart from authority. A vector can pass every 
 
 # ⛔ Scope limits
 
-These results describe exact mathematics. Computers store rounded numbers, so a running program needs its own tests. The shared space also does not prove H_geo, H_p, or H_people to be linear subspaces. Each named domain needs separate definitions and evidence.
+The H384 results have limits in computing, naming, and file history. Computers store rounded numbers, while the theorems use exact ones. A running program therefore needs its own tests. Names such as H_geo and H_people do not prove a linear subspace. Each domain needs separate mathematics.
 
-The adopted file keeps its original header, which still calls it a candidate. The file stays unchanged to protect its fingerprint. Its adoption appears in the ALLIS record under the same hash. Most results on this page rely on standard principles built into Lean, listed in the [theorem inventory](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/blob/main/theorems/december-inventory.md).
+The adopted file still calls itself a candidate in its original header. It stays unchanged to protect its fingerprint, and the [theorem inventory](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/blob/main/theorems/december-inventory.md) lists the standard principles each result uses. Computing, naming, and file history all need care when reading H384.
 
 | Identity | Value |
 |---|---|

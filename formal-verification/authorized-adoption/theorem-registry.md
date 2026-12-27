@@ -22,17 +22,17 @@
 
 # 🔐 The question
 
-Can a proposed change approve itself? The R1 family says no within its model. The model follows a change through approval, a work area, and a final receipt. It covers eleven source files from the DGM Step 12 path.
+R1 asks whether a change can approve itself, act without work, or always finish. The model shows a change needs a separate approval. A bad approval never reaches the approved area. An empty work area leads to no change. The worker has nothing to claim.
 
-Twelve statements receive a decision. Eleven are proven, and one is shown to be false. The results describe the model and not the whole of ALLIS. DGM is halted in the running release, so the registry serves study and design.
+The promise to finish every claimed task is false. A failed last step leaves the task claimed. Self-approval, empty work, and certain completion all receive a clear answer.
 
 ---
 
 # ✅ Principal results in Lean
 
-Four principal results carry the main story. The first lists everything a successful change must have. The next two show what happens with a bad approval and with an empty work area. The last one shows a hoped-for rule to be false.
+The principal results differ in proof, observation, and status. T12D-A has a proof but no observed success in real operation. Its status is `MACHINE_CHECKED`. T12D-B and T12D-C have proofs and matching observations. Their status is `CORRESPONDENCE_VERIFIED`.
 
-Matching evidence differs among them. Separate records match T12D-B and T12D-C with live observations. No one has watched T12D-A succeed in real operation, so its label stays at machine-checked. The labels should not be blended.
+P12C-09 has a counterexample. Its status is `MACHINE_CHECKED_DISPROVEN`. Proof, observation, and status should be read together for each result.
 
 | Result | Plain meaning | Status |
 |---|---|---|
@@ -49,9 +49,9 @@ M_{auth} \Rightarrow V_{auth} \land V_{target} \land V_{pre} \land V_{once} \lan
 
 # 🧱 Supporting lemmas
 
-A lemma is a smaller result used along the way. The eight lemmas below come from the Step 12 source study. Each one names something a successful step guarantees. None of them grants permission to act.
+The eight lemmas cover validation, safe conditions, and lasting records. Validation includes an approval and an allowed target. Publication cannot come before it. Safe conditions include the expected starting point and a fresh approval. A changed file or spent approval does not qualify.
 
-The lemmas use machine-run source checks rather than Lean. The four principal results above have their own Lean proofs. Both kinds of evidence have value, but they are not equal. The table keeps the original numbers for readers who need to trace them.
+Lasting records include the spent mark and the receipt. These lemmas use machine-run source checks, while the four principal results use Lean. Validation, safe conditions, and lasting records support the larger theorem.
 
 | Number | Lemma | Status |
 |---|---|---|

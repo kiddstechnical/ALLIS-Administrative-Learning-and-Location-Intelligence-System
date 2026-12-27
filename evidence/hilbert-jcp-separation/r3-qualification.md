@@ -21,9 +21,9 @@
 
 # ✅ What the record shows
 
-Lean accepts all fourteen R3 rules. The proofs contain no unfinished steps and use no axioms. The original file is public in the Lean companion. The December report and the GitHub rebuild agree with the result.
+The R3 evidence includes fourteen proofs, one public source file, and a recorded assumption. Lean accepts all fourteen proofs without unfinished steps. None of them uses an axiom. The original file is public in the Lean companion. The December report and GitHub rebuild agree with the result.
 
-The evidence supports separation in the modeled packet. It records the static map review as an input and does not repeat the review. H_geo remains outside live conversation. A future live design would need fresh evidence.
+The model records the static map review as passed. Lean checks what follows from the record and does not repeat the review. Proofs, public source, and a stated assumption give the R3 evidence its proper weight.
 
 ---
 

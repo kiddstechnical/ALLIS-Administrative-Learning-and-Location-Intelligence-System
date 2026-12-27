@@ -20,9 +20,9 @@
 
 # 🌐 What this folder holds
 
-These records follow one approved file to its public page. They cover its identity, its service, its network path, and its final result. The public copy matches the approved copy at the recorded date. The page has no path for changing the private system.
+The publication evidence covers the file, the service, and the public path. The file has a fixed name and fingerprint. Its public copy matches at the recorded date. The service reads the file without changing it. It has no route into private ALLIS records.
 
-The evidence belongs to Step 17. It does not make the December conversation service public. It also does not promise the page is reachable at every moment. A present check should use a present observation.
+The public path responds at the final check. The result does not promise constant service or place the December release online. File, service, and public path make up the Step 17 evidence.
 
 ```mermaid
 flowchart LR

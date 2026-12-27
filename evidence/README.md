@@ -20,9 +20,9 @@
 
 # 🧾 What counts as evidence
 
-Evidence is a record of something examined. It may be a test, a file comparison, a proof, or an observation. Good evidence names its source, method, date, and limits. A reader should be able to see what it supports.
+Good evidence has a source, a method, and a clear limit. The source names the file, program, or event examined. A fingerprint or date helps identify it. The method tells how someone made the check. Another reader should be able to follow the reasoning.
 
-Evidence does not make a decision by itself. A strong test can support approval, yet approval remains a separate act. A record from October does not prove a fact about December. Each page here gives its own scope.
+The limit tells what the evidence cannot show. A strong test may support an approval without becoming one. Source, method, and limit turn a finding into useful evidence.
 
 ```mermaid
 flowchart TB
@@ -57,9 +57,9 @@ flowchart TB
 
 # 📁 Records in this folder
 
-The December evidence appears in the activation record and the Lean companion. The folders below hold supporting work on conversation, controlled change, map separation, and publication. Some of this work belongs to earlier programs. The date and fingerprint show which one.
+This folder holds current links, dated records, and public notes about private material. The activation record and Lean companion describe December. They show the release and its mathematics. Older folders describe conversation, controlled change, maps, and publication. Their dates and fingerprints show which programs they cover.
 
-Private material does not appear here. Conversations, passwords, and signing keys stay out of the public record. A public note may describe a result without exposing its private source. The launch archive and signed runtime record are also not published.
+Conversations, passwords, and signing keys stay out of view. The launch archive and signed runtime record are not published. Current links, dated records, and careful public notes make up the evidence collection.
 
 | Subject | Record |
 |---|---|

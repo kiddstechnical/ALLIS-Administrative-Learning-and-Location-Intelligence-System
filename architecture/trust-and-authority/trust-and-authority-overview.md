@@ -20,9 +20,9 @@
 
 # 🤝 Trust begins the conversation
 
-Trust and permission are related, but they are not the same. ALLIS may trust a source to be authentic and still have no permission to share it. It may trust a person's sign-in and still refuse a request. Each decision looks at one exact action.
+Trust, permission, and action are connected, but they are not the same. Trust may show a source is authentic. It does not give permission to share the source. Permission names a person, a purpose, and a target. It should read like a complete sentence.
 
-An approval therefore reads like a complete sentence. It names who may act, on what, for which reason, and until when. A vague approval is not enough. The diagram shows the path from trust to an approved action.
+Action happens only when the permission fits the present need. A trusted person can still receive a no. Trust opens the discussion, permission settles it, and action follows the decision.
 
 ```mermaid
 flowchart TB
@@ -64,9 +64,9 @@ flowchart TB
 
 # 🧾 Where authority comes from
 
-Authority needs an origin people can trace. An approval should show its issuer, target, purpose, and time. The part checking a signature must not hold the power to create it. This separation keeps one component from approving itself.
+Good authority has an origin, a separation of roles, and an honest description. The origin shows who gave the approval. A reader should be able to trace it. Separate roles keep a program from approving itself. The part checking a signature cannot create one.
 
-Human approval also needs an honest description. In the present release, one owner holds both approval roles. The two signatures show owner approval and not an independent review. The record says so plainly.
+An honest description tells who signed. One owner holds both approval roles in the present release, so the result is not an independent review. Origin, separate roles, and honesty give an approval its meaning.
 
 ```mermaid
 flowchart TB
@@ -107,9 +107,9 @@ flowchart TB
 
 # 🔑 Signing and checking
 
-A digital signature works like a seal on an envelope. It shows who sealed the contents and whether they have changed. It does not show the contents are wise or correct. ALLIS checks the seal, the contents, and the target together.
+A digital signature confirms the signer, protects the contents, and supports one-time use. It works like a seal on an envelope. A valid seal points to the holder of the signing key. A changed letter breaks the match with the contents. The match does not show the contents are wise.
 
-One-time approval adds another safeguard. ALLIS marks the approval as used before the change proceeds. A copy of the old approval then has no effect. A receipt records the change, but a receipt never replaces approval.
+ALLIS marks a one-time approval as spent before the change proceeds. A copy of the old approval then has no effect. Signer, contents, and one-time use all matter when ALLIS checks a signature.
 
 ```mermaid
 flowchart LR
@@ -134,9 +134,9 @@ flowchart LR
 
 # 🚦 The decision
 
-A protected action passes only when every required answer is yes. The actor, purpose, target, time, and present condition must all agree. Any missing answer stops the action. The system keeps the reason for later review.
+A protected action depends on the right person, the right target, and the right moment. The person must hold authority for the action. Past success earns no automatic privilege. The target must match the one named in the approval. Permission for one file does not cover another.
 
-Past success earns no automatic privilege. A new action needs a new decision, even when it looks familiar. A completed project does not authorize the next one. This habit slows some work, but it protects people and records.
+The moment must fall within the approved time and condition. Any missing answer stops the action and leaves a reason. Person, target, and moment must agree before ALLIS moves ahead.
 
 ```mermaid
 flowchart TD

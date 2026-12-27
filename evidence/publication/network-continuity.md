@@ -20,9 +20,9 @@
 
 # 📡 What the record shows
 
-The check follows the public path from the address lookup to the page. The address resolves, the file responds, and the evidence page responds. The public file has the expected name and fingerprint. The direct and public copies match.
+The network check tests the address, the file, and the page. The address lookup works at the final check. One earlier attempt meets a delay while the local service stays healthy. The public file responds with its expected name and fingerprint. The direct and public copies match.
 
-One earlier attempt met a delay in the address lookup. The local service remained healthy during the delay. The final check passes without a repair to the system. The result describes its recorded time and does not promise constant service.
+The evidence page also responds. No repair is needed, and the result belongs to its recorded time. Address, file, and page all pass the final check.
 
 | Check | Result |
 |---|---|

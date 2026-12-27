@@ -21,9 +21,9 @@
 
 # 📍 A project rooted in place
 
-This page shows how ALLIS could support a project in the New River Gorge of West Virginia. It combines ideas about safety, heritage, public information, and local care. Mount Hope is the proposed first phase. Thurmond is a separate future phase with federal involvement.
+The New River Gorge example joins a real landscape, two project phases, and a clear status. The landscape includes heritage, visitors, rough terrain, and local communities. ALLIS could support safety and public information there. Mount Hope is the proposed first phase. Thurmond is a separate future phase with federal involvement.
 
-The example is not a report of an installed system. Each phase needs its own approval, equipment plan, funding, and evaluation. A yes in Mount Hope does not mean a yes in Thurmond. The December release of ALLIS runs on a local computer outside this project.
+The page describes a possibility and not an installed system. The December release runs on a local computer outside this project. Landscape, phases, and status should stay clear in every description.
 
 ```mermaid
 flowchart TB
@@ -53,9 +53,9 @@ flowchart TB
 
 # 🏘️ Mount Hope and Thurmond
 
-Mount Hope offers a setting for local history, trail information, and public access points. Residents can help introduce the project, report problems, and share what they see. A Community Champion role could support training and maintenance. Those roles help the project without granting access to private records.
+Mount Hope and Thurmond differ in setting, authority, and evidence. Mount Hope offers local history, trail information, and public access points. Thurmond brings a different landscape and different visitors. Each place has its own approvals and partners. A yes in Mount Hope does not mean a yes in Thurmond.
 
-Thurmond brings different land, partners, and rules. Its evidence must come from Thurmond. A comparison between the two places could show which ideas travel well. It could also show which ideas need a local redesign.
+Evidence from one site belongs to the site where it was gathered. A comparison may show which ideas travel well. Setting, authority, and evidence make them two projects rather than one.
 
 | Subject | Mount Hope | Thurmond |
 |---|---|---|
@@ -67,9 +67,9 @@ Thurmond brings different land, partners, and rules. Its evidence must come from
 
 # 📡 Equipment and terrain
 
-A local network might use wireless nodes, relays, kiosks, and small servers. Hills, buildings, power, and land ownership shape where each piece can go. Mapping tools can compare coverage, sight lines, and repair access. The best layout for one valley may fail in the next.
+Equipment choices depend on terrain, access, and daily care. Hills, buildings, and distance affect a wireless signal. A layout for one valley may fail in the next. Power and land ownership decide where equipment can go. Repair crews also need a safe way to reach it.
 
-Daily care matters as much as design. Numbered equipment, spare parts, and regular checks make repairs easier. Clear records show what is planned, installed, tested, and working. A kiosk should show only information approved for the public.
+Numbered parts, spare stock, and regular checks make repairs easier. Clear records show what is planned, installed, tested, and working. Terrain, access, and care matter as much as the equipment itself.
 
 [Deployment model](../deployment-model-overview.md) · [System boundary](../../system-boundary/allis-system-boundary.md)
 

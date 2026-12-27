@@ -22,9 +22,9 @@
 
 # 🟢 At a glance
 
-ALLIS release R0222 is live on a local computer. Nine program parts run together, and all 607 installed program files match the approved release. Twenty-one models take part in each ordinary answer, followed by one separate writer. The release passes its three acceptance questions, including one about private memory.
+The present state of ALLIS rests on a live release, a set of 21 models, and a public mathematical record. Release R0222 runs on a local computer with nine program parts. All 607 installed program files match the approved release. Twenty-one models take part in each ordinary answer. A separate writer joins their work into one reply.
 
-This page describes the present state of the system. Detailed evidence appears in the linked records. A label such as PASS applies only to the scope named beside it. The whole system remains unproven.
+Lean accepts 667 distinct stated theorems about the rules. A label such as PASS covers only the scope named beside it. A live release, 21 working models, and public mathematics describe ALLIS today, while the whole system remains unproven.
 
 | Subject | Present state | Record |
 |---|---|---|
@@ -43,9 +43,9 @@ This page describes the present state of the system. Detailed evidence appears i
 
 # 💬 Conversation
 
-A person signs in and sends a question through `/api/chat`. The server supplies the person's identity, and the browser has no power to change it. The Gateway passes the question to the models, and the LM Synthesizer writes the answer. Answers in the acceptance test take a little over two minutes.
+Conversation in ALLIS depends on a trusted sign-in, a guarded path, and an orderly line. A person signs in and sends a question through `/api/chat`. The server supplies the identity, and the browser has no power to change it. The Gateway passes the question to the models, and the LM Synthesizer writes the reply. Answers in the acceptance test take a little over two minutes.
 
-ALLIS handles one question at a time. Later questions wait in order, and each person can see only their own answer. The waiting line accepts twelve questions beyond the active one. Full testing with many people at once remains open.
+ALLIS handles one question at a time and holds up to twelve more. Each person sees only their own answer, and full testing with a crowd remains open. Sign-in, path, and line together keep each conversation safe and in order.
 
 ```mermaid
 flowchart LR
@@ -61,17 +61,17 @@ flowchart LR
 
 # 👤 Private memory
 
-Private memory stays closed during ordinary conversation. Opening it takes a signed-in person and a separate permission with a clear purpose. The release test shows one permitted reading, and the permission closes afterward. New private questions wait for a new permission.
+Private memory stays safe through a closed door, a separate permission, and clear storage rules. Ordinary conversation does not open private memory. Signing in never counts as permission to read or share SECRET information. A permission names its purpose and closes after its use. A simple button for granting permission is not available yet.
 
-A simple button for granting permission is not available yet. Signing in never counts as permission to read or share SECRET information. ALLIS stores private memories as records with rules attached. The proposed H_people geometry is a separate mathematical idea and awaits its first full check.
+ALLIS stores private memories as records with rules attached. The proposed H_people geometry is a separate idea and awaits its first full check. A closed door, a separate permission, and clear storage rules protect private memory.
 
 ---
 
 # 🟪 Mathematics
 
-Lean accepts all 667 stated theorems in the ALLIS project. The project contains no unfinished proofs and declares no assumptions of its own as axioms. Many results rely on three standard principles built into Lean and its mathematics library. The [theorem inventory](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/blob/main/theorems/december-inventory.md) lists those principles beside each result.
+The mathematics of ALLIS offers complete proofs, a public inventory, and clear limits. Lean accepts all 667 stated theorems with no unfinished steps. The project declares no axioms of its own. The [theorem inventory](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/blob/main/theorems/december-inventory.md) names the standard principles behind each result. Each subject also has a registry with plain meanings.
 
-The proofs cover separate subjects, and each subject has its own registry. A proof applies to the rule written in Lean and to the conditions listed with it. Agreement between a rule and a running program takes separate evidence. A person outside the project has not yet reviewed the complete set.
+A proof covers the rule written in Lean and its listed conditions. Matching a rule to a running program takes separate evidence. Complete proofs, an open inventory, and honest limits give the mathematics its value.
 
 | Family | Results | Registry |
 |---|---:|---|
@@ -84,9 +84,9 @@ The proofs cover separate subjects, and each subject has its own registry. A pro
 
 # 📍 Hilbert domains
 
-ALLIS uses names such as H_geo, H_p, and H_people for different kinds of information. H384 supplies a common 384-dimensional space for vectors. A shared space does not turn each named domain into a proven subspace. Each name still describes a separate governed collection.
+The Hilbert domains share a space, carry separate meanings, and remain outside live conversation. H384 supplies a common 384-dimensional space for vectors. A shared space does not turn a named domain into a proven subspace. H_geo, H_p, and H_people describe different kinds of information. Each name refers to its own governed collection.
 
-The Judge Context Packet, or JCP, carries approved context to the models. Its modeled form has four fields, and none belongs to a Hilbert domain. H_geo has a qualified static form for map information, but it stays outside live conversation. Adding H_geo requires a new release, new tests, and new approval.
+The Judge Context Packet, or JCP, carries approved context to the models in four modeled fields. None of those fields belongs to a Hilbert domain, and adding H_geo requires a new release. One space, separate meanings, and a closed gate define the domains today.
 
 | Domain | In live conversation | Present status |
 |---|---|---|

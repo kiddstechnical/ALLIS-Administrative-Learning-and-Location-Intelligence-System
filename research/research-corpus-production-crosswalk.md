@@ -20,9 +20,9 @@
 
 # 📍 Two kinds of knowledge
 
-The thesis explains ideas, choices, and earlier observations. The production record explains what runs today. Both matter, but they answer different questions. A chapter can inspire a feature without proving the feature works.
+The thesis and the production record differ in purpose, time, and proof. The thesis explains ideas, choices, and earlier observations. The production record tells what runs today. Many thesis passages belong to a certain date. A later release may use a different design.
 
-This page joins selected chapters with the December release. It marks where the release supports an idea and where the idea remains open. The list guides a reader and does not judge the whole thesis. Every link leads to one fixed version of the original.
+Production claims need tests, matches, or observations. A chapter can inspire a feature without proving it works. Purpose, time, and proof help a reader move between research and production.
 
 ```mermaid
 flowchart TB
@@ -65,9 +65,9 @@ flowchart TB
 
 # 🌄 Why geography stays central
 
-A rule, a service, or a risk belongs somewhere. ALLIS treats place as part of the evidence and not as decoration. Time matters for the same reason. An answer for one county this year may be wrong for another county or another year.
+Geography stays central because rules, risks, and services all belong somewhere. A rule may apply in one county and not the next. ALLIS therefore treats place as part of the evidence. A risk changes with terrain, season, and history. Time belongs beside place for the same reason.
 
-Administration adds the question of authority. A person may know where help is needed without having permission to act there. ALLIS keeps the knowledge and the permission separate. This choice carries the thesis into practice.
+A service depends on distance, need, and authority. Knowing where help is needed does not give someone permission to act. Rules, risks, and services keep geography at the center of the work.
 
 ---
 

@@ -21,9 +21,9 @@
 
 # 🌐 Result
 
-Step 17 studies how an approved record becomes a public page. The project meets all 25 of its goals. The public page shows a finished copy and accepts no changes. Visitors gain no path into the private system.
+Step 17 delivers a public file, a matching copy, and a read-only path. The project prepares one approved record for public view. It meets all 25 of its goals. The direct file and the public file match byte for byte. The match belongs to the final recorded check.
 
-The direct file and the public file match byte for byte at the final check. The page and its address also respond at the final check. Those observations belong to their recorded date. The December release remains a separate local system.
+Visitors can read the page but cannot change it. They also gain no path into the private system. A public file, a matching copy, and a read-only path describe the finished work.
 
 ```mermaid
 flowchart LR

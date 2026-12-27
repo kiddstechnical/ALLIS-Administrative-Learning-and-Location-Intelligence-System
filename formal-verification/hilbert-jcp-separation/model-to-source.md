@@ -20,9 +20,9 @@
 
 # 🔗 From rule to code
 
-This record links the fourteen R3 rules to the code reviewed for them. The central piece is a function named `build_judge_context_v2`. It builds the packet used for reasoning. The reviewed version produces four fields and no Hilbert field.
+The R3 crosswalk connects fourteen rules, one packet builder, and a dated comparison. The rules describe which domains stay outside the packet. They also separate static approval from live use. The function `build_judge_context_v2` builds the packet. Its reviewed version returns four fields and no Hilbert field.
 
-A fingerprint identifies the reviewed structure. Two copies with the same fingerprint have the same structure. The match belongs to the reviewed version and date. The December program needs its own comparison before the match extends to it.
+A fingerprint identifies the reviewed structure. The December program needs its own comparison before the match extends to it. Rules, builder, and date hold the crosswalk together.
 
 | Rules | What the code shows |
 |---|---|
@@ -38,9 +38,9 @@ A fingerprint identifies the reviewed structure. Two copies with the same finger
 
 # 🗺️ Static and live
 
-Static H_geo passes through three steps called stage, evaluate, and promote. Those steps prepare a reviewed layer of place information. They do not place the layer into a conversation. The code reviewed here has no bridge between the two.
+Static maps, civic information, and people records follow separate paths. Static H_geo passes through steps called stage, evaluate, and promote. Those steps do not place it into conversation. H_p uses a separate civic service. Its work elsewhere does not admit it to the packet.
 
-H_p follows a separate civic service. H_people follows the privacy rules for people. Each path can operate without entering the packet. Working in one place does not mean working everywhere.
+H_people follows rules for privacy and permission. Its records remain outside the packet too. Maps, civic information, and people records may all exist without entering live conversation.
 
 ---
 

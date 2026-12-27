@@ -21,9 +21,9 @@
 
 # 🗺️ The model as a map
 
-A model is a simplified map of something real. This one follows a software change from outside the system to its final record. It includes the approval, the target, the starting condition, and the receipt. It leaves out everything outside the Step 12 path.
+The formal model shows a path, separates decisions, and leaves out the wider system. It follows a change from an outside package to a final record. The path works like a simplified map. Testing and approval appear as separate decisions. Neither one can stand in for the other.
 
-The main lesson is simple. Testing a change and approving it are separate acts. The model gives each act its own place, so neither can stand in for the other. DGM is halted, and the model remains available for study.
+The model covers eleven source files and nothing beyond them. DGM is halted, so the model remains a subject for study. Path, decisions, and limits describe the model well.
 
 ```mermaid
 flowchart LR
@@ -52,9 +52,9 @@ flowchart LR
 
 # 🪜 The states
 
-A change moves through a short list of states. It starts as an outside package and then passes validation. Next it waits, gets claimed, and reaches the final gate. After the change is applied, the task is marked complete or rejected.
+The states of the model cover entry, work, and an ending. A change enters as an outside package and passes validation. It then waits in the approved area. A worker claims the change and brings it to the final gate. The gate checks approval before the change proceeds.
 
-One arrow points back to the claimed state. It appears when the last step fails. The arrow explains why the model cannot promise a finish every time. The counterexample registry tells the full story.
+The work should end as completed or rejected. One arrow returns to the claimed state when the last step fails. Entry, work, and ending form the path, along with one important exception.
 
 | State | Meaning |
 |---|---|
@@ -75,9 +75,9 @@ Q_0 \rightarrow Q_1 \rightarrow Q_2 \rightarrow Q_3 \rightarrow Q_4 \rightarrow 
 
 # 🔐 What approval contains
 
-An approval joins several facts. It names the proposal, the target, the expected starting condition, the content, and the evaluation. It also carries a decision, a level of authority, and a time window. A signature ties the facts to an outside signer.
+An approval contains an identity, a set of conditions, and a limit on use. The identity includes the proposal, content, and outside signer. A signature ties those facts together. The conditions include the target, starting point, decision, and time. Each one must still match when the change begins.
 
-Each fact must still match when the change begins. A different target or a changed starting point stops the process. The approval works once and then counts as spent. The system checks signatures but does not create them.
+The limit allows one use. The approval then counts as spent and cannot be repeated. Identity, conditions, and limited use give an approval its force.
 
 | Idea | Not the same as |
 |---|---|
@@ -91,9 +91,9 @@ Each fact must still match when the change begins. A different target or a chang
 
 # 📐 Main results
 
-Three results follow from the model, along with one counterexample. A successful change has every required safeguard. A bad approval cannot reach the waiting area. An empty waiting area cannot produce a change.
+The model supports a success rule, two safety rules, and one counterexample. A successful change has every required safeguard. The rule describes what must already be true. A bad approval cannot enter the approved area. An empty area cannot produce a change.
 
-These statements rest on the model's assumptions. They assume the listed checks behave as described. They do not cover every way a real computer might fail. The link between the model and the code appears in a separate record.
+The counterexample shows a claimed task may not finish. All of these findings depend on the model's assumptions. Success, safety, and the counterexample are the main results.
 
 ---
 

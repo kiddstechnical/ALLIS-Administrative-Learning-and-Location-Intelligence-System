@@ -20,9 +20,9 @@
 
 # 🧭 The question
 
-A list of facts is not the same as a map of how they relate. A stream gauge, a river, and a county may all appear in one record. An answer still depends on which river the gauge measures. This research asks what happens when the facts stay the same but the connections change.
+This research asks how facts, connections, and answers depend on one another. A record may name a stream gauge, a river, and a county. Those facts alone do not tell which river the gauge measures. The connection supplies the missing meaning. Changing it may change the correct answer.
 
-The proposed answer is simple to state. If a task depends on one relationship, changing it should harm the task more than changing an unrelated link. The idea remains a hypothesis. No data set has been chosen, and no result exists.
+The hypothesis predicts more harm when a needed connection changes. It remains untested because no data set has been chosen. Facts, connections, and answers form the heart of the question.
 
 ```math
 G = (V, E, \tau), \qquad V_G = V_{G'}, \qquad E_G \neq E_{G'}
@@ -32,9 +32,9 @@ G = (V, E, \tau), \qquad V_G = V_{G'}, \qquad E_G \neq E_{G'}
 
 # 🌊 A geographic example
 
-Imagine a record saying Gauge A measures the New River. A test version keeps the same names but connects Gauge A to the Gauley River. Nothing has been removed, yet the meaning has changed. A careful system should follow the evidence supplied or point out the conflict.
+The gauge example uses a correct link, a changed link, and an unrelated change. The correct record says Gauge A measures the New River. The supplied evidence supports this answer. A changed record connects the same gauge to the Gauley River. Nothing is removed, yet the meaning is different.
 
-A second version changes a link unrelated to the question. The answer about the river should stay nearly the same. Comparing the two versions separates a focused effect from general confusion. Restoring the correct link should restore the answer.
+An unrelated change alters a fact outside the question. The river answer should then stay nearly the same. Correct link, changed link, and unrelated change let researchers compare cause and effect.
 
 | Version | What changes | Expected effect |
 |---|---|---|
@@ -47,9 +47,9 @@ A second version changes a link unrelated to the question. The answer about the 
 
 # ⛔ What the research does not claim
 
-The plan does not test awareness, feelings, or the shape of physical space. It studies one kind of relationship under controlled conditions. A favorable result would apply to the tested system, data, and task. It would not explain all intelligence.
+The research has limits in subject, setting, and conclusion. It studies relationships and not awareness or feelings. It also does not test the shape of physical space. Any result would belong to one system, data set, and task. Another setting would need another test.
 
-A weak or negative result also has value. It could show other clues matter more than the chosen link. The full plan sets out the comparisons, controls, and limits. Execution waits for approved data and a fixed method.
+A favorable result would not explain all intelligence. A weak result would still help by pointing to other causes. Subject, setting, and conclusion must stay narrow until wider evidence exists.
 
 [Experimental plan](protocols/referential-geometry-plan.md) · [Research foundations](../README.md)
 

@@ -20,17 +20,17 @@
 
 # 🔬 Object, method, and result
 
-A reliable record keeps three things apart. The object is the exact source or program under study. The method explains how someone measured it. The result reports what the method found.
+A reliable finding keeps the object, the method, and the result apart. The object is the exact source or program under study. Its fingerprint shows which version is involved. The method explains how someone measured the object. A careful method allows others to repeat the work.
 
-A number needs all three to have meaning. A count of 102 points says little without the graph behind it. A theorem says little without its assumptions. Readers should be able to repeat the work or see why they cannot.
+The result reports what the method finds. A count of 102 points means little without the graph and method behind it. Object, method, and result need one another, but they are not the same.
 
 ---
 
 # 📐 The A5 study
 
-A5 studies paths through four parts of the source code. A path graph shows where a program can go from one step to the next. The four graphs contain 102 points and 107 links. The method finds no unsupported path in this set.
+The A5 study maps program paths, sorts possible effects, and leaves its final theorem open. Four path graphs show how selected parts of the code move from step to step. They hold 102 points and 107 links, with no unsupported path in the set. A second review looks at 76 possible effects. It locates 47 in the source and leaves 29 unresolved.
 
-A second review looks at 76 possible effects. It locates 47 of them in the source and leaves 29 unresolved. The final theorem about those effects remains open. The counts prepare the ground for a proof and do not replace it.
+The final theorem about those effects is not established. The counts prepare the ground for a proof and do not replace it. Mapped paths, sorted effects, and an open theorem describe the study today.
 
 | Measure | Result | Meaning |
 |---|---:|---|

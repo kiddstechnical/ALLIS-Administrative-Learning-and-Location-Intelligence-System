@@ -21,9 +21,9 @@
 
 # 🔒 What the record shows
 
-The publication service reads one store of approved files. It cannot change those files or reach the private ALLIS records. The service listens only inside its own computer. An approved web route carries the finished file outward.
+The publication service is limited in what it reads, where it listens, and what visitors can do. It reads one store of approved files. It cannot reach the private ALLIS records. It listens only inside its own computer. An approved web route carries the file outward.
 
-Tests also check attempts to change the store from the public side. Those attempts do not succeed. The service restarts with the same file, and a recovery test passes. These results describe the recorded service and date.
+Visitors can read the file but cannot change it. Tests of restart and recovery also pass at the recorded date. Reading, listening, and visiting all stay within firm limits.
 
 | Question | Result |
 |---|---|

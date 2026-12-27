@@ -21,9 +21,9 @@
 
 # 🔐 Result
 
-Step 12 asks whether a controlled change can be described and checked. The study covers eleven source files. It decides twelve statements, with eleven proven and one disproven. All fifteen formal duties receive a decision.
+DGM Step 12 studies approval, checks twelve statements, and preserves the limits of the result. The study follows a proposed change through eleven source files. Each step asks whether the change has the right approval. Eleven statements are proven, and one is disproven. All fifteen formal duties also receive a decision.
 
-DGM is halted in the running release. The record therefore explains a design and its evidence. It does not show an active program changing itself. No real approved change appears in the record.
+No real approved change appears in the record. DGM is halted, so the study explains a design rather than an active program. Approval, twelve decisions, and clear limits sum up Step 12.
 
 ```mermaid
 flowchart LR
@@ -64,9 +64,9 @@ flowchart LR
 
 # 🔗 Matching the pieces
 
-The model matches the sealed source files. Two reviewed programs, the NBB and the worker, each match all eleven files. The public trust key and the governance view also match their records. These matches belong to the date of the final seal.
+The Step 12 evidence matches the model, the programs, and the governing records. The model agrees with the sealed source files. Those files come from one commit. Two programs, the NBB and the worker, each match all eleven files. The matches belong to the date of the final seal.
 
-Eight limits stay with the result. They include the missing live success, the unfinished-task exception, and the narrow scope of the model. Seven stronger claims are listed as unsupported. The nonclaims page gives each one its own line.
+The public trust key and the governance view match their records too. Eight limits remain attached, and the nonclaims page explains them. Model, programs, and governing records agree at the recorded date.
 
 ```mermaid
 flowchart LR

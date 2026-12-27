@@ -20,9 +20,9 @@
 
 # ✅ What the record shows
 
-Lean accepts all six R2 rules. The proofs contain no unfinished steps and use no axioms. The original source files are public, and their results appear again in the December report. A GitHub computer also accepts them.
+The R2 evidence includes six proofs, public files, and recorded identities. Lean accepts all six proofs without unfinished steps. None of them uses an axiom. The original source files are public in the Lean companion. A GitHub computer rebuilds them with the same results.
 
-The records below identify the source, status, and final report. They show which files were studied. They do not show every sign-in program is safe. A new program needs its own comparison.
+The identities below name the source, status, and final report. They do not show every sign-in program is safe. Six proofs, public files, and recorded identities support the R2 rules.
 
 ---
 

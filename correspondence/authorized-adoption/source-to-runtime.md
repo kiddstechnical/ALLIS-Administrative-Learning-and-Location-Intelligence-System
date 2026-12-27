@@ -21,9 +21,9 @@
 
 # 🖥️ The match
 
-Two programs carry out the DGM path. The NBB checks an approval, and the worker handles an approved task. Each program matches all eleven reviewed source files. The comparison uses file fingerprints from the recorded date.
+This record compares two programs, observes two behaviors, and leaves one behavior open. The NBB checks approvals, and the worker handles approved tasks. Both programs match all eleven source files at the recorded date. Observers see a bad approval refused. They also see an empty work area stay unchanged.
 
-Matching files do not prove every behavior. Two behaviors have their own observations. A bad approval is refused, and an empty work area stays unchanged. A successful real change has not been observed.
+No one observes a successful real change. Matching files alone cannot fill the gap. Two programs, two behaviors, and one open question define the match.
 
 ```mermaid
 flowchart LR
