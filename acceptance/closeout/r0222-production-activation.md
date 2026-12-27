@@ -1,16 +1,18 @@
 <div align="center">
 
-# ALLIS — R0222 Production Activation
+# ALLIS — R0222 Activation
 
-### Local production baseline · December 26, 2026
+### The December 26, 2026 local release
 
 <br>
 
-![Production](https://img.shields.io/badge/R0222-LIVE_RECORDED-22c55e?style=for-the-badge)
-![Final Lean](https://img.shields.io/badge/LEAN-667_STATED_THEOREMS-7c3aed?style=for-the-badge)
-![DGM](https://img.shields.io/badge/DGM-HALTED-f59e0b?style=for-the-badge)
-![Acceptance](https://img.shields.io/badge/LAUNCH_ACCEPTANCE-3_OF_3-22c55e?style=for-the-badge)
-![Whole System](https://img.shields.io/badge/SYSTEM_PROVEN-NO-64748b?style=for-the-badge)
+![R0222](https://img.shields.io/badge/R0222-LIVE-22c55e?style=for-the-badge)
+![Acceptance](https://img.shields.io/badge/ACCEPTANCE-3_OF_3-22c55e?style=for-the-badge)
+![Files](https://img.shields.io/badge/FILES-607_OF_607-7c3aed?style=for-the-badge)
+![Dgm](https://img.shields.io/badge/DGM-HALTED-f59e0b?style=for-the-badge)
+![System Proven](https://img.shields.io/badge/SYSTEM_PROVEN-NO-64748b?style=for-the-badge)
+
+<br>
 
 **Kidd's Technical Services · ALLIS**
 
@@ -18,25 +20,29 @@
 
 ---
 
-# 👀 Production at a glance
+# 🟢 The release
 
-ALLIS, the Administrative Learning and Location Intelligence System, entered local production on December 26, 2026, at 5:23:55 PM EST according to the launch record. Three acceptance questions passed, followed by a clean test shutdown and an authorized production start. The release retains 21 language-model participants and a separate LM Synthesizer for ordinary answers. Local activation does not establish public conversational access or automatic recovery following a restart.
+ALLIS release R0222 is live on a local computer. Its start time is December 26, 2026, at 5:23:55 PM Eastern Time. Three acceptance questions pass before the start, and the test ends with a clean stop. Nine program parts then run together.
 
-The final host report records 667 distinct stated theorems checked and agreement between 607 installed program files and the approved release. Protected memory was demonstrated under a one-use authorization, and the test consumed its permission. DGM is halted, while live H_geo admission remains deferred and the proposed H_people geometry awaits host qualification. A user-facing protected-memory permission control, public conversational access, and automatic restart recovery remain outstanding.
+One of the three questions uses private memory under a one-time permission. The permission closes after the test. All 607 installed program files match the approved release. The owner signs both approval roles, so the approval is not an independent review.
 
-| Domain | December 26 recorded state |
+| Subject | Result |
 |---|---|
-| Local production | **LIVE RECORDED** · 3/3 acceptance questions · 9/9 components |
-| Collective computation | 21 participants · 14 GPU / 7 CPU models |
-| LM Synthesizer | Separate final-answer service |
-| Protected memory | Scoped test authorization consumed |
-| DGM | **HALTED** |
-| Lean report | **PASS** · 667 distinct stated theorems · 0 `sorry` · 0 ALLIS-declared axioms |
-| Whole-system proof | **NOT CLAIMED** · `SYSTEM_PROVEN=NO` |
+| Acceptance questions | 3 of 3 pass |
+| Program parts | 9 of 9 running at the final check |
+| Installed files | 607 of 607 match |
+| Models | 21 · 14 on the graphics card · 7 on the processor |
+| Final writer | LM Synthesizer |
+| Waiting line | 1 active · up to 12 waiting |
+| Answer time in the test | A little over two minutes |
 
 ---
 
-# 🧠 Governed execution
+# 🧠 How it answers
+
+A signed-in question enters the Unified Gateway and joins the waiting line. Fourteen models work on the graphics card while seven work on the processor. All twenty-one answers go to the LM Synthesizer. The Synthesizer writes one reply for the person who asked.
+
+The models run without network access, and their files are read-only. The waiting line passed a trial with substitute models. The trial shows order and separation rather than full capacity. A larger test with many people remains open.
 
 ```mermaid
 flowchart TB
@@ -61,46 +67,33 @@ flowchart TB
     classDef qualified fill:#16a34a,stroke:#166534,color:#ffffff,stroke-width:2px;
 ```
 
-The Unified Gateway receives authenticated requests and governs admission into collective computation. The reported scheduling design places fourteen models on the graphics processor and seven on the central processor. All twenty-one participants contribute to ordinary synthesis, rather than allowing one model to supply the entire answer. The separate LM Synthesizer receives the results through an authorized dependency relationship.
+---
 
-The launch design processes one active question at a time and provides space for up to twelve waiting questions. The queue ordering and isolation trial used substitute models, so the launch record does not establish comprehensive multi-user workload capacity. Ordinary conversation and protected-memory requests remain subject to different permission conditions. The diagram depicts functional relationships rather than a complete operating-process inventory.
+# 🟪 The mathematics
+
+The final report covers three overlapping sets of proofs. Lean accepts every stated theorem in each set. No proof is unfinished, and the project declares no axioms of its own. A GitHub computer repeats the full check with the same results.
+
+LiveTurn describes how one question is answered. Its fifteen theorems sit outside the signed release files. They describe the design rather than inspect the running code. File matching and proof checking therefore answer different questions.
+
+| Set | Files | Stated theorems |
+|---|---:|---:|
+| Signed release | 29 | 47 |
+| Full project | 81 | 647 |
+| LiveTurn | 1 | 15 |
+| **Distinct total** |  | **667** |
 
 ---
 
-# 🟪 Formal assurance
+# ⛔ What remains open
 
-| Final host report · 17:35:24 EST | Recorded result |
-|---|---:|
-| Installed program files matching release | 607/607 |
-| Release proof artifacts | 32/32 |
-| Release Lean files rebuilt | 29/29 |
-| Release stated theorems | 47 |
-| Full proof project files rebuilt | 81/81 |
-| Full project stated theorems | 647 |
-| Supplemental LiveTurn stated theorems | 15 |
-| Distinct stated theorems checked | **667** |
-| Including Lean-generated facts | 1,193 |
-| Uses of `sorry` | 0 |
-| ALLIS-declared axioms | 0 |
-| Report outcome | PASS |
-| ALLIS files changed by report | 0 |
+The release runs only on the local computer. It does not restart on its own after the computer restarts. It has no simple permission button for private memory. Other people cannot yet reach it online.
 
-Lean examines mathematical statements and their supporting proofs. The report distinguishes stated theorems from generated helper facts, and its three proof inventories overlap. The fifteen LiveTurn theorems supplement the report after activation, rather than automatically forming part of the signed release. Zero ALLIS-declared axioms does not exclude standard-library axiom dependencies.
+DGM is halted, and H_geo remains outside live conversation. The proposed H_people geometry awaits its first full check. The proofs do not promise a correct answer every time. The whole system remains unproven.
 
-The host report records agreement between the installed program files and the approved release. File identity does not establish the correctness of every operating program or the accuracy of every answer. Two approval roles were held by one owner, so their signatures do not constitute independent human review. The [Lean companion](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean) holds the proof source, final report, and signed proof manifest. The original launch archive and signed runtime manifest remain necessary for independent inspection.
+[Final report](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/blob/main/source/r0222/ALLIS-FINAL-LEAN-REPORT.md) · [Public rebuild](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/actions/runs/52038667578) · [Release fingerprints](../../CURRENT.md#-identities) · [Nonclaims](../../claims/nonclaims-and-residuals.md)
 
 ---
 
-# 🔗 Related records
-
-| Record | Scope |
-|---|---|
-| [Current state](../../CURRENT.md) | December baseline |
-| [Formal verification reading guide](../../formal-verification/README.md) | Mathematical interpretation |
-| [Lean companion](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean) | Original proof source, theorem inventory, and reproduction guide |
-| [Workstream F](workstream-f-close.md) | Historical bounded closure |
-| [DGM Step 12](dgm-step12-close.md) | Historical governed adoption; DGM halted |
-| [Step 17](publication-step17-close.md) | Historical governed publication |
-| [Nonclaims and residuals](../../claims/nonclaims-and-residuals.md) | Claim boundaries |
+[ALLIS home](../../README.md) · [Current state](../../CURRENT.md) · [Earlier version of this page](https://github.com/kiddstechnical/ALLIS-Artificial-Learning-and-Location-Intelligence-System/blob/5bad46d3de411be9f7b7da600fcb1f491dc99f02/acceptance/closeout/r0222-production-activation.md)
 
 **Controlling boundary:** `SYSTEM_PROVEN=NO`.
