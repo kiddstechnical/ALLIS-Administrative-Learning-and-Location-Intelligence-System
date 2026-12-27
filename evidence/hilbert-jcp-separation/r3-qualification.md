@@ -1,4 +1,14 @@
 # ALLIS — Hilbert/JCP Separation R3 Qualification Evidence
+# 🟢 December 26, 2026 — release context
+
+The original R3 qualification examines fourteen principal mathematical relationships concerning Hilbert separation and conversational admission. Its historical JCP definitions and source correspondence retain their original scope. H384 has subsequently been adopted as a mathematical carrier. Live H_geo admission remains deferred in the December release.
+
+Protected person-linked information operates through governed records, while the proposed H_people geometry awaits full host qualification. Static mathematical qualification does not independently establish current admission authority. The December report does not constitute a universal proof of live Hilbert composition. The original R3 evidence remains available for separate mathematical review.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 
 ## Public-safe evidence package for the Lean R3 Hilbert/JCP Separation workstream
 

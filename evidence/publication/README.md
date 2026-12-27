@@ -21,6 +21,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The publication evidence collection preserves the historical Step 17 governed-publication qualification. Its source, publication, network, and graphical observations describe a bounded read-only surface. The earlier acceptance matrix does not establish public conversational access to the December release. Local conversation and governed publication remain distinct operational relationships.
+
+The December activation records three successful acceptance questions and nine reported running components. Automatic restart recovery for the December release remains outstanding. Earlier publication continuity does not independently establish present service availability. The original publication identities and acceptance results remain preserved.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > This directory preserves the public, non-sensitive evidence record for the **bounded Step-17 governed publication workstream**.
 >

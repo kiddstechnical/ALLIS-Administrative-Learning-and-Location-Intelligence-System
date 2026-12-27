@@ -20,6 +20,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The following network observations concern the historical governed-publication surface. Their original addresses and evidence relationships remain within the recorded qualification period. The December release establishes local conversational operation according to its acceptance record. Public conversational access remains outstanding.
+
+Earlier network continuity does not establish uninterrupted operation of the current release. Automatic recovery following a restart remains outside the December acceptance result. The publication surface and conversational backend require separate operational evidence. The historical network record remains preserved below.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > This record documents the **final bounded public-network continuity result** for Step 17.
 >

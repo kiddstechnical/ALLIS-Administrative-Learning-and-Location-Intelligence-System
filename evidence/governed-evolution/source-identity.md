@@ -22,6 +22,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The source identities below identify the historical DGM implementation examined during its qualification. Their recorded digests and source relationships remain unchanged. The December host report identifies agreement across 607 installed program files and the approved release. The final signed manifest remains necessary for independent identification of those files.
+
+DGM is halted in the December release. A historical source identity does not establish current service activation or the final disabling mechanism. The earlier adoption implementation and the December release represent separate evidence periods. The original source record remains preserved for historical correspondence.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > This record defines the **canonical sealed source object** for the bounded Step-12 production authorized-adoption domain.
 >

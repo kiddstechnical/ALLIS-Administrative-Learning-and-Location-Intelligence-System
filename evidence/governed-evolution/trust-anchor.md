@@ -21,6 +21,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The historical trust anchor identifies the verification state of the authorized-adoption workstream. Its original identity remains tied to the source and authority objects examined during qualification. The December launch records approval through two roles held by one owner. These roles do not constitute independent human review.
+
+DGM is halted in the December release. The earlier trust anchor does not independently identify the complete final release trust state. Independent inspection requires the final signed manifest and its supporting verification material. The historical trust record remains preserved below.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > This record identifies the **public verification trust anchor** used by the bounded Step-12 authorized-adoption pathway.
 >

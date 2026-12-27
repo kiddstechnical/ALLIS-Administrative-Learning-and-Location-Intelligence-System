@@ -20,6 +20,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The governed evolution collection preserves the historical DGM adoption qualification and its explicit residuals. The original mathematical and operational results remain distinct from one another. DGM is halted in the December release according to the owner. Its earlier qualifications do not establish current autonomous modification or learning.
+
+The historical adoption evidence retains its individual trust, governance, and source identities. The exact final disabling mechanism has not been independently inspected. A new adoption qualification would require a separate authorized scope and supporting evidence. The following records remain relevant to the mathematical history of ALLIS.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > This document explains the **bounded governed-evolution and production authorized-adoption architecture**.
 >

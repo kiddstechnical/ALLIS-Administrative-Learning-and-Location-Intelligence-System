@@ -21,6 +21,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The Step 12 final seal identifies a completed historical qualification with explicit residuals. Its original evidence identities and dispositions remain preserved below. The December launch provides a later local production milestone without reopening the adoption qualification. DGM is halted in the December release.
+
+The final mathematical report describes a wider proof inventory than the earlier Step 12 result set. It does not independently establish positive production adoption. The original seal remains authoritative for its defined evidence scope. New adoption evidence would require a separate qualified record.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > This is the final public evidence anchor for **Step 12 only**: the bounded production authorized-adoption formal model and the correspondence actually established for that scope.
 >

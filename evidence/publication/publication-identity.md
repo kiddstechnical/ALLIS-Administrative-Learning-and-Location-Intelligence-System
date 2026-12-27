@@ -20,6 +20,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The publication identity below identifies the earlier qualified read-only projection. Its original content identity and correspondence relationships remain specific to the publication workstream. The December local production release represents a separate operational milestone. The final host report does not independently extend the earlier publication identity.
+
+Public conversational access to the December release remains outstanding. Publication authority does not confer unrestricted access to the conversational backend. The earlier publication object retains its original evidence scope. A later public release requires its own identity and qualification.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > This document identifies the **governed publication object** sealed by the Step-17 publication workstream.
 >

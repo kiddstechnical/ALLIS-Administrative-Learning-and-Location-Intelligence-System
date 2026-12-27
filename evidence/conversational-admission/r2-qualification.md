@@ -21,6 +21,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The original R2 qualification examines six principal mathematical relationships concerning conversational identity and authority. Its proof results remain bounded by the original definitions and source correspondence. December acceptance records local authenticated conversation and separately authorized protected-memory retrieval. The later observation does not independently repeat the R2 qualification.
+
+The original evidence below retains its recorded source identities and mathematical scope. The final host report records 667 distinct stated theorems across overlapping inventories. The complete proof project remains necessary for independent reproduction and individual result classification. The mathematical companion provides a structured route through the principal R2 results.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > This document is a **public-safe evidence package** for the qualified Lean R2 Conversational Admission workstream.
 >

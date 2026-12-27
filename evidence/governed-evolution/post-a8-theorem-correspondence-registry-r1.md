@@ -22,6 +22,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The post-A8 registry preserves theorem-specific correspondence within its bounded historical source set. The invalid-authorization and empty-spool observations support T12D-B and T12D-C. The positive application observation for T12D-A remains outside the completed correspondence scope. P12C-09 retains its disproven status.
+
+DGM is halted in the December release. Earlier theorem correspondence does not establish current adoption execution. The final installed-file agreement report concerns a distinct release identity and cannot replace theorem-specific evidence. The original registry remains available for examination within its accepted boundaries.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > **This is a successor evidence record.**
 >

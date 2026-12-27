@@ -23,6 +23,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The December production record adds a later evidence period to this collection. Local activation follows three successful acceptance questions and a clean test shutdown. The final host report records installed-file agreement and a separate mathematical verification inventory. The original evidence packages retain their distinct source identities and observation periods.
+
+DGM is halted in the December release, while live H_geo admission remains deferred. Earlier publication evidence does not establish current public conversational access. A complete final release manifest and original verification archives remain necessary for independent inspection. The December activation record provides the latest recorded operating baseline.
+
+[Production activation](../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > This directory is the **top-level evidence index for ALLIS**.
 >

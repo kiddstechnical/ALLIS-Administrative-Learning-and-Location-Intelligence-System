@@ -21,6 +21,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The historical governance view describes authority within the qualified adoption workstream. Permission to evaluate a candidate remains distinct from authority to apply a change. The December release retains governed local operation, but DGM is halted. Its earlier governance configuration does not establish the final active adoption policy.
+
+The original governance objects below remain tied to their recorded evidence period. The final launch identifies separate approval roles held by one owner. These roles do not establish independent human review. The exact final authority configuration requires its own release correspondence.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > This record identifies the **sealed Step-12 governance object** and establishes that the inspected **live NBB governance view matched that sealed object at the final seal boundary**.
 >

@@ -22,6 +22,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The historical DGM residuals preserve limitations identified during the authorized-adoption workstream. A permitted operation does not necessarily reach a completed terminal state. The original P12C-09 counterexample records a failure of unconditional terminal completion. DGM is halted in the December release.
+
+Earlier residuals remain tied to their respective mathematical and operational scopes. The final host verification does not independently resolve every earlier adoption limitation. The current disabling mechanism remains outside the inspected evidence. No new adoption execution or residual closure accompanies this documentation revision.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > The eight residuals and seven explicit non-promotions in this record are **part of the accepted bounded Step-12 result**.
 >

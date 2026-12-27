@@ -20,6 +20,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The historical Step 17 final close records completion of steps zero through seventeen and a 25-of-25 acceptance matrix. Its qualified publication object retains its original evidence identity. The earlier network, graphical, and rollback observations remain specific to the publication workstream. The December production milestone adds a separate local conversational release.
+
+The earlier closeout does not establish public access to December conversation. Automatic restart recovery for the December release remains outstanding. No historical publication result has been promoted into a broader operational claim. The original final close remains preserved below.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > This document is the **evidence-side final close record** for Step 17.
 >

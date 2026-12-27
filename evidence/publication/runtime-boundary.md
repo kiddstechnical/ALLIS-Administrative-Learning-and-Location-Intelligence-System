@@ -20,6 +20,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The historical runtime boundary separates the governed publication surface from the protected implementation. The earlier evidence describes an authorized read-only relationship. December production acceptance concerns local authenticated conversation and scoped protected-memory retrieval. The earlier publication boundary does not establish a current public conversational endpoint.
+
+The December release retains separate permissions for ordinary conversation and protected information. Automatic restart recovery remains outstanding. The original network and graphical observations remain bounded by their qualification period. No new public deployment accompanies this documentation revision.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > This record identifies the **runtime boundary that served the governed Step-17 publication**.
 >
