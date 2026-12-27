@@ -87,7 +87,7 @@ The launch design processes one active question at a time and provides space for
 
 Lean examines mathematical statements and their supporting proofs. The report distinguishes stated theorems from generated helper facts, and its three proof inventories overlap. The fifteen LiveTurn theorems supplement the report after activation, rather than automatically forming part of the signed release. Zero ALLIS-declared axioms does not exclude standard-library axiom dependencies.
 
-The host report records agreement between the installed program files and the approved release. File identity does not establish the correctness of every operating program or the accuracy of every answer. Two approval roles were held by one owner, so their signatures do not constitute independent human review. The original launch archive, final Lean archive, and complete release manifest remain necessary for independent inspection.
+The host report records agreement between the installed program files and the approved release. File identity does not establish the correctness of every operating program or the accuracy of every answer. Two approval roles were held by one owner, so their signatures do not constitute independent human review. The [Lean companion](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean) holds the proof source, final report, and signed proof manifest. The original launch archive and signed runtime manifest remain necessary for independent inspection.
 
 ---
 
@@ -97,7 +97,7 @@ The host report records agreement between the installed program files and the ap
 |---|---|
 | [Current state](../../CURRENT.md) | December baseline |
 | [Formal verification reading guide](../../formal-verification/README.md) | Mathematical interpretation |
-| [Lean companion](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean) | Principal results and reproduction requirements |
+| [Lean companion](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean) | Original proof source, theorem inventory, and reproduction guide |
 | [Workstream F](workstream-f-close.md) | Historical bounded closure |
 | [DGM Step 12](dgm-step12-close.md) | Historical governed adoption; DGM halted |
 | [Step 17](publication-step17-close.md) | Historical governed publication |

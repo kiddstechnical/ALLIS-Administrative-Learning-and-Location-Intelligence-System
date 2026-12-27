@@ -8,7 +8,7 @@
 
 ![Theorems](https://img.shields.io/badge/STATED_THEOREMS-667-22c55e?style=for-the-badge)
 ![Scope](https://img.shields.io/badge/REVIEW-BOUNDED_CLAIMS-2563eb?style=for-the-badge)
-![Proof source](https://img.shields.io/badge/PROOF_SOURCE-AWAITING_IMPORT-f59e0b?style=for-the-badge)
+![Proof source](https://img.shields.io/badge/PROOF_SOURCE-IMPORTED-22c55e?style=for-the-badge)
 ![System](https://img.shields.io/badge/SYSTEM_PROVEN-NO-64748b?style=for-the-badge)
 
 **Kidd's Technical Services · ALLIS**
@@ -37,9 +37,9 @@ The December 26 host report records 667 distinct stated theorems checked across 
 
 # 🧭 Academic review
 
-The companion repository organizes mathematical evidence by purpose and theorem family. Its published reading guide indexes the 24 principal October results, including the original disproof. The original registries remain in this repository as historical qualified records. The complete Lean project and dependency inventory await import.
+The companion repository organizes mathematical evidence by purpose and theorem family. Its published reading guide indexes the 24 principal October results, including the original disproof. The original registries remain in this repository as historical qualified records. The companion now holds the complete Lean project, its dependency versions, and an [inventory of all 667 stated theorems](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/blob/main/theorems/december-inventory.md).
 
-The main repository explains administrative, geographic, and computational relationships in their architectural context. The companion introduces mathematical statements through their meaning, assumptions, and limits. Specialist review requires the original Lean declarations and verification environment for independent reproduction. Neither repository presents its documentation as a universal proof of ALLIS.
+The main repository explains administrative, geographic, and computational relationships in their architectural context. The companion introduces mathematical statements through their meaning, assumptions, and limits. Specialist readers can examine the original Lean declarations and follow the [reproduction guide](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/blob/main/reproduction/README.md), while a complete independent rebuild remains outstanding. Neither repository presents its documentation as a universal proof of ALLIS.
 
 **Controlling boundary:** `SYSTEM_PROVEN=NO`.
 

@@ -29,7 +29,7 @@
 
 The December release establishes recorded local conversation, not a public conversational deployment. Automatic restart recovery and a user-facing protected-memory permission control remain outstanding. The queue trial used substitute models, so comprehensive multi-user capacity remains unestablished. The proposed H_people geometry awaits host qualification, and live H_geo admission remains deferred.
 
-DGM is halted, and the historical positive adoption observation remains unestablished within its recorded qualification. The reported 667 distinct stated theorems do not establish universal program correctness or answer accuracy. The original launch archive, final proof archive, and complete signed release manifest remain necessary for independent review. The earlier residual ledger below remains applicable within its original scope.
+DGM is halted, and the historical positive adoption observation remains unestablished within its recorded qualification. The reported 667 distinct stated theorems do not establish universal program correctness or answer accuracy. The final proof archive and signed proof manifest are published in the [Lean companion](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean). The original launch archive and signed runtime manifest remain necessary for independent review. The earlier residual ledger below remains applicable within its original scope.
 
 [Production activation](../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../formal-verification/README.md)
 

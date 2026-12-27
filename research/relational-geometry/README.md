@@ -1891,10 +1891,10 @@ This plan belongs to the research layer.
 
 It does not supersede:
 
-- [`../../../CURRENT.md`](../../../CURRENT.md)
-- [`../../../acceptance/current-system-manifest.md`](../../../acceptance/current-system-manifest.md)
-- [`../../../claims/claim-registry.md`](../../../claims/claim-registry.md)
-- [`../../../claims/nonclaims-and-residuals.md`](../../../claims/nonclaims-and-residuals.md)
+- [`../../CURRENT.md`](../../CURRENT.md)
+- [`../../acceptance/current-system-manifest.md`](../../acceptance/current-system-manifest.md)
+- [`../../claims/claim-registry.md`](../../claims/claim-registry.md)
+- [`../../claims/nonclaims-and-residuals.md`](../../claims/nonclaims-and-residuals.md)
 
 It also does not convert prospective architecture into current runtime fact.
 

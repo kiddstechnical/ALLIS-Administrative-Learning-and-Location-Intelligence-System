@@ -109,7 +109,7 @@ You do not need to read this README from top to bottom.
 | 🧩 **See how the qualified objects fit together** | [`acceptance/current-system-manifest.md`](acceptance/current-system-manifest.md) |
 | 🗂️ **Find the correct qualified object** | [`acceptance/baseline-object-registry.md`](acceptance/baseline-object-registry.md) |
 | 🧪 **Understand what “proven” means here** | [Validation ladder](#-the-validation-ladder) |
-| 🟪 **Review the three Lean workstreams** | [Formal verification](#-formal-verification) |
+| 🟪 **Review the three Lean workstreams** | [Formal verification](#formal-verification) |
 | 💬 **Understand the conversational front door** | [Current conversational production state](#-current-conversational-production-state) |
 | 🧭 **Understand Hilbert/JCP separation** | [Current JCP and Hilbert boundary](#-current-jcp-and-hilbert-boundary) |
 | 🛡️ **Understand privacy and protected state** | [The inward boundary](#-the-inward-boundary-private-and-person-linked-state) |

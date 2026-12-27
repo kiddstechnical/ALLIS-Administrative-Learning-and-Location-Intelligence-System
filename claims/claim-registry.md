@@ -1718,6 +1718,8 @@ explicit normalization predicates
 
 **Validation:** explicit current boundary / formalization-ready state.
 
+**December 26, 2026 update:** The October 8 record in [`CURRENT.md`](../CURRENT.md) supersedes this entry for the H384 carrier, which was formally adopted and closed. The [adopted source](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/blob/main/source/r0222/sources/full-project/H384.lean) passed again in the December report. The original entry above is preserved as a historical record. `H384-003` and `H384-004` remain unchanged.
+
 ---
 
 ## `H384-003` — Named H_* objects are not automatically proved linear subspaces

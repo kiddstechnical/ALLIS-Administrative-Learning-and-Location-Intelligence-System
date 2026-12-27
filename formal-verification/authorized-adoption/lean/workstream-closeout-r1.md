@@ -4,7 +4,7 @@
 
 The R1 closeout records a later proof-assistant examination of the principal Step 12 results. Its qualified proof commit and pinned Lean toolchain remain specific to the original workstream. The recorded clean build and proof-hole checks describe the historical local verification. The December host report represents a wider and separate mathematical inventory.
 
-DGM is halted in the December release. Earlier kernel checks do not confer authority to apply a candidate or establish a positive production application observation. The companion repository indexes the principal results while the original proof project awaits import. Independent reproduction requires the original source and dependency definitions.
+DGM is halted in the December release. Earlier kernel checks do not confer authority to apply a candidate or establish a positive production application observation. The companion repository indexes the principal results and holds the original proof source. Independent reproduction by a separate reviewer remains outstanding.
 
 [Production activation](../../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../../formal-verification/README.md) · [Lean companion](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean)
 

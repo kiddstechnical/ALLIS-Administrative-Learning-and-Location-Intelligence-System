@@ -26,7 +26,7 @@
 
 The six principal R2 theorems concern identity, ordinary conversation, and the limits of administrative authority. The original Lean qualification reports six kernel checks, zero proof holes, and zero final theorem-level axiom dependencies within this family. The mathematical statements remain preserved below. The December protected-memory demonstration requires separate permission beyond ordinary conversational admission.
 
-The reported 667 distinct December theorems describe a wider and overlapping inventory. The original six results retain their individual mathematical meanings and assumptions. The companion introduces their architectural significance before readers examine the complete formal statements. Original proof bodies and dependency definitions remain necessary for independent reproduction.
+The reported 667 distinct December theorems describe a wider and overlapping inventory. The original six results retain their individual mathematical meanings and assumptions. The companion introduces their architectural significance before readers examine the complete formal statements. The companion holds the original proof bodies and dependency versions required for independent reproduction.
 
 [Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md) · [Lean companion](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean)
 
