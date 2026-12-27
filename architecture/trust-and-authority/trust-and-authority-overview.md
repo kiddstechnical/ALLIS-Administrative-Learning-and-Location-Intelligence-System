@@ -108,7 +108,7 @@ May the public interface write back?
 
 # 🎯 Purpose
 
-This document defines the high-level trust and authority architecture of **ALLIS — the Artificial Learning and Location Intelligence System**.
+This document defines the high-level trust and authority architecture of **ALLIS — the Administrative Learning and Location Intelligence System**.
 
 It explains:
 

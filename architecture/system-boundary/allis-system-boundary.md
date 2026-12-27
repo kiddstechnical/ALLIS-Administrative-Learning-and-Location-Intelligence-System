@@ -110,7 +110,7 @@ but no step automatically authorizes the next one.
 
 # 🎯 Purpose
 
-This document defines the architectural boundary of **ALLIS — the Artificial Learning and Location Intelligence System**.
+This document defines the architectural boundary of **ALLIS — the Administrative Learning and Location Intelligence System**.
 
 It answers five questions:
 

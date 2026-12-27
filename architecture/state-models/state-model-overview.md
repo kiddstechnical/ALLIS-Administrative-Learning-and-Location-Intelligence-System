@@ -129,7 +129,7 @@ Those are different dimensions.
 
 # 🎯 Purpose
 
-This document defines the high-level state architecture of **ALLIS — the Artificial Learning and Location Intelligence System**.
+This document defines the high-level state architecture of **ALLIS — the Administrative Learning and Location Intelligence System**.
 
 It explains:
 
