@@ -20,6 +20,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The December launch reports an authenticated local conversational path through governed admission, collective computation, and separate final synthesis. All 21 participating models contribute to ordinary synthesis. The reported scheduling design assigns fourteen models to the graphics processor and seven to the central processor. The launch acceptance records three successful questions and nine running components.
+
+The following earlier gateway-to-synthesis observations retain their original source and runtime identities. Their browser limitation preceded the October signed-in browser closeout. The December launch does not establish a public conversational endpoint, automatic restart recovery, or comprehensive multi-user performance. Exact final endpoint and process correspondence requires the original release manifest.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > This document records the **qualified observed server-side conversational path**:
 >

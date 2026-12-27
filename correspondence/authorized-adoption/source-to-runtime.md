@@ -21,6 +21,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The original Step 12 and post-A8 records identify separate source-to-runtime observation periods. The later eleven-file comparison supports its defined theorem-relevant source set. Invalid authorization and empty-spool observations support T12D-B and T12D-C within the recorded scope. The positive authorized application required for promotion of T12D-A remains unobserved in this qualification.
+
+DGM is halted in the December release. The historical runtime record does not establish current service execution or automatic adoption. The final installed-file agreement report concerns a separate approved release and cannot substitute for theorem-specific observations. The original trust and governance identities remain preserved below.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > This record preserves the **historical Step-12 source → runtime correspondence edge** and adds the later **post-A8 current revalidation epoch** for the same bounded production authorized-adoption source domain.
 >

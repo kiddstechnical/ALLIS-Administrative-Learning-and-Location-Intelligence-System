@@ -23,6 +23,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+Correspondence establishes a defined relationship between a mathematical model, implementation source, operating release, or observed behavior. The December host report records agreement across 607 installed program files and the approved release. The launch acceptance also records three successful questions under its defined conditions. These results do not establish exhaustive correspondence between every mathematical proposition and every operating program.
+
+The packages below preserve their original source identities and observation periods. DGM is halted, and its earlier adoption correspondence does not establish active execution. The October browser qualification and earlier governed publication do not establish public access to December conversation. The original signed release manifest and final proof archive remain necessary for independent December correspondence review.
+
+[Production activation](../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > The correspondence layer answers:
 >

@@ -21,6 +21,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The R3 correspondence record identifies the historical four-field JCP builder and its qualified source relationships. Static H_geo qualification does not create live admission authority. The adopted H384 mathematical carrier remains distinct from an operational composition of every named Hilbert domain. Live H_geo admission remains deferred in the December release.
+
+Protected person-linked memory operates through governed records, while the proposed H_people geometry awaits host qualification. Scoped retrieval does not independently authorize a new top-level conversational field. The exact final packet implementation requires separate source correspondence before certification. The following historical packet fields and source identities retain their original qualification scope.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > This document records the **source-to-runtime correspondence** supporting the qualified Lean R3 Hilbert/JCP Separation workstream.
 >

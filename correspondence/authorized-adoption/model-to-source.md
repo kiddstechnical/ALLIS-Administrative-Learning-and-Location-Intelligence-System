@@ -20,6 +20,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The historical model-to-source package connects the bounded authorized-adoption model with its qualified implementation. The machine-checked T12D-A result remains distinct from a positive observed application. T12D-B and T12D-C retain their bounded correspondence qualifications, and P12C-09 remains disproven. These results concern the source objects identified below.
+
+DGM is halted in the December production release. Its earlier model-to-source relationships do not establish the final disabling mechanism or current adoption execution. The December installed-file identity report does not independently extend those relationships. The original implementation evidence remains available for examination within its qualified scope.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > This record establishes the **model → source correspondence edge** for the bounded Step-12 production authorized-adoption domain.
 >

@@ -21,6 +21,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The earlier conversational admission correspondence establishes a bounded relationship among authenticated identity, canonical identifiers, and permitted model admission. Browser-provided identity does not acquire server authority within the qualified model. The December launch reports authenticated local conversation and a separately authorized protected-memory question. The test permission was consumed.
+
+The December host report records installed-file identity agreement, rather than a new independent R2 source-to-runtime examination. Earlier implementation names and identity fields remain specific to their recorded source objects. The exact final correspondence requires the approved release manifest and source material. The original qualification below retains its scope and evidence period.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > This document records the **later implementation/runtime correspondence** supporting the already-qualified Lean R2 Conversational Admission workstream.
 >

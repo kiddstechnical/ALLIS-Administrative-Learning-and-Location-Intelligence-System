@@ -20,6 +20,16 @@
 
 ---
 
+# 🟢 December 26, 2026 — release context
+
+The Step 17 correspondence package preserves the relationship among qualified source, governed publication, network delivery, and graphical presentation. Its 25-of-25 acceptance result belongs to the original read-only publication workstream. The historical network and rollback observations retain their individual evidence periods. The qualified public projection remains distinct from the conversational backend.
+
+The December release reports local conversational production rather than public conversational availability. Automatic restart recovery for the December release remains outstanding. Earlier publication correspondence does not establish a current public conversation service or unrestricted backend access. The original publication identities and diagrams remain preserved below.
+
+[Production activation](../../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../../formal-verification/README.md)
+
+---
+
 > [!IMPORTANT]
 > This document records the **bounded correspondence chain** established for the final Step-17 publication state.
 >
