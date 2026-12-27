@@ -4,7 +4,7 @@
 
 ### Qualified objects, authority roles, and correspondence relationships
 
-**Current technical manifest · October 2026**
+**Historical qualified-object manifest · October 2026**
 
 <br>
 
@@ -23,6 +23,16 @@
 **Kidd’s Technical Services · ALLIS**
 
 </div>
+
+---
+
+# 🟢 December release relationship
+
+The October manifest identifies earlier qualified objects and their individual evidence scopes. The December R0222 activation adds a distinct release record without replacing the original object identities. The final host report records agreement across 607 installed program files and 32 release proof artifacts. The complete final release manifest remains necessary for independent file-level inspection.
+
+The following sections preserve the earlier qualified technical record and its original visual elements. Their present-tense wording belongs to the recorded qualification periods. Earlier browser, publication, and DGM results do not establish current public conversational access or active DGM execution. The December production record controls any difference in operational status.
+
+[December production activation](closeout/r0222-production-activation.md) · [Current state](../CURRENT.md)
 
 ---
 

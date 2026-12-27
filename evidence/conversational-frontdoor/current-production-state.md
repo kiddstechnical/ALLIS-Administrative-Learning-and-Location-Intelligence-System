@@ -2,16 +2,16 @@
 
 # ALLIS — Current Production State
 
-### Consolidated post-September production evidence for auth/Guardian qualification, frontend cutover, Unified Gateway cutover, rollback retention, and demonstrated/non-demonstrated boundaries
+### Historical post-September production evidence · preceding the October browser closeout
 
 <br>
 
-![State](https://img.shields.io/badge/STATE-CURRENT_PRODUCTION_EVIDENCE-2563eb?style=for-the-badge)
+![State](https://img.shields.io/badge/STATE-HISTORICAL_PRODUCTION_EVIDENCE-2563eb?style=for-the-badge)
 ![Auth](https://img.shields.io/badge/AUTH_GUARDIAN-QUALIFIED_INSTALL-22c55e?style=for-the-badge)
 ![Frontend](https://img.shields.io/badge/FRONTEND-PRODUCTION_CUTOVER-0ea5e9?style=for-the-badge)
 ![Gateway](https://img.shields.io/badge/GATEWAY-PRODUCTION_CUTOVER-7c3aed?style=for-the-badge)
 ![Rollback](https://img.shields.io/badge/ROLLBACK-RETAINED-f59e0b?style=for-the-badge)
-![Browser](https://img.shields.io/badge/BROWSER_E2E-NOT_YET_DEMONSTRATED-f97316?style=for-the-badge)
+![Browser](https://img.shields.io/badge/BROWSER_E2E-HISTORICAL_PRE_CLOSEOUT-f97316?style=for-the-badge)
 ![System](https://img.shields.io/badge/SYSTEM_PROVEN-NO-64748b?style=for-the-badge)
 
 <br>
@@ -19,6 +19,16 @@
 **Kidd's Technical Services · ALLIS**
 
 </div>
+
+---
+
+# 🟢 December production relationship
+
+This record preserves the earlier authentication, Guardian, frontend, and Unified Gateway qualification. Its browser limitation preceded the October signed-in browser closeout. The December 26 local activation establishes a separate operating milestone with three successful acceptance questions and nine reported running components. The earlier public surface does not establish public access to the December conversational release.
+
+The following sections preserve the earlier qualified technical record and its original visual elements. Their present-tense wording belongs to the recorded qualification periods. Earlier browser, publication, and DGM results do not establish current public conversational access or active DGM execution. The December production record controls any difference in operational status.
+
+[December production activation](../../acceptance/closeout/r0222-production-activation.md) · [Current state](../../CURRENT.md)
 
 ---
 

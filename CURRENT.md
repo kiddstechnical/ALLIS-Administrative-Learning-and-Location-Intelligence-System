@@ -4,18 +4,21 @@
 
 ### Current qualified technical state
 
-**Status as of October 8, 2026**
+**Status as of December 26, 2026**
 
 <br>
 
-![Current Record](https://img.shields.io/badge/CURRENT_STATE-OCTOBER_8_2026-7c3aed?style=for-the-badge)
+![Current Record](https://img.shields.io/badge/CURRENT_STATE-DECEMBER_26_2026-7c3aed?style=for-the-badge)
 ![Lean R1](https://img.shields.io/badge/LEAN_R1-CLOSED_PASS-9333ea?style=for-the-badge)
 ![Lean R2](https://img.shields.io/badge/LEAN_R2-CLOSED_PASS-7c3aed?style=for-the-badge)
 ![Lean R3](https://img.shields.io/badge/LEAN_R3-CLOSED_PASS-6d28d9?style=for-the-badge)
 ![H384](https://img.shields.io/badge/H384-ADOPTED_CLOSED-8b5cf6?style=for-the-badge)
-![Frontend](https://img.shields.io/badge/FRONTEND-PRODUCTION_CUTOVER-0ea5e9?style=for-the-badge)
-![Gateway](https://img.shields.io/badge/GATEWAY-PRODUCTION_CUTOVER-22c55e?style=for-the-badge)
-![Browser](https://img.shields.io/badge/BROWSER_E2E-CLOSED_PASS-22c55e?style=for-the-badge)
+![Frontend](https://img.shields.io/badge/FRONTEND-HISTORICAL_CUTOVER-0ea5e9?style=for-the-badge)
+![Gateway](https://img.shields.io/badge/GATEWAY-HISTORICAL_CUTOVER-22c55e?style=for-the-badge)
+![Browser](https://img.shields.io/badge/BROWSER_E2E-HISTORICAL_PASS-22c55e?style=for-the-badge)
+![Production](https://img.shields.io/badge/R0222-LIVE_RECORDED-22c55e?style=for-the-badge)
+![Final Lean](https://img.shields.io/badge/LEAN-667_STATED_THEOREMS-7c3aed?style=for-the-badge)
+![DGM](https://img.shields.io/badge/DGM-HALTED-f59e0b?style=for-the-badge)
 ![Whole System](https://img.shields.io/badge/SYSTEM_PROVEN-NO-64748b?style=for-the-badge)
 
 <br>
@@ -23,6 +26,34 @@
 **Kidd's Technical Services · ALLIS**
 
 </div>
+
+---
+
+# 🟢 Local production — December 26, 2026
+
+ALLIS, the Administrative Learning and Location Intelligence System, entered local production on December 26, 2026, at 5:23:55 PM EST according to the launch record. Three acceptance questions passed, followed by a clean test shutdown and an authorized production start. The release retains 21 language-model participants and a separate LM Synthesizer for ordinary answers. Local activation does not establish public conversational access or automatic recovery following a restart.
+
+The final host report records 667 distinct stated theorems checked and agreement between 607 installed program files and the approved release. Protected memory was demonstrated under a one-use authorization, and the test consumed its permission. DGM is halted, while live H_geo admission remains deferred and the proposed H_people geometry awaits host qualification. A user-facing protected-memory permission control, public conversational access, and automatic restart recovery remain outstanding.
+
+| Domain | December 26 recorded state |
+|---|---|
+| Local production | **LIVE RECORDED** · 3/3 acceptance questions · 9/9 components |
+| Collective computation | 21 participants · 14 GPU / 7 CPU models |
+| LM Synthesizer | Separate final-answer service |
+| Protected memory | Scoped test authorization consumed |
+| DGM | **HALTED** |
+| Lean report | **PASS** · 667 distinct stated theorems · 0 `sorry` · 0 ALLIS-declared axioms |
+| Whole-system proof | **NOT CLAIMED** · `SYSTEM_PROVEN=NO` |
+
+[Production activation](acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](formal-verification/README.md) · [Lean companion repository](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean)
+
+---
+
+# 🧾 Earlier qualification and architectural reference
+
+The following sections preserve the earlier qualified technical record and its original visual elements. Their present-tense wording belongs to the recorded qualification periods. Earlier browser, publication, and DGM results do not establish current public conversational access or active DGM execution. The December production record controls any difference in operational status.
+
+Earlier Lean results and source identities retain their individual evidence scopes. Historical cutovers do not identify the final December release. The original diagrams remain available for examination within their earlier contexts. No new host inspection or proof execution accompanies this documentation update.
 
 ---
 

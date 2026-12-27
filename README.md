@@ -2,19 +2,22 @@
 
 # ALLIS
 
-### Artificial Learning and Location Intelligence System
+### Administrative Learning and Location Intelligence System
 
 **Governed intelligence for understanding state, place, evidence, authority, and change.**
 
 <br>
 
-![Program](https://img.shields.io/badge/PROGRAM-ACTIVE_RESEARCH-7c3aed?style=for-the-badge)
+![Program](https://img.shields.io/badge/PROGRAM-LOCAL_PRODUCTION_RECORDED-7c3aed?style=for-the-badge)
 ![Lean R1](https://img.shields.io/badge/LEAN_R1-CLOSED_PASS-9333ea?style=for-the-badge)
 ![Lean R2](https://img.shields.io/badge/LEAN_R2-CLOSED_PASS-7c3aed?style=for-the-badge)
 ![Lean R3](https://img.shields.io/badge/LEAN_R3-CLOSED_PASS-6d28d9?style=for-the-badge)
-![Frontend](https://img.shields.io/badge/FRONTEND-PRODUCTION_CUTOVER-0ea5e9?style=for-the-badge)
-![Gateway](https://img.shields.io/badge/GATEWAY-PRODUCTION_CUTOVER-22c55e?style=for-the-badge)
-![Browser](https://img.shields.io/badge/BROWSER_E2E-NOT_YET_DEMONSTRATED-f59e0b?style=for-the-badge)
+![Frontend](https://img.shields.io/badge/FRONTEND-HISTORICAL_CUTOVER-0ea5e9?style=for-the-badge)
+![Gateway](https://img.shields.io/badge/GATEWAY-HISTORICAL_CUTOVER-22c55e?style=for-the-badge)
+![Browser](https://img.shields.io/badge/BROWSER_E2E-HISTORICAL_PASS-22c55e?style=for-the-badge)
+![Production](https://img.shields.io/badge/R0222-LIVE_RECORDED-22c55e?style=for-the-badge)
+![Final Lean](https://img.shields.io/badge/LEAN-667_STATED_THEOREMS-7c3aed?style=for-the-badge)
+![DGM](https://img.shields.io/badge/DGM-HALTED-f59e0b?style=for-the-badge)
 ![Whole System](https://img.shields.io/badge/SYSTEM_PROVEN-NO-64748b?style=for-the-badge)
 
 <br>
@@ -22,6 +25,34 @@
 **Kidd's Technical Services · West Virginia**
 
 </div>
+
+---
+
+# 🟢 Local production — December 26, 2026
+
+ALLIS, the Administrative Learning and Location Intelligence System, entered local production on December 26, 2026, at 5:23:55 PM EST according to the launch record. Three acceptance questions passed, followed by a clean test shutdown and an authorized production start. The release retains 21 language-model participants and a separate LM Synthesizer for ordinary answers. Local activation does not establish public conversational access or automatic recovery following a restart.
+
+The final host report records 667 distinct stated theorems checked and agreement between 607 installed program files and the approved release. Protected memory was demonstrated under a one-use authorization, and the test consumed its permission. DGM is halted, while live H_geo admission remains deferred and the proposed H_people geometry awaits host qualification. A user-facing protected-memory permission control, public conversational access, and automatic restart recovery remain outstanding.
+
+| Domain | December 26 recorded state |
+|---|---|
+| Local production | **LIVE RECORDED** · 3/3 acceptance questions · 9/9 components |
+| Collective computation | 21 participants · 14 GPU / 7 CPU models |
+| LM Synthesizer | Separate final-answer service |
+| Protected memory | Scoped test authorization consumed |
+| DGM | **HALTED** |
+| Lean report | **PASS** · 667 distinct stated theorems · 0 `sorry` · 0 ALLIS-declared axioms |
+| Whole-system proof | **NOT CLAIMED** · `SYSTEM_PROVEN=NO` |
+
+[Production activation](acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](formal-verification/README.md) · [Lean companion repository](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean)
+
+---
+
+# 🧾 Earlier qualification and architectural reference
+
+The following sections preserve the earlier qualified technical record and its original visual elements. Their present-tense wording belongs to the recorded qualification periods. Earlier browser, publication, and DGM results do not establish current public conversational access or active DGM execution. The December production record controls any difference in operational status.
+
+Earlier Lean results and source identities retain their individual evidence scopes. Historical cutovers do not identify the final December release. The original diagrams remain available for examination within their earlier contexts. No new host inspection or proof execution accompanies this documentation update.
 
 ---
 
@@ -72,6 +103,8 @@ You do not need to read this README from top to bottom.
 |---|---|
 | 🌈 **Understand the big idea** | [The authority planes](#-the-authority-planes) |
 | 📚 **See the current technical state** | [`CURRENT.md`](CURRENT.md) |
+| 🟢 **Review the December release** | [R0222 production activation](acceptance/closeout/r0222-production-activation.md) |
+| 🟪 **Review mathematical evidence** | [Lean companion](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean) |
 | 🧩 **See how the qualified objects fit together** | [`acceptance/current-system-manifest.md`](acceptance/current-system-manifest.md) |
 | 🗂️ **Find the correct qualified object** | [`acceptance/baseline-object-registry.md`](acceptance/baseline-object-registry.md) |
 | 🧪 **Understand what “proven” means here** | [Validation ladder](#-the-validation-ladder) |
@@ -466,7 +499,7 @@ A closed workstream is not the same thing as a proven whole system.
 | Scope | State | What the record supports |
 |---|---|---|
 | 🟢 **Workstream F** | **CLOSED** | F1–F5 closed; historical qualified baseline preserved |
-| 🟠 **DGM Step 12** | **GREEN CLOSED WITH EXPLICIT RESIDUALS** | Bounded authorized-adoption model and correspondence |
+| 🟠 **DGM Step 12** | **HISTORICAL QUALIFICATION · DGM HALTED** | Bounded authorized-adoption model and correspondence |
 | 🟪 **Lean R1** | **CLOSED / PASS** | Principal Step-12 theorem/disproof set independently kernel-checked |
 | 🟪 **Lean R2** | **CLOSED / PASS** | 6/6 Conversational Admission checks |
 | 🟪 **Lean R3** | **CLOSED / PASS** | 14/14 current Hilbert/JCP Separation checks |
@@ -475,7 +508,7 @@ A closed workstream is not the same thing as a proven whole system.
 | 🚪 **Unified Gateway** | **PRODUCTION CUTOVER PASS** | Qualified Gateway source became production source |
 | 🧠 **Gateway → synthesis** | **QUALIFIED OBSERVED** | Gateway → BBB → `llm20production` → LM Synthesizer → response |
 | 🌐 **Publication Step 17** | **GREEN COMPLETE** | Governed publication endpoint and portal fixed-goal close |
-| 🟡 **Browser E2E** | **NOT YET DEMONSTRATED** | Current browser send surface remains separately incomplete |
+| 🟢 **Browser E2E** | **HISTORICAL PASS** | October signed-in browser qualification; separate from December local production |
 | ⚪ **Whole-system proof** | **NOT CLAIMED** | `SYSTEM_PROVEN=NO` |
 
 ---
@@ -577,6 +610,8 @@ Ordinary authenticated conversation therefore remains distinct from governance a
 
 # 🟡 Browser E2E remains separate
 
+The following pre-October limitation is historical. The later October 8 signed-in browser closeout is recorded in [CURRENT.md](CURRENT.md).
+
 The durable server/UI-boundary closeout recorded:
 
 ```text
@@ -595,7 +630,7 @@ SERVER_SIDE_CONVERSATIONAL_PATH_QUALIFIED=YES
 BROWSER_E2E_DEMONSTRATED=NO
 ```
 
-A future browser closeout must exercise the actual user-facing production flow:
+The subsequent October browser closeout examined the human-facing path below:
 
 ```text
 browser send surface
