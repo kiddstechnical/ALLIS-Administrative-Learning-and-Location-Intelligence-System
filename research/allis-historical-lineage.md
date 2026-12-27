@@ -62,7 +62,7 @@ The lineage explains influence, preserves language, and respects evidence. Influ
 
 Evidence decides which claims describe the running system. A theory may guide a design without appearing in its code. Influence, language, and evidence each have a place in the story.
 
-[Thesis guide](thesis-reconciliation.md) · [Chapter 1](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/01-quantarithmia.md) · [Chapter 2](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/02-ms-allis-gbim.md)
+[Thesis guide](thesis-reconciliation.md) · [Chapter 1](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/01-quantarithmia.md) · [Chapter 2](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/02-ms-allis-gbim.md)
 
 ---
 

@@ -38,7 +38,7 @@ A proposed experiment studies how relationships shape meaning. It has no results
 | How the thesis connects with the release | [Research and production](research-corpus-production-crosswalk.md) |
 | All thesis chapters | [Thesis guide](thesis-reconciliation.md) |
 | A proposed experiment | [Relational geometry](relational-geometry/README.md) |
-| Researcher's position | [Original statement](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/0000-researcher-position.md) |
+| Researcher's position | [Original statement](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/0000-researcher-position.md) |
 
 ---
 

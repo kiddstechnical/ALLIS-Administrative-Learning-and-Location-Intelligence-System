@@ -50,88 +50,88 @@ ALLIS, Ms. Allis, and MountainShares are three separate systems. Older wording s
 
 | Chapter | Title |
 |---:|---|
-| 1 | [Quantarithmia: Economic Geographic Theory of Systems Entanglement](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/01-quantarithmia.md) |
-| 2 | [The Geometric Belief Model and GBIM Architecture](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/02-ms-allis-gbim.md) |
-| 3 | [MountainShares DAO — Governance Architecture, Perimeter, and Live Topology](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/03-mountainshares-dao.md) |
-| 4 | [Hilbert Space State and ChromaDB as Semantic Memory](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/04-hilbert-space-state.md) |
-| 5 | [ChromaDB as Semantic Memory](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/05-chromadb-semantic-memory.md) |
-| 6 | [GeoDB Spatial Body](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/06-geodb-spatial-body.md) |
-| 7 | [RAG Pipeline and Routers](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/07-rag-pipeline-and-routers.md) |
-| 8 | [Quantum-Inspired Entanglement and Coupled State](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/08-quantum-inspired-entanglement.md) |
-| 9 | [Darwin-Gödel Machines](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/09-darwin-godel-machines.md) |
-| 10 | [WOAH — Weighted Optimization Hierarchy](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/10-woah-weighted-optimization-hierarchy.md) |
+| 1 | [Quantarithmia: Economic Geographic Theory of Systems Entanglement](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/01-quantarithmia.md) |
+| 2 | [The Geometric Belief Model and GBIM Architecture](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/02-ms-allis-gbim.md) |
+| 3 | [MountainShares DAO — Governance Architecture, Perimeter, and Live Topology](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/03-mountainshares-dao.md) |
+| 4 | [Hilbert Space State and ChromaDB as Semantic Memory](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/04-hilbert-space-state.md) |
+| 5 | [ChromaDB as Semantic Memory](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/05-chromadb-semantic-memory.md) |
+| 6 | [GeoDB Spatial Body](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/06-geodb-spatial-body.md) |
+| 7 | [RAG Pipeline and Routers](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/07-rag-pipeline-and-routers.md) |
+| 8 | [Quantum-Inspired Entanglement and Coupled State](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/08-quantum-inspired-entanglement.md) |
+| 9 | [Darwin-Gödel Machines](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/09-darwin-godel-machines.md) |
+| 10 | [WOAH — Weighted Optimization Hierarchy](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/10-woah-weighted-optimization-hierarchy.md) |
 
 ## Reasoning structure and metaphor
 
 | Chapter | Title |
 |---:|---|
-| 11 | [Gateway and Orchestration of the LLM Fabric](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/11-Gateway%20and%20Orchestration%20of%20the%20LLM%20Fabric.md) |
-| 12 | [Neurobiological Architecture of Ms. Allis](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/12-neurobiological-architecture.md) |
-| 13 | [Qualia Engine and Introspective State](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/13-qualia-engine-and-introspective-state.md) |
-| 14 | [Internal-State Sandbox and Governed Promotion](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/14-Internal-State%20Sandbox%20and%20Governed%20Promotion.md) |
-| 15 | [Pituitary Gland and Global Modes](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/15-pituitary-and-global-modes.md) |
-| 16 | [Blood-Brain Barrier and Safeguards](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/16-blood-brain-barrier-and-safeguards.md) |
-| 17 | [Executive Coordination Overview](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/17-executive-coordination-overview.md) |
-| 18 | [Translation Method and Limits of Metaphor](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/18-limits-and-evaluation-of-metaphor.md) |
+| 11 | [Gateway and Orchestration of the LLM Fabric](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/11-Gateway%20and%20Orchestration%20of%20the%20LLM%20Fabric.md) |
+| 12 | [Neurobiological Architecture of Ms. Allis](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/12-neurobiological-architecture.md) |
+| 13 | [Qualia Engine and Introspective State](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/13-qualia-engine-and-introspective-state.md) |
+| 14 | [Internal-State Sandbox and Governed Promotion](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/14-Internal-State%20Sandbox%20and%20Governed%20Promotion.md) |
+| 15 | [Pituitary Gland and Global Modes](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/15-pituitary-and-global-modes.md) |
+| 16 | [Blood-Brain Barrier and Safeguards](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/16-blood-brain-barrier-and-safeguards.md) |
+| 17 | [Executive Coordination Overview](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/17-executive-coordination-overview.md) |
+| 18 | [Translation Method and Limits of Metaphor](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/18-limits-and-evaluation-of-metaphor.md) |
 
 ## Services, memory, and local data
 
 | Chapter | Title |
 |---:|---|
-| 19 | [Container Architecture and Routing](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/19-container-architecture-and-routing.md) |
-| 20 | [First-Stage Evaluation](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/20-first-stage-evaluation.md) |
-| 21 | [Background Store and Patterns](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/21-background-store-and-patterns.md) |
-| 22 | [Identity-Focused Retention](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/22-identity-focused-retention.md) |
-| 23 | [Dual Tracks: Meaning and Analysis](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/23-dual-tracks-meaning-and-analysis.md) |
-| 24 | [Feedback into Broader Layers](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/24-feedback-into-broader-layers.md) |
-| 25 | [Consciousness Coordinator and Services](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/25-consciousness-coordinator-and-services.md) |
-| 26 | [Temporal Toroidal Semaphore Structure](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/26-temporal-toroidal-semaphore-structure.md) |
-| 27 | [Web Research and Autonomy](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/27-web-research-and-autonomy.md) |
-| 28 | [Heartbeat and Live Cycles](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/28-heartbeat-and-live-cycles.md) |
-| 29 | [PIA Subspace Stability Review](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/29-PIA%20Subspace%20Stability%20Review.md) |
-| 30 | [AAPCAppE Scraper and Corpus](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/30-aapcappE-scraper-and-corpus.md) |
-| 31 | [MountainShares and Infrastructure](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/31-mountainshares-and-infrastructure.md) |
+| 19 | [Container Architecture and Routing](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/19-container-architecture-and-routing.md) |
+| 20 | [First-Stage Evaluation](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/20-first-stage-evaluation.md) |
+| 21 | [Background Store and Patterns](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/21-background-store-and-patterns.md) |
+| 22 | [Identity-Focused Retention](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/22-identity-focused-retention.md) |
+| 23 | [Dual Tracks: Meaning and Analysis](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/23-dual-tracks-meaning-and-analysis.md) |
+| 24 | [Feedback into Broader Layers](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/24-feedback-into-broader-layers.md) |
+| 25 | [Consciousness Coordinator and Services](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/25-consciousness-coordinator-and-services.md) |
+| 26 | [Temporal Toroidal Semaphore Structure](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/26-temporal-toroidal-semaphore-structure.md) |
+| 27 | [Web Research and Autonomy](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/27-web-research-and-autonomy.md) |
+| 28 | [Heartbeat and Live Cycles](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/28-heartbeat-and-live-cycles.md) |
+| 29 | [PIA Subspace Stability Review](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/29-PIA%20Subspace%20Stability%20Review.md) |
+| 30 | [AAPCAppE Scraper and Corpus](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/30-aapcappE-scraper-and-corpus.md) |
+| 31 | [MountainShares and Infrastructure](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/31-mountainshares-and-infrastructure.md) |
 
 ## Judging, identity, and security
 
 | Chapter | Title |
 |---:|---|
-| 32 | [Fractal Optimization and DGMs](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/32-fractal-optimization-and-dgms.md) |
-| 33 | [Judge Ensemble and Signed Verdicts](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/33-llm-ensemble-and-judges.md) |
-| 34 | [Spiritual Root and Mother Carrie](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/34-spiritual-root-and-mother-carrie.md) |
-| 35 | [Swarm Functions and Eternal Watchdogs](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/35-swarm-functions-and-eternal-watchdogs.md) |
-| 36 | [Identity and Registration](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/36-identity-and-registration.md) |
-| 37 | [Constitutional Principles Service](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/37-constitutional-principles-service.md) |
-| 38 | [External Communication and Authority](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/38-external-communication-and-authority.md) |
-| 39 | [Operational Evaluation](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/39-operational-evaluation.md) |
-| 40 | [System Audit and Operational Validation](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/40-system-audit-and-operational-validation.md) |
-| 41 | [Test Harness and Continuous Validation](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/41-test-harness-and-continuous-validation.md) |
-| 42 | [Post-Quantum Security Layer](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/42-Post-Quantum%20Security%20Layer.md) |
-| 43 | [Role-Gated Knowledge Access](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/43-Role-Gated%20Knowledge%20Access.md) |
+| 32 | [Fractal Optimization and DGMs](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/32-fractal-optimization-and-dgms.md) |
+| 33 | [Judge Ensemble and Signed Verdicts](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/33-llm-ensemble-and-judges.md) |
+| 34 | [Spiritual Root and Mother Carrie](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/34-spiritual-root-and-mother-carrie.md) |
+| 35 | [Swarm Functions and Eternal Watchdogs](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/35-swarm-functions-and-eternal-watchdogs.md) |
+| 36 | [Identity and Registration](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/36-identity-and-registration.md) |
+| 37 | [Constitutional Principles Service](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/37-constitutional-principles-service.md) |
+| 38 | [External Communication and Authority](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/38-external-communication-and-authority.md) |
+| 39 | [Operational Evaluation](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/39-operational-evaluation.md) |
+| 40 | [System Audit and Operational Validation](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/40-system-audit-and-operational-validation.md) |
+| 41 | [Test Harness and Continuous Validation](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/41-test-harness-and-continuous-validation.md) |
+| 42 | [Post-Quantum Security Layer](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/42-Post-Quantum%20Security%20Layer.md) |
+| 43 | [Role-Gated Knowledge Access](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/43-Role-Gated%20Knowledge%20Access.md) |
 
 ## Measured spaces, people, and time
 
 | Chapter | Title |
 |---:|---|
-| 44 | [Phi Probe — Semantic Coherence Measurement in H_App](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/44-Phi%20Probe%20%E2%80%94%20Semantic%20Coherence%20Measurement%20in%20H_App.md) |
-| 45 | [H_geo — The Spatial Hilbert Body of H_App](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/45-H_geo%20%E2%80%94%20The%20Spatial%20Hilbert%20Body%20of%20H_App.md) |
-| 46 | [Tensor Product Bridge — H_App ⊗ H_geo](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/46-The%20Tensor%20Product%20Bridge%20%E2%80%94%20H_App%20%E2%8A%97%20H_geo.md) |
-| 47 | [Hilbert People Space Without Surveillance](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/47-Hilbert%20People%20Space%20Without%20Surveillance.md) |
-| 48 | [Hilbert People Space — Implementation-Aligned Closure](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/48-Hilbert%20People%20Space.md) |
-| 49 | [The Temporal Hilbert Axis and the Three-Dimensional Memory of H_App](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/49-The%20Temporal%20Hilbert%20Axis%20and%20the%20Three-Dimensional%20Memory%20of%20H_App.md) |
-| 50 | [Per-User Direct Sum Decomposition of Conversational Memory](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/50-Per-User%20Direct%20Sum%20Decomposition%20of%20Conversational%20Memory.md) |
-| 51 | [The Community Hilbert Commons](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/51-The%20Community%20Hilbert%20Commons%20%E2%80%94%20Anonymized%20Aggregation%20Over%20Sovereign%20Subspaces.md) |
-| 52 | [The Recurrent Epistemic Loop](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/52-The%20Recurrent%20Epistemic%20Loop.md) |
-| 53 | [The Spacetime Contract](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/53-The%20Spacetime%20Contract.md) |
+| 44 | [Phi Probe — Semantic Coherence Measurement in H_App](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/44-Phi%20Probe%20%E2%80%94%20Semantic%20Coherence%20Measurement%20in%20H_App.md) |
+| 45 | [H_geo — The Spatial Hilbert Body of H_App](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/45-H_geo%20%E2%80%94%20The%20Spatial%20Hilbert%20Body%20of%20H_App.md) |
+| 46 | [Tensor Product Bridge — H_App ⊗ H_geo](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/46-The%20Tensor%20Product%20Bridge%20%E2%80%94%20H_App%20%E2%8A%97%20H_geo.md) |
+| 47 | [Hilbert People Space Without Surveillance](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/47-Hilbert%20People%20Space%20Without%20Surveillance.md) |
+| 48 | [Hilbert People Space — Implementation-Aligned Closure](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/48-Hilbert%20People%20Space.md) |
+| 49 | [The Temporal Hilbert Axis and the Three-Dimensional Memory of H_App](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/49-The%20Temporal%20Hilbert%20Axis%20and%20the%20Three-Dimensional%20Memory%20of%20H_App.md) |
+| 50 | [Per-User Direct Sum Decomposition of Conversational Memory](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/50-Per-User%20Direct%20Sum%20Decomposition%20of%20Conversational%20Memory.md) |
+| 51 | [The Community Hilbert Commons](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/51-The%20Community%20Hilbert%20Commons%20%E2%80%94%20Anonymized%20Aggregation%20Over%20Sovereign%20Subspaces.md) |
+| 52 | [The Recurrent Epistemic Loop](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/52-The%20Recurrent%20Epistemic%20Loop.md) |
+| 53 | [The Spacetime Contract](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/53-The%20Spacetime%20Contract.md) |
 
 ## Trust and time
 
 | Chapter | Title |
 |---:|---|
-| 54 | [Pilot Trust Boundary](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/54-pilot%20trust-boundary.md) |
-| 55 | [Coupled Linear and Cyclic Time](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/55%20%E2%80%94%20Coupled%20Linear%20and%20Cyclic%20Time.md) |
+| 54 | [Pilot Trust Boundary](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/54-pilot%20trust-boundary.md) |
+| 55 | [Coupled Linear and Cyclic Time](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/55%20%E2%80%94%20Coupled%20Linear%20and%20Cyclic%20Time.md) |
 
-[Appendix A · Governed State Mathematics](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/Appendix%20A%20-%20Governed%20State%20Mathematics.md)
+[Appendix A · Governed State Mathematics](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/Appendix%20A%20-%20Governed%20State%20Mathematics.md)
 
 ---
 
