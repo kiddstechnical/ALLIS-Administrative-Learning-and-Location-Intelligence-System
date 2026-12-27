@@ -77,7 +77,7 @@ A service depends on distance, need, and authority. Knowing where help is needed
 |---|---|
 | Thesis source commit | `64587cb5ae6944dd2d11e2eaaedead3831095336` |
 
-[Original thesis folder](https://github.com/H4HWV2011/msjarvis-public-docs/tree/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis) · [Thesis overview](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/000-thesis-overview.md) · [Intellectual lineage](allis-historical-lineage.md)
+[Original thesis folder](https://github.com/H4HWV2011/msjarvis-public-docs/tree/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis) · [Thesis overview](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/000-thesis-overview.md) · [Intellectual lineage](allis-historical-lineage.md)
 
 ---
 
