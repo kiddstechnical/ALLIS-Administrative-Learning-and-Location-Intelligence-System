@@ -22,7 +22,7 @@
 
 # 👋 Welcome to ALLIS
 
-ALLIS is an artificial intelligence system built around place, evidence, and permission. It answers questions while keeping track of where information comes from and who may use it. Twenty-one language models contribute to each ordinary answer, and a separate writer combines their work. The system runs on a local computer in West Virginia.
+ALLIS is an administrative intelligence system built around place, evidence, and permission. It answers questions while keeping track of where information comes from and who may use it. Twenty-one language models contribute to each ordinary answer, and a separate writer combines their work. The system runs on a local computer in West Virginia.
 
 Geography gives ALLIS its foundation. Every place carries its own history, people, and rules, so information about a place needs context before anyone acts on it. ALLIS treats knowing something and having permission to use it as two separate matters. This repository explains how the system works, what the evidence supports, and where the limits lie.
 
