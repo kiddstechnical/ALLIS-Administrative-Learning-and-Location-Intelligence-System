@@ -96,6 +96,12 @@ The proofs cover rules and not every line of code. They do not promise a correct
 | `NP12-05` | The bounded proof does not cover the whole system |
 | `NP12-06` | `SYSTEM_PROVEN` stays `NO` |
 | `NP12-07` | A checked success path is not an observed success |
+| `DGM-NC-01` | T12D-A has no matching live observation |
+| `DGM-NC-02` | P12C-09 remains disproven |
+| `DGM-NC-03` | D1R5 is history, not present proof |
+| `DGM-NC-04` | The Step 12 model does not cover the platform |
+| `DGM-NC-05` | The program cannot create its own private approval |
+| `DGM-NC-06` | Closing Step 12 approves no later work |
 | `DGM-NC-07` | T12D-B and T12D-C do not prove general safety |
 | `DGM-NC-08` | T12D-B and T12D-C do not prove whole-system safety |
 | `DGMNEXT-NC-01` | DGM is not complete |
@@ -151,6 +157,9 @@ The proofs cover rules and not every line of code. They do not promise a correct
 
 | ID | Limit |
 |---|---|
+| `SYS-NC-01` | `SYSTEM_PROVEN=YES` is not supported |
+| `SYS-NC-02` | No theorem covers whole-system safety |
+| `SYS-NC-03` | No theorem covers every production change |
 | `SEM-NC-01` | A valid signature does not make the contents complete |
 | `SEM-NC-02` | A field in an approval may still carry no authority |
 | `BASE-NC-01` | The A5 source is not all of ALLIS |
