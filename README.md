@@ -229,12 +229,12 @@ flowchart TB
     R2["🟪 Lean R2<br/>conversational admission"]:::lean
     R3["🟪 Lean R3<br/>Hilbert/JCP separation"]:::lean
 
-    FE["💬 Current frontend<br/>production cutover"]:::runtime
-    GW["🚪 Unified Gateway<br/>production cutover"]:::runtime
+    FE["🟢 Release R0222<br/>December program files"]:::runtime
+    GW["🧮 Lean project<br/>667 stated theorems"]:::runtime
 
     P["🌐 Step 17<br/>publication reference set"]:::pub
 
-    X["🧾 CURRENT TECHNICAL RECORD<br/>composite qualified-object + correspondence graph"]:::current
+    X["🧾 PRESENT TECHNICAL RECORD<br/>joined records and the links between them"]:::current
 
     F --> X
     A --> X

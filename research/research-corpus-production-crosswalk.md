@@ -1,15 +1,16 @@
 <div align="center">
 
-# ALLIS — Research Corpus and Production Crosswalk
+# ALLIS — Research and Production
 
-### Economic geography, mathematical foundations, and administrative intelligence
+### Where the thesis meets the running release
 
 <br>
 
-![Research](https://img.shields.io/badge/RESEARCH-THESIS_CORPUS-7c3aed?style=for-the-badge)
-![Corpus](https://img.shields.io/badge/CHAPTERS-55_PLUS_APPENDIX_A-2563eb?style=for-the-badge)
-![Production](https://img.shields.io/badge/DECEMBER-LOCAL_PRODUCTION_RECORDED-22c55e?style=for-the-badge)
-![System](https://img.shields.io/badge/SYSTEM_PROVEN-NO-64748b?style=for-the-badge)
+![Chapters](https://img.shields.io/badge/CHAPTERS-55_AND_APPENDIX_A-7c3aed?style=for-the-badge)
+![R0222](https://img.shields.io/badge/R0222-LIVE_LOCALLY-22c55e?style=for-the-badge)
+![System Proven](https://img.shields.io/badge/SYSTEM_PROVEN-NO-64748b?style=for-the-badge)
+
+<br>
 
 **Kidd's Technical Services · ALLIS**
 
@@ -17,11 +18,11 @@
 
 ---
 
-# 🧭 Research and operational evidence
+# 📍 Two kinds of knowledge
 
-The thesis develops Polymathmatic Geography through the economic geographic theory of Quantarithmia. Its place-based approach connects reciprocity, information, and administrative accountability with the geographic conditions of Appalachian communities. The Geometric Belief Model and GBIM architecture connect the research framework with governed information. The December production release supplies a later operational reference without replacing the original research corpus.
+The thesis explains ideas, choices, and earlier observations. The production record explains what runs today. Both matter, but they answer different questions. A chapter can inspire a feature without proving the feature works.
 
-The [preserved thesis directory](https://github.com/H4HWV2011/msjarvis-public-docs/tree/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis) contains fifty-five numbered chapters, four introductory documents, Appendix A, and a scored evaluation CSV. Its July and August records distinguish implemented mechanisms, bounded observations, and prospective research. This crosswalk selects relevant source chapters for academic orientation rather than requalifying the entire corpus. The [December production activation](../acceptance/closeout/r0222-production-activation.md) governs the latest recorded operational status.
+This page joins selected chapters with the December release. It marks where the release supports an idea and where the idea remains open. The list guides a reader and does not judge the whole thesis. Every link leads to one fixed version of the original.
 
 ```mermaid
 flowchart TB
@@ -45,52 +46,41 @@ flowchart TB
 
 ---
 
-# 📚 Selected chapter crosswalk
+# 🔗 Selected chapters
 
-| Research source | Original emphasis | December release boundary |
+| Research | Main idea | Present release |
 |---|---|---|
-| [Chapter 1](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/01-quantarithmia.md) | Reciprocity across place, economic fragility, and governed representation | Theory remains explanatory; no universal economic or intelligence proof |
-| [Chapter 2](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/02-ms-allis-gbim.md) | Nine-axis belief schema, GBIM corpus, spatial and temporal provenance | Earlier database counts and constraints require separate December source correspondence |
-| [Chapter 4](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/04-hilbert-space-state.md) | Governed Hilbert state and semantic memory | H384 carrier adopted; no blanket proof of every domain or store |
-| [Chapter 9](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/09-darwin-godel-machines.md) | Governed candidate evaluation and adoption | DGM halted; historical qualification retained |
-| [Chapter 11](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/11-Gateway%20and%20Orchestration%20of%20the%20LLM%20Fabric.md) | Bounded orchestration and model-fabric relationships | 21 model participants and separate synthesis reported; exact final source inventory pending |
-| [Chapter 45](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/45-H_geo%20%E2%80%94%20The%20Spatial%20Hilbert%20Body%20of%20H_App.md) | Spatial anchoring and July West Virginia GIS evidence | Live H_geo admission deferred; static qualification remains separate |
-| [Chapter 50](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/50-Per-User%20Direct%20Sum%20Decomposition%20of%20Conversational%20Memory.md) | Earlier per-user collection separation and retention consent | Scoped protected-memory demonstration; proposed H_people geometry awaits host qualification |
-| [Chapter 53](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/53-The%20Spacetime%20Contract.md) | Geographic scope, temporal validity, and database admissibility | Historical geographic and temporal mechanism; not a December live integration claim |
-| [Chapter 55](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/55%20%E2%80%94%20Coupled%20Linear%20and%20Cyclic%20Time.md) | Temporal-governance synthesis hypothesis | No independent December qualification of the complete coupled temporal model |
-| [Appendix A](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/Appendix%20A%20-%20Governed%20State%20Mathematics.md) | Ten-condition public admissibility conjunction | Historical database and role enforcement; no automatic transfer to current conversational admission |
+| [Chapter 1](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/01-quantarithmia.md) | Quantarithmia and exchange across places | Theory guides the purpose |
+| [Chapter 2](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/02-ms-allis-gbim.md) | GBIM and structured beliefs | Source, place, and time remain design principles |
+| [Chapter 4](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/04-hilbert-space-state.md) | Hilbert space and meaning | H384 is adopted · named domains need more proof |
+| [Chapter 9](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/09-darwin-godel-machines.md) | Darwin-Gödel Machines | DGM is halted |
+| [Chapter 11](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/11-Gateway%20and%20Orchestration%20of%20the%20LLM%20Fabric.md) | Gateway and many models | 21 models and one separate writer |
+| [Chapter 45](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/45-H_geo%20%E2%80%94%20The%20Spatial%20Hilbert%20Body%20of%20H_App.md) | H_geo and spatial meaning | Outside live conversation |
+| [Chapter 50](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/50-Per-User%20Direct%20Sum%20Decomposition%20of%20Conversational%20Memory.md) | Separate memory for each person | Private memory needs permission · geometry awaits a check |
+| [Chapter 53](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/53-The%20Spacetime%20Contract.md) | Place and time as conditions | Not a claim about the live release |
+| [Chapter 55](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/55%20%E2%80%94%20Coupled%20Linear%20and%20Cyclic%20Time.md) | Linear and cyclic time | Research proposal |
+| [Appendix A](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/Appendix%20A%20-%20Governed%20State%20Mathematics.md) | Ten conditions for governed records | Earlier database research |
 
 ---
 
-# 📍 Geographic and administrative meaning
+# 🌄 Why geography stays central
 
-Geographic information requires a defined place, a period of validity, and an accountable source. Appendix A records ten conditions for the earlier public admissibility model, including spatial identity, temporal validity, authority, and lifecycle status. Chapter 53 relates those conditions to the spacetime contract and geographic scope checks. Their historical qualification does not establish the same database state or public access in December.
+A rule, a service, or a risk belongs somewhere. ALLIS treats place as part of the evidence and not as decoration. Time matters for the same reason. An answer for one county this year may be wrong for another county or another year.
 
-The December release demonstrates ordinary local conversation and a scoped protected-memory operation. Earlier per-user collection separation does not independently establish the proposed 384-dimensional H_people geometry or universal privacy guarantees. The adopted H384 carrier remains distinct from live H_geo admission, which is deferred. Mathematical relationships and administrative permission require separate forms of evidence.
-
----
-
-# ⏱️ Temporal governance
-
-Chapter 55 distinguishes linear event progression from recurring governance examinations. Its proposed synthesis connects lifecycle, admissibility, provenance, and audit state rather than synchronizing two clocks. The chapter grounds its architectural argument in earlier memory progression and recurring maintenance mechanisms. The synthesis retains its stated vision-tier research role.
-
-The December launch supplies a distinct operational observation rather than a new experiment concerning temporal coupling. Its request deadline, permission lifetime, computational wait, and verification conditions represent separate administrative relationships. Automatic recovery after a restart remains outstanding. No December qualification of the full temporal synthesis accompanies the available production record.
+Administration adds the question of authority. A person may know where help is needed without having permission to act there. ALLIS keeps the knowledge and the permission separate. This choice carries the thesis into practice.
 
 ---
 
-# 🔗 Academic reading paths
+# 🔎 Identities
 
-| Material | Reference |
+| Record | Fingerprint or commit |
 |---|---|
-| Research position and methodology | [Researcher position](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/0000-researcher-position.md) |
-| Chapter-by-chapter orientation | [Thesis overview](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/000-thesis-overview.md) |
-| Original source directory | [Pinned thesis corpus](https://github.com/H4HWV2011/msjarvis-public-docs/tree/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis) |
-| Intellectual lineage | [Historical lineage](allis-historical-lineage.md) |
-| Existing thesis crosswalk | [Thesis reconciliation](thesis-reconciliation.md) |
-| Current operation | [December activation](../acceptance/closeout/r0222-production-activation.md) |
-| Formal assurance | [Formal verification guide](../formal-verification/README.md) |
-| Mathematical companion | [ALLIS Lean](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean) |
+| Thesis source commit | `dd1d9c6eab1f81086cbe5bbfc239ec404e524a64` |
 
-**Source revision:** `dd1d9c6eab1f81086cbe5bbfc239ec404e524a64`
+[Original thesis folder](https://github.com/H4HWV2011/msjarvis-public-docs/tree/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis) · [Thesis overview](https://github.com/H4HWV2011/msjarvis-public-docs/blob/dd1d9c6eab1f81086cbe5bbfc239ec404e524a64/thesis/000-thesis-overview.md) · [Intellectual lineage](allis-historical-lineage.md)
+
+---
+
+[ALLIS home](../README.md) · [Current state](../CURRENT.md) · [Earlier version of this page](https://github.com/kiddstechnical/ALLIS-Artificial-Learning-and-Location-Intelligence-System/blob/5bad46d3de411be9f7b7da600fcb1f491dc99f02/research/research-corpus-production-crosswalk.md)
 
 **Controlling boundary:** `SYSTEM_PROVEN=NO`.

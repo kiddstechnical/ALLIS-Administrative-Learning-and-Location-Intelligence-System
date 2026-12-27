@@ -83,6 +83,12 @@ The adopted file keeps its original header, which still calls it a candidate. Th
 | Identity | Value |
 |---|---|
 | H384 source SHA-256 | `0a18db8bd8cac6aefb4064acd5d0e27f76cdb3eadaf0feb58396cf343990c9e4` |
+| Adoption commit | `0186bb69a66937ed154ebf81954d43eef3c9777c` |
+| Adoption tree | `59c6537361da13cdd5e886989d2866addd9f6807` |
+| H384 folder tree | `e6206f4b01fd7bc6e95f72784a9559c6485089d5` |
+| H384 file object | `c109e00b80f0d8a3e4bb8de92bd146d2c08b1bb7` |
+| Package manifest | `443adaefb897e1441e91ad7bf3bd0625c149342627db1c03670d44e39254396b` |
+| Mathlib tree | `346a3a2f70557751b9ce76515b7cfdb7440163a3` |
 | Lean | 4.34.0 |
 | Mathlib | v4.34.0 · `5ed2965256430c3649e86755f9576b54eca72435` |
 | Complete rebuild | [PASS on a GitHub computer](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/actions/runs/52038667578) |

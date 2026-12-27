@@ -44,7 +44,7 @@ A second review looks at 76 possible effects. It locates 47 of them in the sourc
 flowchart LR
     A["📌 Qualified source anchor<br/>35f1aa55…"]:::source
     B["🧊 Protected domain frozen"]:::freeze
-    C["🕸️ Directed CFG frozen<br/>102 nodes · 107 edges"]:::graph
+    C["🕸️ Directed CFG frozen<br/>102 nodes · 107 edges"]:::paths
     D["🧮 Effect candidates<br/>76 → 47 + 29"]:::reduce
     E["🔍 Effect-sink adjudication"]:::future
     F["📐 Dominance / cut theorem"]:::future
@@ -56,7 +56,7 @@ flowchart LR
 
     classDef source fill:#8b5cf6,stroke:#5b21b6,color:#ffffff,stroke-width:3px;
     classDef freeze fill:#ddd6fe,stroke:#7c3aed,color:#3b0764,stroke-width:2px;
-    classDef graph fill:#c4b5fd,stroke:#7c3aed,color:#3b0764,stroke-width:2px;
+    classDef paths fill:#c4b5fd,stroke:#7c3aed,color:#3b0764,stroke-width:2px;
     classDef reduce fill:#e9d5ff,stroke:#9333ea,color:#581c87,stroke-width:2px;
     classDef future fill:#fde68a,stroke:#ca8a04,color:#713f12,stroke-width:2px;
 ```
