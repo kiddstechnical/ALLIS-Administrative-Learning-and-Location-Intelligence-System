@@ -79,6 +79,6 @@ Different labels do not prove different mathematics. H_people and H_geo are sepa
 
 ---
 
-[ALLIS home](../../README.md) · [Current state](../../CURRENT.md) · [Earlier version of this page](https://github.com/kiddstechnical/ALLIS-Artificial-Learning-and-Location-Intelligence-System/blob/5bad46d3de411be9f7b7da600fcb1f491dc99f02/formal-verification/hilbert-jcp-separation/theorem-registry.md)
+[ALLIS home](../../README.md) · [Current state](../../CURRENT.md) · [Earlier version of this page](https://github.com/kiddstechnical/ALLIS-Administrative-Learning-and-Location-Intelligence-System/blob/5bad46d3de411be9f7b7da600fcb1f491dc99f02/formal-verification/hilbert-jcp-separation/theorem-registry.md)
 
 **Controlling boundary:** `SYSTEM_PROVEN=NO`.

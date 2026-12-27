@@ -42,6 +42,6 @@ The thesis has 55 numbered chapters and one appendix. A separate plan proposes a
 
 ---
 
-[ALLIS home](../README.md) · [Current state](../CURRENT.md) · [Earlier version of this page](https://github.com/kiddstechnical/ALLIS-Artificial-Learning-and-Location-Intelligence-System/blob/5bad46d3de411be9f7b7da600fcb1f491dc99f02/research/README.md)
+[ALLIS home](../README.md) · [Current state](../CURRENT.md) · [Earlier version of this page](https://github.com/kiddstechnical/ALLIS-Administrative-Learning-and-Location-Intelligence-System/blob/5bad46d3de411be9f7b7da600fcb1f491dc99f02/research/README.md)
 
 **Controlling boundary:** `SYSTEM_PROVEN=NO`.

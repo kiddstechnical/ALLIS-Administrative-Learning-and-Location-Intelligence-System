@@ -79,6 +79,6 @@ Accuracy deserves special care. A good test result covers the questions asked, a
 
 ---
 
-[ALLIS home](../../README.md) · [Current state](../../CURRENT.md) · [Earlier version of this page](https://github.com/kiddstechnical/ALLIS-Artificial-Learning-and-Location-Intelligence-System/blob/5bad46d3de411be9f7b7da600fcb1f491dc99f02/architecture/roadmap/post-conversational-qualification-roadmap.md)
+[ALLIS home](../../README.md) · [Current state](../../CURRENT.md) · [Earlier version of this page](https://github.com/kiddstechnical/ALLIS-Administrative-Learning-and-Location-Intelligence-System/blob/5bad46d3de411be9f7b7da600fcb1f491dc99f02/architecture/roadmap/post-conversational-qualification-roadmap.md)
 
 **Controlling boundary:** `SYSTEM_PROVEN=NO`.

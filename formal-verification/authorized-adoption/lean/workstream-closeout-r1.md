@@ -54,6 +54,6 @@ The original files are public in the Lean companion. Their names match the resul
 
 ---
 
-[ALLIS home](../../../README.md) · [Current state](../../../CURRENT.md) · [Earlier version of this page](https://github.com/kiddstechnical/ALLIS-Artificial-Learning-and-Location-Intelligence-System/blob/5bad46d3de411be9f7b7da600fcb1f491dc99f02/formal-verification/authorized-adoption/lean/workstream-closeout-r1.md)
+[ALLIS home](../../../README.md) · [Current state](../../../CURRENT.md) · [Earlier version of this page](https://github.com/kiddstechnical/ALLIS-Administrative-Learning-and-Location-Intelligence-System/blob/5bad46d3de411be9f7b7da600fcb1f491dc99f02/formal-verification/authorized-adoption/lean/workstream-closeout-r1.md)
 
 **Controlling boundary:** `SYSTEM_PROVEN=NO`.

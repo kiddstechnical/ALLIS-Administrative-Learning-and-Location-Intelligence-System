@@ -75,6 +75,6 @@ Daily care matters as much as design. Numbered equipment, spare parts, and regul
 
 ---
 
-[ALLIS home](../../../README.md) · [Current state](../../../CURRENT.md) · [Earlier version of this page](https://github.com/kiddstechnical/ALLIS-Artificial-Learning-and-Location-Intelligence-System/blob/5bad46d3de411be9f7b7da600fcb1f491dc99f02/architecture/deployment-model/examples/new-river-gorge-deployment-example.md)
+[ALLIS home](../../../README.md) · [Current state](../../../CURRENT.md) · [Earlier version of this page](https://github.com/kiddstechnical/ALLIS-Administrative-Learning-and-Location-Intelligence-System/blob/5bad46d3de411be9f7b7da600fcb1f491dc99f02/architecture/deployment-model/examples/new-river-gorge-deployment-example.md)
 
 **Controlling boundary:** `SYSTEM_PROVEN=NO`.
