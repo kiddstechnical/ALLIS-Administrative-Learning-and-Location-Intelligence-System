@@ -142,7 +142,7 @@ A proposed change passes through eight steps before it reaches a protected part 
 The Darwin-Gödel Machine, or DGM, is the subsystem designed to propose improvements. DGM is halted, so it proposes and applies nothing in the running release. Its mathematical record remains available for study, including one proposition shown to be false. Keeping the false result in view makes the full record more trustworthy.
 
 ```mermaid
-flowchart LR
+flowchart TB
     A["💡 Candidate<br/>proposed"]:::c1
     B["🧪 Candidate<br/>evaluated"]:::c2
     C["🧾 Exact semantics<br/>committed"]:::c3
