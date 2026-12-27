@@ -345,7 +345,7 @@ This is an expansion, not a rejection, of the earlier lineage.
 ALLIS stands for:
 
 ```text
-Artificial Learning and Location Intelligence System
+Administrative Learning and Location Intelligence System
 ```
 
 and represents the current engineering/research platform in this lineage.
