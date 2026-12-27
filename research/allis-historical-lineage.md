@@ -26,7 +26,7 @@ The research lineage connects Quantarithmia, Polymathmatic Geography, GBIM, and 
 
 Geographic concepts explain the purpose and development of the architecture. The adopted H384 carrier represents a bounded mathematical milestone, while live H_geo admission remains deferred. DGM is halted in the current release, and proposed research applications require their own qualification. The original lineage below retains its historical terminology and intellectual sequence.
 
-[Production activation](../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../formal-verification/README.md) · [Lean companion](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean)
+[Production activation](../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../formal-verification/README.md) · [Research corpus and production crosswalk](research-corpus-production-crosswalk.md) · [Lean companion](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean)
 
 ---
 

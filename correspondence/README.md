@@ -543,7 +543,7 @@ The R2 correspondence package binds the qualified Conversational Admission theor
 
 Records:
 
-- [`conversational-admission/model-to-source.md`](conversational-admission/model-to-source.md)
+- [`../formal-verification/conversational-admission/model-to-source.md`](../formal-verification/conversational-admission/model-to-source.md)
 - [`conversational-admission/source-to-runtime.md`](conversational-admission/source-to-runtime.md)
 
 The bounded implementation path is:
@@ -602,7 +602,7 @@ The R3 correspondence package binds the qualified Hilbert/JCP Separation model t
 
 Records:
 
-- [`hilbert-jcp-separation/model-to-source.md`](hilbert-jcp-separation/model-to-source.md)
+- [`../formal-verification/hilbert-jcp-separation/model-to-source.md`](../formal-verification/hilbert-jcp-separation/model-to-source.md)
 - [`hilbert-jcp-separation/source-to-runtime.md`](hilbert-jcp-separation/source-to-runtime.md)
 
 Current JCP builder:
@@ -1596,9 +1596,9 @@ Correspondence remains focused on **relationships**.
 |---|---|---|---|
 | `authorized-adoption/model-to-source.md` | Step-12 formal model → production source | 🟢 `PASS` | Bounded Step-12 source identity |
 | `authorized-adoption/source-to-runtime.md` | Bounded DGM source → inspected runtime | 🟢 `PASS` | Historical Step-12 + current post-A8 11/11 revalidation |
-| `conversational-admission/model-to-source.md` | R2 model → `/api/chat` / auth / Gateway source | 🟢 `PASS` | Qualified R2 implementation mapping |
+| `../formal-verification/conversational-admission/model-to-source.md` | R2 model → `/api/chat` / auth / Gateway source | 🟢 `PASS` | Qualified R2 implementation mapping |
 | `conversational-admission/source-to-runtime.md` | R2 source → current conversational runtime behavior | 🟢 `PASS` | Current bounded `/api/chat` / Gateway observation |
-| `hilbert-jcp-separation/model-to-source.md` | R3 model → current JCP/static H_geo source | 🟢 `PASS` | Qualified R3 implementation mapping |
+| `../formal-verification/hilbert-jcp-separation/model-to-source.md` | R3 model → current JCP/static H_geo source | 🟢 `PASS` | Qualified R3 implementation mapping |
 | `hilbert-jcp-separation/source-to-runtime.md` | R3 source → current four-field JCP/nonadmission state | 🟢 `PASS` | Current bounded JCP observation |
 | `conversational-path/gateway-to-synthesis.md` | Gateway → BBB → `llm20production` → LM Synthesizer | 🟢 `QUALIFIED_OBSERVED` | Current production observation |
 | `publication/source-to-publication-to-http-to-gui.md` | Step-17 qualified state → publication → HTTP → GUI | 🟢 `GREEN` | Final Step-17 observation |
@@ -1741,12 +1741,12 @@ allis_correspondence:
 
 ## Conversational Admission R2 correspondence
 
-* [`conversational-admission/model-to-source.md`](conversational-admission/model-to-source.md)
+* [`../formal-verification/conversational-admission/model-to-source.md`](../formal-verification/conversational-admission/model-to-source.md)
 * [`conversational-admission/source-to-runtime.md`](conversational-admission/source-to-runtime.md)
 
 ## Hilbert/JCP Separation R3 correspondence
 
-* [`hilbert-jcp-separation/model-to-source.md`](hilbert-jcp-separation/model-to-source.md)
+* [`../formal-verification/hilbert-jcp-separation/model-to-source.md`](../formal-verification/hilbert-jcp-separation/model-to-source.md)
 * [`hilbert-jcp-separation/source-to-runtime.md`](hilbert-jcp-separation/source-to-runtime.md)
 
 ## Conversational-path correspondence

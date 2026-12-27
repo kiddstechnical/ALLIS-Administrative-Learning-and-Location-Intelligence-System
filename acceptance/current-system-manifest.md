@@ -1728,7 +1728,7 @@ allis_current_system_manifest:
 - [`../formal-verification/conversational-admission/workstream-closeout-r2.md`](../formal-verification/conversational-admission/workstream-closeout-r2.md)
 - [`../formal-verification/conversational-admission/theorem-registry.md`](../formal-verification/conversational-admission/theorem-registry.md)
 - [`../evidence/conversational-admission/r2-qualification.md`](../evidence/conversational-admission/r2-qualification.md)
-- [`../correspondence/conversational-admission/model-to-source.md`](../correspondence/conversational-admission/model-to-source.md)
+- [`../formal-verification/conversational-admission/model-to-source.md`](../formal-verification/conversational-admission/model-to-source.md)
 - [`../correspondence/conversational-admission/source-to-runtime.md`](../correspondence/conversational-admission/source-to-runtime.md)
 - [`closeout/lean-conversational-admission-r2-close.md`](closeout/lean-conversational-admission-r2-close.md)
 
@@ -1737,7 +1737,7 @@ allis_current_system_manifest:
 - [`../formal-verification/hilbert-jcp-separation/workstream-closeout-r3.md`](../formal-verification/hilbert-jcp-separation/workstream-closeout-r3.md)
 - [`../formal-verification/hilbert-jcp-separation/theorem-registry.md`](../formal-verification/hilbert-jcp-separation/theorem-registry.md)
 - [`../evidence/hilbert-jcp-separation/r3-qualification.md`](../evidence/hilbert-jcp-separation/r3-qualification.md)
-- [`../correspondence/hilbert-jcp-separation/model-to-source.md`](../correspondence/hilbert-jcp-separation/model-to-source.md)
+- [`../formal-verification/hilbert-jcp-separation/model-to-source.md`](../formal-verification/hilbert-jcp-separation/model-to-source.md)
 - [`../correspondence/hilbert-jcp-separation/source-to-runtime.md`](../correspondence/hilbert-jcp-separation/source-to-runtime.md)
 - [`closeout/lean-hilbert-jcp-separation-r3-close.md`](closeout/lean-hilbert-jcp-separation-r3-close.md)
 

@@ -1660,13 +1660,13 @@ allis_qualified_baseline_directory:
 ## Conversational Admission R2
 
 - [`../../evidence/conversational-admission/r2-qualification.md`](../../evidence/conversational-admission/r2-qualification.md)
-- [`../../correspondence/conversational-admission/model-to-source.md`](../../correspondence/conversational-admission/model-to-source.md)
+- [`../../formal-verification/conversational-admission/model-to-source.md`](../../formal-verification/conversational-admission/model-to-source.md)
 - [`../../correspondence/conversational-admission/source-to-runtime.md`](../../correspondence/conversational-admission/source-to-runtime.md)
 
 ## Hilbert/JCP Separation R3
 
 - [`../../evidence/hilbert-jcp-separation/r3-qualification.md`](../../evidence/hilbert-jcp-separation/r3-qualification.md)
-- [`../../correspondence/hilbert-jcp-separation/model-to-source.md`](../../correspondence/hilbert-jcp-separation/model-to-source.md)
+- [`../../formal-verification/hilbert-jcp-separation/model-to-source.md`](../../formal-verification/hilbert-jcp-separation/model-to-source.md)
 - [`../../correspondence/hilbert-jcp-separation/source-to-runtime.md`](../../correspondence/hilbert-jcp-separation/source-to-runtime.md)
 
 ## Publication

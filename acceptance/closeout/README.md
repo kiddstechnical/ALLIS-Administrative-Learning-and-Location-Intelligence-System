@@ -308,7 +308,7 @@ Related evidence:
 
 Related correspondence:
 
-- [`../../correspondence/conversational-admission/model-to-source.md`](../../correspondence/conversational-admission/model-to-source.md)
+- [`../../formal-verification/conversational-admission/model-to-source.md`](../../formal-verification/conversational-admission/model-to-source.md)
 - [`../../correspondence/conversational-admission/source-to-runtime.md`](../../correspondence/conversational-admission/source-to-runtime.md)
 
 ---
@@ -394,7 +394,7 @@ Related evidence:
 
 Related correspondence:
 
-- [`../../correspondence/hilbert-jcp-separation/model-to-source.md`](../../correspondence/hilbert-jcp-separation/model-to-source.md)
+- [`../../formal-verification/hilbert-jcp-separation/model-to-source.md`](../../formal-verification/hilbert-jcp-separation/model-to-source.md)
 - [`../../correspondence/hilbert-jcp-separation/source-to-runtime.md`](../../correspondence/hilbert-jcp-separation/source-to-runtime.md)
 
 ---

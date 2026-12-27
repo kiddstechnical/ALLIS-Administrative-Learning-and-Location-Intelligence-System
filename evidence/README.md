@@ -348,7 +348,7 @@ Related acceptance:
 
 Related correspondence:
 
-- [`../correspondence/conversational-admission/model-to-source.md`](../correspondence/conversational-admission/model-to-source.md)
+- [`../formal-verification/conversational-admission/model-to-source.md`](../formal-verification/conversational-admission/model-to-source.md)
 - [`../correspondence/conversational-admission/source-to-runtime.md`](../correspondence/conversational-admission/source-to-runtime.md)
 
 ---
@@ -428,7 +428,7 @@ Related acceptance:
 
 Related correspondence:
 
-- [`../correspondence/hilbert-jcp-separation/model-to-source.md`](../correspondence/hilbert-jcp-separation/model-to-source.md)
+- [`../formal-verification/hilbert-jcp-separation/model-to-source.md`](../formal-verification/hilbert-jcp-separation/model-to-source.md)
 - [`../correspondence/hilbert-jcp-separation/source-to-runtime.md`](../correspondence/hilbert-jcp-separation/source-to-runtime.md)
 
 ---
@@ -975,7 +975,7 @@ The Lean R1 and post-A8 records are additive successor evidence.
 - [R2 public qualification evidence](conversational-admission/r2-qualification.md)
 - [R2 formal workstream closeout](../formal-verification/conversational-admission/workstream-closeout-r2.md)
 - [R2 acceptance closeout](../acceptance/closeout/lean-conversational-admission-r2-close.md)
-- [R2 model → source](../correspondence/conversational-admission/model-to-source.md)
+- [R2 model → source](../formal-verification/conversational-admission/model-to-source.md)
 - [R2 source → runtime](../correspondence/conversational-admission/source-to-runtime.md)
 
 ## Hilbert/JCP Separation / R3
@@ -983,7 +983,7 @@ The Lean R1 and post-A8 records are additive successor evidence.
 - [R3 public qualification evidence](hilbert-jcp-separation/r3-qualification.md)
 - [R3 formal workstream closeout](../formal-verification/hilbert-jcp-separation/workstream-closeout-r3.md)
 - [R3 acceptance closeout](../acceptance/closeout/lean-hilbert-jcp-separation-r3-close.md)
-- [R3 model → source](../correspondence/hilbert-jcp-separation/model-to-source.md)
+- [R3 model → source](../formal-verification/hilbert-jcp-separation/model-to-source.md)
 - [R3 source → runtime](../correspondence/hilbert-jcp-separation/source-to-runtime.md)
 
 ## Conversational front door / current production
@@ -1013,9 +1013,9 @@ The Lean R1 and post-A8 records are additive successor evidence.
 - [Correspondence index](../correspondence/README.md)
 - [Authorized adoption: model → source](../correspondence/authorized-adoption/model-to-source.md)
 - [Authorized adoption: source → runtime](../correspondence/authorized-adoption/source-to-runtime.md)
-- [R2: model → source](../correspondence/conversational-admission/model-to-source.md)
+- [R2: model → source](../formal-verification/conversational-admission/model-to-source.md)
 - [R2: source → runtime](../correspondence/conversational-admission/source-to-runtime.md)
-- [R3: model → source](../correspondence/hilbert-jcp-separation/model-to-source.md)
+- [R3: model → source](../formal-verification/hilbert-jcp-separation/model-to-source.md)
 - [R3: source → runtime](../correspondence/hilbert-jcp-separation/source-to-runtime.md)
 - [Conversational path: Gateway → synthesis](../correspondence/conversational-path/gateway-to-synthesis.md)
 - [Publication: source → publication → HTTP → GUI](../correspondence/publication/source-to-publication-to-http-to-gui.md)

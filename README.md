@@ -105,6 +105,7 @@ You do not need to read this README from top to bottom.
 | 📚 **See the current technical state** | [`CURRENT.md`](CURRENT.md) |
 | 🟢 **Review the December release** | [R0222 production activation](acceptance/closeout/r0222-production-activation.md) |
 | 🟪 **Review mathematical evidence** | [Lean companion](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean) |
+| 📍 **Explore geographic research** | [Research corpus and production crosswalk](research/research-corpus-production-crosswalk.md) |
 | 🧩 **See how the qualified objects fit together** | [`acceptance/current-system-manifest.md`](acceptance/current-system-manifest.md) |
 | 🗂️ **Find the correct qualified object** | [`acceptance/baseline-object-registry.md`](acceptance/baseline-object-registry.md) |
 | 🧪 **Understand what “proven” means here** | [Validation ladder](#-the-validation-ladder) |

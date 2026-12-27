@@ -64,7 +64,7 @@ validated claim
 
 This plan implements one bounded experimental family proposed in:
 
-- [`../README.md`](../README.md)
+- [Research foundations](../README.md)
 
 The parent research program asks:
 

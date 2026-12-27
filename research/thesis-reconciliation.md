@@ -31,7 +31,7 @@ The thesis corpus preserves the geographic, administrative, mathematical, and in
 
 The current name is Administrative Learning and Location Intelligence System, with ALLIS as the continuing system identity. DGM is halted, live H_geo admission remains deferred, and the proposed H_people geometry awaits host qualification. The reported mathematical verification remains distinct from experimental research and operational authority. The historical thesis crosswalk below retains its explanatory purpose and earlier evidence periods.
 
-[Production activation](../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../formal-verification/README.md) · [Lean companion](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean)
+[Production activation](../acceptance/closeout/r0222-production-activation.md) · [Formal verification reading guide](../formal-verification/README.md) · [Research corpus and production crosswalk](research-corpus-production-crosswalk.md) · [Lean companion](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean)
 
 ---
 
