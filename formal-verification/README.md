@@ -2,14 +2,16 @@
 
 # ALLIS — Formal Verification
 
-### Mathematical and architectural reading guide
+### A plain guide to the mathematics
 
 <br>
 
-![Theorems](https://img.shields.io/badge/STATED_THEOREMS-667-22c55e?style=for-the-badge)
-![Scope](https://img.shields.io/badge/REVIEW-BOUNDED_CLAIMS-2563eb?style=for-the-badge)
-![Proof source](https://img.shields.io/badge/PROOF_SOURCE-IMPORTED-22c55e?style=for-the-badge)
-![System](https://img.shields.io/badge/SYSTEM_PROVEN-NO-64748b?style=for-the-badge)
+![Stated Theorems](https://img.shields.io/badge/STATED_THEOREMS-667-22c55e?style=for-the-badge)
+![Rebuild](https://img.shields.io/badge/REBUILD-PASS_ON_GITHUB-22c55e?style=for-the-badge)
+![Proof Source](https://img.shields.io/badge/PROOF_SOURCE-PUBLIC-7c3aed?style=for-the-badge)
+![System Proven](https://img.shields.io/badge/SYSTEM_PROVEN-NO-64748b?style=for-the-badge)
+
+<br>
 
 **Kidd's Technical Services · ALLIS**
 
@@ -17,30 +19,47 @@
 
 ---
 
-# 👀 Mathematical assurance in context
+# 👋 What the mathematics does
 
-Lean is a proof assistant used to examine mathematical statements and their supporting arguments. A theorem expresses a relationship among defined conditions. Geographic models similarly depend upon defined assumptions and appropriate observations before application to a particular place. A valid mathematical result does not establish the accuracy of every observation or the correctness of every operating program.
+Lean is a program for checking mathematical reasoning. A person writes a rule and its proof, and Lean checks each step. ALLIS uses it to test rules about permission, identity, privacy, and place. All 667 distinct stated theorems in the project pass.
 
-The December 26 host report records 667 distinct stated theorems checked across overlapping proof inventories. The release subset contains 47 stated theorems, the broader project contains 647, and the supplemental LiveTurn file contains 15. The report counts 1,193 when generated helper facts are included. These overlapping inventories cannot be added to produce a larger verification claim.
-
-| Review question | Mathematical record |
-|---|---|
-| How should a reader begin? | [Lean companion repository](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean) |
-| Can a candidate authorize its own adoption? | [R1 theorem registry](authorized-adoption/theorem-registry.md) |
-| Can a browser supply its own authority? | [R2 theorem registry](conversational-admission/theorem-registry.md) |
-| Can static spatial qualification enable live admission? | [R3 theorem registry](hilbert-jcp-separation/theorem-registry.md) |
-| What failed as a mathematical proposition? | [Counterexample registry](authorized-adoption/counterexample-registry.md) |
-| What operates in the December release? | [Production activation](../acceptance/closeout/r0222-production-activation.md) |
-| What remains unproven? | [Nonclaims and residuals](../claims/nonclaims-and-residuals.md) |
+A theorem works like a survey line. It holds firmly between its marked points, and it says nothing about the land beyond them. The assumptions are those points. Readers should check them before using the result.
 
 ---
 
-# 🧭 Academic review
+# 🔢 Reading the numbers
 
-The companion repository organizes mathematical evidence by purpose and theorem family. Its published reading guide indexes the 24 principal October results, including the original disproof. The original registries remain in this repository as historical qualified records. The companion now holds the complete Lean project, its dependency versions, and an [inventory of all 667 stated theorems](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/blob/main/theorems/december-inventory.md).
+The project has overlapping sets of theorems. The signed release contains 47, the full project contains 647, and the LiveTurn file contains 15. Together they hold 667 distinct theorems, because many appear in more than one set. Adding the three numbers would count some twice.
 
-The main repository explains administrative, geographic, and computational relationships in their architectural context. The companion introduces mathematical statements through their meaning, assumptions, and limits. Specialist readers can examine the original Lean declarations and follow the [reproduction guide](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/blob/main/reproduction/README.md), while a complete independent rebuild remains outstanding. Neither repository presents its documentation as a universal proof of ALLIS.
+Lean also creates small helper facts on its own. Counting those facts gives 1,193. None of the work contains an unfinished proof. A computer supplied by GitHub rebuilds all 111 files with the same results.
+
+| Set | Files | Stated theorems |
+|---|---:|---:|
+| Signed release | 29 | 47 |
+| Full project | 81 | 647 |
+| LiveTurn | 1 | 15 |
+| **Distinct total** |  | **667** |
+
+---
+
+# 🧭 Where to go next
+
+The registries begin with everyday questions. Each one gives the exact theorem name, a plain meaning, and the limits. One registry records a statement shown to be false. The false result matters because it marks an honest edge of the design.
+
+The original Lean files are in a separate public repository. It also holds a complete inventory and rebuild instructions. A reader with a computer can repeat the check. A complete review by an independent person remains open.
+
+| Question | Record |
+|---|---|
+| Can a change approve itself? | [R1 theorem registry](authorized-adoption/theorem-registry.md) |
+| Can a browser choose an identity? | [R2 theorem registry](conversational-admission/theorem-registry.md) |
+| Can static map data enter live conversation? | [R3 theorem registry](hilbert-jcp-separation/theorem-registry.md) |
+| What is the common 384-number space? | [H384 theorem registry](h384/theorem-registry.md) |
+| Which statement is false? | [Counterexample registry](authorized-adoption/counterexample-registry.md) |
+| Where are all 667? | [Theorem inventory](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/blob/main/theorems/december-inventory.md) |
+| How can someone repeat the check? | [Reproduction guide](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/blob/main/reproduction/README.md) |
+
+---
+
+[ALLIS home](../README.md) · [Current state](../CURRENT.md) · [Earlier version of this page](https://github.com/kiddstechnical/ALLIS-Artificial-Learning-and-Location-Intelligence-System/blob/5bad46d3de411be9f7b7da600fcb1f491dc99f02/formal-verification/README.md)
 
 **Controlling boundary:** `SYSTEM_PROVEN=NO`.
-
-[Return to ALLIS](../README.md) · [Current state](../CURRENT.md) · [Lean companion](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean)
