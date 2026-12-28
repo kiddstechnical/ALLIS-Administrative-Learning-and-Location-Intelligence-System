@@ -7,7 +7,7 @@
 <br>
 
 ![Tiers](https://img.shields.io/badge/TIERS-SECRET_PRIVATE_PUBLIC-7c3aed?style=for-the-badge)
-![Private Memory](https://img.shields.io/badge/PRIVATE_MEMORY-PERMISSION_REQUIRED-0ea5e9?style=for-the-badge)
+![Private Memory](https://img.shields.io/badge/PRIVATE_MEMORY-OWNER_ONLY-0ea5e9?style=for-the-badge)
 ![Geometry](https://img.shields.io/badge/GEOMETRY-PROVEN_AS_A_DESIGN-22c55e?style=for-the-badge)
 ![System Proven](https://img.shields.io/badge/SYSTEM_PROVEN-NO-64748b?style=for-the-badge)
 
@@ -21,9 +21,9 @@
 
 # 👤 Information about people
 
-H_people protects information about individuals through a closed area, a clear purpose, and a separate permission. It is not a public directory or a general profile. Ordinary conversation leaves it closed. A record's presence gives no one the right to use it. Each request must state why the information is needed.
+H_people protects information about individuals through a private area, a clear purpose, and a signed permission. It is not a public directory or a general profile. A person's saved memories open only for the same signed-in person. A record's presence gives no one else the right to use it. The purpose of each reading is one question from the owner.
 
-A signed-in person still needs permission before ALLIS reads a private memory. The acceptance test shows one permitted reading, and a second reading needs a new permission. A closed area, a clear purpose, and a separate permission protect the people behind the records.
+The owner's browser signs a permission naming the question and the exact records. A second reading needs a new signature. A private area, a clear purpose, and a signed permission protect the people behind the records.
 
 ```mermaid
 flowchart LR
@@ -61,7 +61,7 @@ PUBLIC covers information meant for anyone to see. A record still needs its sour
 | Tier | Example | Ordinary conversation |
 |---|---|---|
 | 🔴 SECRET | Exact home location | Not disclosed |
-| 🟡 PRIVATE | A saved personal memory | Closed without permission |
+| 🟡 PRIVATE | A saved personal memory | Open to its owner alone, one signed use at a time |
 | 🟢 PUBLIC | An approved public notice | May be used with its source |
 
 ---
@@ -140,35 +140,42 @@ flowchart LR
 
 # 💾 Saving a memory
 
-Saving a memory requires a waiting area, a review, and a lasting approval. A possible memory first waits apart from permanent storage. Waiting never counts as approval. Reviewers check its source, ownership, consent, and time limit. A large group of waiting records earns no special treatment.
+Saving a memory in ALLIS is automatic, personal, and reversible. Each question a signed-in person sends is saved word for word. Chats from before automatic saving stay out of the collection. Every record carries the name of its author. A saved question returns only to the person who wrote it.
 
-Approval allows a memory to move into lasting storage. The record can still expire or be withdrawn. Waiting, review, and approval make saving a careful choice.
+The account page shows a person's memories and offers a way to delete them. One switch stops both the saving and the use of memories. Automatic, personal, and reversible saving leaves the final say with the owner.
 
 ```mermaid
 flowchart LR
-    A["📝 Candidate private record"]:::candidate
-    B["📦 Staged"]:::staged
-    C["🧾 Provenance review"]:::review
-    D["🛡️ Consent + scope + ownership<br/>+ time + policy"]:::authority
-    E["✅ Eligible for explicit promotion"]:::eligible
-    F["🔒 Controlled promotion"]:::promote
-    G["💾 Durable private memory"]:::memory
+    A["👤 Signed-in person"]:::p --> B["💬 Question"]:::q --> C{"Memories on?"}:::g
+    C -- "Yes" --> D["💾 Saved word for word<br/>for the author alone"]:::m
+    C -- "No" --> E["⛔ Not saved"]:::s
+    D --> F["🗑️ Owner may delete it"]:::o
 
-    X["⛔ Remain staged / reject / expire"]:::stop
-
-    A --> B --> C --> D
-    D -- "Pass" --> E --> F --> G
-    D -- "Fail / incomplete" --> X
-
-    classDef candidate fill:#dbeafe,stroke:#2563eb,color:#172554,stroke-width:2px;
-    classDef staged fill:#ddd6fe,stroke:#7c3aed,color:#3b0764,stroke-width:2px;
-    classDef review fill:#fde68a,stroke:#ca8a04,color:#713f12,stroke-width:2px;
-    classDef authority fill:#fed7aa,stroke:#ea580c,color:#7c2d12,stroke-width:2px;
-    classDef eligible fill:#a7f3d0,stroke:#059669,color:#064e3b,stroke-width:2px;
-    classDef promote fill:#22c55e,stroke:#166534,color:#ffffff,stroke-width:2px;
-    classDef memory fill:#14b8a6,stroke:#115e59,color:#ffffff,stroke-width:3px;
-    classDef stop fill:#fecaca,stroke:#dc2626,color:#7f1d1d,stroke-width:2px;
+    classDef p fill:#ec4899,stroke:#9d174d,color:#ffffff,stroke-width:2px;
+    classDef q fill:#0ea5e9,stroke:#075985,color:#ffffff,stroke-width:2px;
+    classDef g fill:#fde68a,stroke:#ca8a04,color:#713f12,stroke-width:2px;
+    classDef m fill:#14b8a6,stroke:#115e59,color:#ffffff,stroke-width:2px;
+    classDef s fill:#fecaca,stroke:#dc2626,color:#7f1d1d,stroke-width:2px;
+    classDef o fill:#ddd6fe,stroke:#7c3aed,color:#3b0764,stroke-width:2px;
 ```
+
+---
+
+# 🔏 Using a memory
+
+Using a memory takes a close match, a fresh signature, and a last check. ALLIS compares the question with the owner's memories by meaning. Only memories near the subject go forward, up to eight at a time. The owner's browser signs for the question and the exact records without an extra step. A separate approver checks the signature and releases the records once.
+
+The 21 models see the records for the one question and for no other person. A last check holds the answer back if the owner signs out, turns memories off, or deletes a record in use. Close match, fresh signature, and last check guard every use.
+
+| Rule | Status |
+|---|---|
+| Only the owner's memories reach the models | Proven in the model · compared with the programs |
+| One signature, one use | Proven in the model · compared with the programs |
+| A deleted memory does not return by itself | Proven in the model · compared with the programs |
+| A question on its way in as memories turn off | May still be saved for its author |
+| The administrator of the computer | Can reach the stored files, because the rules govern accounts and programs |
+
+[Memory path proof](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/tree/main/source/r0227-memory-path)
 
 ---
 

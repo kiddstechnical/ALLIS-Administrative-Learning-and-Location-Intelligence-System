@@ -7,7 +7,7 @@
 <br>
 
 ![Allis](https://img.shields.io/badge/ALLIS-LIVE_ON_LOCAL_COMPUTER-22c55e?style=for-the-badge)
-![Lean](https://img.shields.io/badge/LEAN-694_STATED_THEOREMS-7c3aed?style=for-the-badge)
+![Lean](https://img.shields.io/badge/LEAN-729_STATED_THEOREMS-7c3aed?style=for-the-badge)
 ![Rebuild](https://img.shields.io/badge/REBUILD-PASS_ON_GITHUB-22c55e?style=for-the-badge)
 ![Dgm](https://img.shields.io/badge/DGM-HALTED-f59e0b?style=for-the-badge)
 ![System Proven](https://img.shields.io/badge/SYSTEM_PROVEN-NO-64748b?style=for-the-badge)
@@ -24,7 +24,7 @@
 
 ALLIS is an administrative intelligence system built on place, evidence, and permission. Every place carries its own history, people, and rules, so an answer for one county may be wrong for the next. ALLIS keeps the location beside the information to protect its meaning. Evidence shows where a claim begins and how far it can travel. Each record names its source, its date, and its limits.
 
-Permission decides who may use the information and for what purpose. A person may sign in and still need separate approval to open a private memory. Place, evidence, and permission together form the foundation of ALLIS.
+Permission decides who may use the information and for what purpose. A person's saved memories serve only their owner, and one switch turns them off. Place, evidence, and permission together form the foundation of ALLIS.
 
 ---
 
@@ -121,13 +121,13 @@ flowchart TB
     classDef qualified fill:#16a34a,stroke:#166534,color:#ffffff,stroke-width:2px;
 ```
 
-[Activation record](acceptance/closeout/r0222-production-activation.md) · [Conversational boundary](architecture/conversational-frontdoor/conversational-frontdoor-boundary.md) · [Gateway to synthesis](correspondence/conversational-path/gateway-to-synthesis.md)
+[Live release](acceptance/closeout/r0227-live-release.md) · [Conversational boundary](architecture/conversational-frontdoor/conversational-frontdoor-boundary.md) · [Gateway to synthesis](correspondence/conversational-path/gateway-to-synthesis.md)
 
 ---
 
 # 👤 Private and public information
 
-ALLIS protects information by sorting it, asking permission, and controlling what becomes public. Information about people falls into three tiers: SECRET, PRIVATE, and PUBLIC. Exact home locations stay in the SECRET tier. Reading private memory requires permission with a clear purpose. A one-time permission closes after a single use.
+ALLIS protects information by sorting it, asking permission, and controlling what becomes public. Information about people falls into three tiers: SECRET, PRIVATE, and PUBLIC. Exact home locations stay in the SECRET tier. ALLIS saves each question for the person who asks it and may use it in later answers to the same person. Every use needs a fresh signature from the owner's browser, and the owner can delete a memory or turn memories off.
 
 Publishing requires review and approval before a record reaches a read-only page. Public pages offer no route back into the private system. Sorting, permission, and careful publishing keep information in its proper place.
 
@@ -199,7 +199,7 @@ flowchart BT
 
 # 🟪 Mathematical evidence
 
-The mathematics behind ALLIS is checked, public, and limited. Lean, a program for checking proofs, accepts all 694 distinct stated theorems. A GitHub computer rebuilds the complete set with the same results. The original files are available in a public repository. The [public run](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/actions/runs/52047642270) lets any reader see the outcome.
+The mathematics behind ALLIS is checked, public, and limited. Lean, a program for checking proofs, accepts all 729 distinct stated theorems. A GitHub computer rebuilds the complete set with the same results. The original files are available in a public repository. The [public run](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/actions/runs/52303900054) lets any reader see the outcome.
 
 The theorems describe rules under stated assumptions. They do not promise a correct answer every time, and an independent review remains open. Checked, public, and limited describes the mathematics fairly.
 
@@ -210,7 +210,8 @@ The theorems describe rules under stated assumptions. They do not promise a corr
 | **R3 · Hilbert separation** | Can static map data enter live conversation on its own? | [Fourteen principal results](formal-verification/hilbert-jcp-separation/theorem-registry.md) |
 | **H384 · Common carrier** | What shared space do the vectors live in? | [Twelve results](formal-verification/h384/theorem-registry.md) |
 | **H_people · Separate memories** | Can one person's memory overlap another's? | [Twenty-seven results](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/tree/main/source/r0222-h-people) |
-| **Complete project** | Where is each theorem? | [Inventory of 694](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/blob/main/theorems/december-inventory.md) |
+| **Memory path · Consent and removal** | Can a memory reach the models without its owner's signature? | [Thirty-five results](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/tree/main/source/r0227-memory-path) |
+| **Complete project** | Where is each theorem? | [Inventory of 729](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/blob/main/theorems/december-inventory.md) |
 
 ---
 
@@ -218,7 +219,7 @@ The theorems describe rules under stated assumptions. They do not promise a corr
 
 ALLIS brings together source code, proofs, and running programs, each with its own identity. Source code shows how a part is written. A commit number identifies one version of it. Proofs show which rules hold under stated conditions. Their files have fingerprints, so a changed file is easy to spot.
 
-Running programs show what operates today. The release has a fingerprint for its 607 files, and the [object registry](acceptance/baseline-object-registry.md) lists the older records. Code, proofs, and programs stay separate, yet together they describe one system.
+Running programs show what operates today. The release has a fingerprint for its 616 files, and the [object registry](acceptance/baseline-object-registry.md) lists the older records. Code, proofs, and programs stay separate, yet together they describe one system.
 
 ```mermaid
 flowchart TB
@@ -230,8 +231,8 @@ flowchart TB
     R2["🟪 Lean R2<br/>conversational admission"]:::lean
     R3["🟪 Lean R3<br/>Hilbert/JCP separation"]:::lean
 
-    FE["🟢 Release R0222<br/>December program files"]:::runtime
-    GW["🧮 Lean project<br/>694 stated theorems"]:::runtime
+    FE["🟢 Release R0227<br/>December program files"]:::runtime
+    GW["🧮 Lean project<br/>729 stated theorems"]:::runtime
 
     P["🌐 Step 17<br/>publication reference set"]:::pub
 
@@ -274,11 +275,11 @@ Partners bring knowledge, equipment, and care. ALLIS, Ms. Allis, and MountainSha
 |---|---|
 | Whole-system proof | Not claimed · `SYSTEM_PROVEN=NO` |
 | Answer accuracy in every case | Not claimed |
-| Public access to the December release | Not available |
-| Automatic restart after a power loss | Not available |
+| Public access to the December release | Not available · accounts by invitation on the local computer |
+| Automatic restart after a power loss | Not available · the owner starts ALLIS |
 | DGM | Halted |
 | Live H_geo in conversation | Not active |
-| H_people geometry in the running system | Not used · the design is proven in Lean |
+| H_people geometry in the running system | Not used · saved memories are governed records |
 | Automated web research | Planned |
 | Independent human review | Open |
 

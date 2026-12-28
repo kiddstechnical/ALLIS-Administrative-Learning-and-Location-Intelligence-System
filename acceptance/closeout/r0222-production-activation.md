@@ -6,7 +6,7 @@
 
 <br>
 
-![R0222](https://img.shields.io/badge/R0222-LIVE-22c55e?style=for-the-badge)
+![R0222](https://img.shields.io/badge/R0222-REPLACED_BY_R0227-64748b?style=for-the-badge)
 ![Acceptance](https://img.shields.io/badge/ACCEPTANCE-3_OF_3-22c55e?style=for-the-badge)
 ![Files](https://img.shields.io/badge/FILES-607_OF_607-7c3aed?style=for-the-badge)
 ![Dgm](https://img.shields.io/badge/DGM-HALTED-f59e0b?style=for-the-badge)
@@ -17,6 +17,10 @@
 **Kidd's Technical Services · ALLIS**
 
 </div>
+
+---
+
+**Status:** R0222 is a dated record. The running release is [R0227](r0227-live-release.md).
 
 ---
 

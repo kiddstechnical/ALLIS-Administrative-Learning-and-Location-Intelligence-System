@@ -7,7 +7,7 @@
 <br>
 
 ![Chapters](https://img.shields.io/badge/CHAPTERS-55_AND_APPENDIX_A-7c3aed?style=for-the-badge)
-![R0222](https://img.shields.io/badge/R0222-LIVE_LOCALLY-22c55e?style=for-the-badge)
+![R0227](https://img.shields.io/badge/R0227-LIVE_LOCALLY-22c55e?style=for-the-badge)
 ![System Proven](https://img.shields.io/badge/SYSTEM_PROVEN-NO-64748b?style=for-the-badge)
 
 <br>
@@ -56,7 +56,7 @@ flowchart TB
 | [Chapter 9](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/09-darwin-godel-machines.md) | Darwin-Gödel Machines | DGM is halted |
 | [Chapter 11](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/11-Gateway%20and%20Orchestration%20of%20the%20LLM%20Fabric.md) | Gateway and many models | 21 models and one separate writer |
 | [Chapter 45](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/45-H_geo%20%E2%80%94%20The%20Spatial%20Hilbert%20Body%20of%20H_App.md) | H_geo and spatial meaning | Outside live conversation |
-| [Chapter 50](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/50-Per-User%20Direct%20Sum%20Decomposition%20of%20Conversational%20Memory.md) | Separate memory for each person | Private memory needs permission · [geometry proven as a design](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/tree/main/source/r0222-h-people) |
+| [Chapter 50](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/50-Per-User%20Direct%20Sum%20Decomposition%20of%20Conversational%20Memory.md) | Separate memory for each person | Memories belong to one person · [memory path](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/tree/main/source/r0227-memory-path) · [geometry proven as a design](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/tree/main/source/r0222-h-people) |
 | [Chapter 53](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/53-The%20Spacetime%20Contract.md) | Place and time as conditions | Not a claim about the live release |
 | [Chapter 55](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/55%20%E2%80%94%20Coupled%20Linear%20and%20Cyclic%20Time.md) | Linear and cyclic time | Research proposal |
 | [Appendix A](https://github.com/H4HWV2011/msjarvis-public-docs/blob/64587cb5ae6944dd2d11e2eaaedead3831095336/thesis/Appendix%20A%20-%20Governed%20State%20Mathematics.md) | Ten conditions for governed records | Earlier database research |

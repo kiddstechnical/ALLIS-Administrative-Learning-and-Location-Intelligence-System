@@ -28,7 +28,7 @@ The boundary shows where the domain may operate. None of the named domains enter
 |---|---|---|
 | `H_geo` | Geographic and spatial information | No |
 | `H_p` | Civic information in a separate service | No |
-| `H_people` | Protected information about people | No |
+| `H_people` | Protected information about people | Owner's own records, beside the packet |
 | `H_commons` | Community information | No |
 | `H_App` | Application information | No |
 | `H_civic` | Civic label awaiting review | No |

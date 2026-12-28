@@ -28,7 +28,7 @@ The Gateway receives the identity but does not treat it as an instruction. The m
 
 # 🔄 The December release
 
-The December release keeps the identity rule, matches its own files, and still needs a detailed comparison. The server remains the source of identity. A person cannot choose another identity through the browser. All 607 installed files match the approved release. Their fingerprints differ from those of the October programs.
+The December release keeps the identity rule, matches its own files, and still needs a detailed comparison. The server remains the source of identity. A person cannot choose another identity through the browser. All 616 installed files match the approved release. Their fingerprints differ from those of the October programs.
 
 A line-by-line comparison with the R2 record remains separate work. Any change to sign-in or the Gateway calls for another check. A steady rule, matching files, and an open comparison describe December fairly.
 

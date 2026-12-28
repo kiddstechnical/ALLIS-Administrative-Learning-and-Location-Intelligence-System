@@ -91,7 +91,7 @@ flowchart TB
 
 # 🧭 Records in this folder
 
-The records in this folder have a subject, a date, and a limit. Each record follows one path, such as identity or publication. Its title names the subject. Many matches belong to October programs. The December release has a match for all 607 files, but its links to older rules need separate review.
+The records in this folder have a subject, a date, and a limit. Each record follows one path, such as identity or publication. Its title names the subject. Many matches belong to October programs. The December release has a match for all 616 files, but its links to older rules need separate review.
 
 A changed file ends the earlier match. The older record then becomes history rather than a present fact. Subject, date, and limit tell a reader how to use each record.
 

@@ -26,7 +26,8 @@ The limits show what the project leaves open. Closed never means the whole syste
 
 | Record | Result |
 |---|---|
-| [R0222 activation](r0222-production-activation.md) | Live on a local computer |
+| [R0227 live release](r0227-live-release.md) | Live on a local computer |
+| [R0222 activation](r0222-production-activation.md) | Replaced by R0227 |
 | [Workstream F](workstream-f-close.md) | Closed · 5 of 5 |
 | [DGM Step 12](dgm-step12-close.md) | Closed with 8 limits · DGM halted |
 | [DGM match review](post-a8-dgm-correspondence-close.md) | 11 of 11 source files match at the recorded date |

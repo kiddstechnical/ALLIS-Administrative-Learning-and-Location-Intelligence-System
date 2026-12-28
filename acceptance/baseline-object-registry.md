@@ -26,9 +26,11 @@ A new record joins the list without erasing an older one. A county map book work
 
 | ID | Record | State |
 |---|---|---|
-| `OBJ-R0222` | December production release | Live on a local computer |
+| `OBJ-R0227` | December production release | Live on a local computer |
+| `OBJ-R0222` | First December release | Replaced by R0227 |
 | `OBJ-LEAN667` | December Lean project | Pass · rebuilt on GitHub |
 | `OBJ-HPEOPLE` | H_people proof · 27 stated theorems | Pass · rebuilt on GitHub |
+| `OBJ-MEMORY` | Memory path proof · 35 stated theorems | Pass · rebuilt on GitHub |
 | `OBJ-F01` | Workstream F source | Closed |
 | `OBJ-A501` | A5 source and proof area | Identified |
 | `OBJ-D1201` | DGM Step 12 source | Closed · DGM halted |

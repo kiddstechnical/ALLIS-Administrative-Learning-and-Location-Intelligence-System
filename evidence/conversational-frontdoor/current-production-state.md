@@ -20,9 +20,9 @@
 
 # 💬 The December release
 
-The December front door is local, tested, and careful with private memory. It answers signed-in questions on one computer. The public cannot reach it. Three acceptance questions pass, and nine program parts run together. All 607 program files match the approved release.
+The December front door is local, tested, and careful with private memory. It answers signed-in questions on one computer. The public cannot reach it. Three acceptance questions pass, and nine main program parts run together. All 616 program files match the approved release.
 
-One test question opens private memory with a one-time permission. Ordinary questions leave private memory closed. Local, tested, and careful describe the front door in December.
+One test question opens a saved memory with a one-time permission. Ordinary questions use only the signed-in person's own memories. Local, tested, and careful describe the front door in December.
 
 ---
 
@@ -57,7 +57,7 @@ An older version stays in storage for recovery. Keeping it is a safety measure a
 | Server closing manifest | `37b1811a20107c08a0d1eb11c9d0e10a69fcec3e8bc7589f203d9c006d3461f6` |
 | Earlier Gateway image kept for recovery | `d52c4a716d491158c66240251c7e158752c2c9afa0a03afaffd9ed747bf2107b` |
 
-[Activation record](../../acceptance/closeout/r0222-production-activation.md) · [Gateway to answer](../../correspondence/conversational-path/gateway-to-synthesis.md)
+[Live release](../../acceptance/closeout/r0227-live-release.md) · [Gateway to answer](../../correspondence/conversational-path/gateway-to-synthesis.md)
 
 ---
 
