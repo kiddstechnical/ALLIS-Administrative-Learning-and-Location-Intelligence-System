@@ -64,7 +64,7 @@ flowchart TB
 
 # 🟢 The running release
 
-The December release has limits in access, testing, and mathematics. It answers signed-in questions on a local computer and does not serve the public. It also does not restart on its own. The waiting line passes a trial with substitute models. Heavy use by many people remains untested.
+The December release has limits in access, testing, and mathematics. It answers invited, signed-in people and does not take questions from the public. After a power loss, it waits for the owner to start it. The waiting line passes a trial with substitute models. Heavy use by many people remains untested.
 
 The proofs cover rules and not every line of code. DGM is halted, H_geo stays outside live conversation, and the H_people geometry covers a design rather than the running system. Access, testing, and mathematics all leave room for more work.
 

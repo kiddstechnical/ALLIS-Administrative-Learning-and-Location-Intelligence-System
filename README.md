@@ -7,7 +7,7 @@
 <br>
 
 ![Allis](https://img.shields.io/badge/ALLIS-LIVE_ON_LOCAL_COMPUTER-22c55e?style=for-the-badge)
-![Lean](https://img.shields.io/badge/LEAN-729_STATED_THEOREMS-7c3aed?style=for-the-badge)
+![Lean](https://img.shields.io/badge/LEAN-772_STATED_THEOREMS-7c3aed?style=for-the-badge)
 ![Rebuild](https://img.shields.io/badge/REBUILD-PASS_ON_GITHUB-22c55e?style=for-the-badge)
 ![Dgm](https://img.shields.io/badge/DGM-HALTED-f59e0b?style=for-the-badge)
 ![System Proven](https://img.shields.io/badge/SYSTEM_PROVEN-NO-64748b?style=for-the-badge)
@@ -121,7 +121,7 @@ flowchart TB
     classDef qualified fill:#16a34a,stroke:#166534,color:#ffffff,stroke-width:2px;
 ```
 
-[Live release](acceptance/closeout/r0227-live-release.md) · [Conversational boundary](architecture/conversational-frontdoor/conversational-frontdoor-boundary.md) · [Gateway to synthesis](correspondence/conversational-path/gateway-to-synthesis.md)
+[Live release](acceptance/closeout/r0232-live-release.md) · [Conversational boundary](architecture/conversational-frontdoor/conversational-frontdoor-boundary.md) · [Gateway to synthesis](correspondence/conversational-path/gateway-to-synthesis.md)
 
 ---
 
@@ -199,7 +199,7 @@ flowchart BT
 
 # 🟪 Mathematical evidence
 
-The mathematics behind ALLIS is checked, public, and limited. Lean, a program for checking proofs, accepts all 729 distinct stated theorems. A GitHub computer rebuilds the complete set with the same results. The original files are available in a public repository. The [public run](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/actions/runs/52303900054) lets any reader see the outcome.
+The mathematics behind ALLIS is checked, public, and limited. Lean, a program for checking proofs, accepts all 772 distinct stated theorems. A GitHub computer rebuilds the complete set with the same results. The original files are available in a public repository. The [public run](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/actions/runs/52575903147) lets any reader see the outcome.
 
 The theorems describe rules under stated assumptions. They do not promise a correct answer every time, and an independent review remains open. Checked, public, and limited describes the mathematics fairly.
 
@@ -211,7 +211,8 @@ The theorems describe rules under stated assumptions. They do not promise a corr
 | **H384 · Common carrier** | What shared space do the vectors live in? | [Twelve results](formal-verification/h384/theorem-registry.md) |
 | **H_people · Separate memories** | Can one person's memory overlap another's? | [Twenty-seven results](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/tree/main/source/r0222-h-people) |
 | **Memory path · Consent and removal** | Can a memory reach the models without its owner's signature? | [Thirty-five results](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/tree/main/source/r0227-memory-path) |
-| **Complete project** | Where is each theorem? | [Inventory of 729](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/blob/main/theorems/december-inventory.md) |
+| **Memory sync · Two copies** | Can a deleted memory return by itself? | [Forty-three results](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/tree/main/source/r0232-memory-sync) |
+| **Complete project** | Where is each theorem? | [Inventory of 772](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/blob/main/theorems/december-inventory.md) |
 
 ---
 
@@ -219,7 +220,7 @@ The theorems describe rules under stated assumptions. They do not promise a corr
 
 ALLIS brings together source code, proofs, and running programs, each with its own identity. Source code shows how a part is written. A commit number identifies one version of it. Proofs show which rules hold under stated conditions. Their files have fingerprints, so a changed file is easy to spot.
 
-Running programs show what operates today. The release has a fingerprint for its 616 files, and the [object registry](acceptance/baseline-object-registry.md) lists the older records. Code, proofs, and programs stay separate, yet together they describe one system.
+Running programs show what operates today. The release has a fingerprint for its 618 files, and the [object registry](acceptance/baseline-object-registry.md) lists the older records. Code, proofs, and programs stay separate, yet together they describe one system.
 
 ```mermaid
 flowchart TB
@@ -231,8 +232,8 @@ flowchart TB
     R2["🟪 Lean R2<br/>conversational admission"]:::lean
     R3["🟪 Lean R3<br/>Hilbert/JCP separation"]:::lean
 
-    FE["🟢 Release R0227<br/>December program files"]:::runtime
-    GW["🧮 Lean project<br/>729 stated theorems"]:::runtime
+    FE["🟢 Release R0232<br/>December program files"]:::runtime
+    GW["🧮 Lean project<br/>772 stated theorems"]:::runtime
 
     P["🌐 Step 17<br/>publication reference set"]:::pub
 
@@ -275,7 +276,7 @@ Partners bring knowledge, equipment, and care. ALLIS, Ms. Allis, and MountainSha
 |---|---|
 | Whole-system proof | Not claimed · `SYSTEM_PROVEN=NO` |
 | Answer accuracy in every case | Not claimed |
-| Public access to the December release | Not available · accounts by invitation on the local computer |
+| Public access to the December release | Website open at [allis.pro](https://allis.pro) · accounts by invitation |
 | Automatic restart after a power loss | Not available · the owner starts ALLIS |
 | DGM | Halted |
 | Live H_geo in conversation | Not active |

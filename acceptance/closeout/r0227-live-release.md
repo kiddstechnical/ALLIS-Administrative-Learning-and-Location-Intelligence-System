@@ -1,12 +1,12 @@
 <div align="center">
 
-# ALLIS — R0227 Live Release
+# ALLIS — R0227 Release
 
-### The local release in operation since December 28, 2026
+### The December 28, 2026 local release
 
 <br>
 
-![R0227](https://img.shields.io/badge/R0227-LIVE-22c55e?style=for-the-badge)
+![R0227](https://img.shields.io/badge/R0227-REPLACED_BY_R0232-64748b?style=for-the-badge)
 ![Acceptance](https://img.shields.io/badge/ACCEPTANCE-3_OF_3-22c55e?style=for-the-badge)
 ![Files](https://img.shields.io/badge/FILES-616_OF_616-7c3aed?style=for-the-badge)
 ![Dgm](https://img.shields.io/badge/DGM-HALTED-f59e0b?style=for-the-badge)
@@ -17,6 +17,10 @@
 **Kidd's Technical Services · ALLIS**
 
 </div>
+
+---
+
+**Status:** R0227 is a dated record. The running release is [R0232](r0232-live-release.md).
 
 ---
 

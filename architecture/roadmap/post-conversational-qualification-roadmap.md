@@ -20,16 +20,16 @@
 
 # 🛣️ Where things stand
 
-The roadmap begins with a live release, a public proof record, and a short list of practical needs. ALLIS runs on a local computer and answers signed-in questions. Its files match the approved release. The mathematics is public and rebuilt on a second computer. An independent review by a person remains open.
+The roadmap begins with a live release, a public proof record, and a short list of practical needs. ALLIS runs on one computer and answers signed-in people at allis.pro. Its files match the approved release. The mathematics is public and rebuilt on a second computer. An independent review by a person remains open.
 
-Daily use still needs online access, a start after a power loss, and more people testing. Each change creates a new release and a new acceptance test. Live service, public proof, and practical needs mark the starting line.
+Daily use still needs invited people, a start after a power loss, and a test with a crowd. Each change creates a new release and a new acceptance test. Live service, public proof, and practical needs mark the starting line.
 
 | Near-term work | Status |
 |---|---|
-| Start after an ordinary computer restart | Automatic |
+| Start after an ordinary computer restart | Set up · awaiting a full test |
 | Start after a power loss | Done by the owner |
 | Saved memories for each person | Live |
-| Online access | Open |
+| Website at allis.pro | Open to read · accounts by invitation |
 | Independent review of the proofs | Open |
 
 ---
@@ -42,7 +42,7 @@ Controlled change comes last because it should rest on settled rules. DGM is hal
 
 | Phase | Subject | Status |
 |---:|---|---|
-| 1 | Conversational front door | Live locally |
+| 1 | Conversational front door | Live at allis.pro |
 | 2 | Review of each Hilbert domain | Open |
 | 3 | Links between domains and the Gateway | Open |
 | 4 | H384 and typed projection rules | H384 adopted · projection rules modeled, not active |

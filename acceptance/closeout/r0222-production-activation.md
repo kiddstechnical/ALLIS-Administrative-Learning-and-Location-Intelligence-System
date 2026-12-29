@@ -20,7 +20,7 @@
 
 ---
 
-**Status:** R0222 is a dated record. The running release is [R0227](r0227-live-release.md).
+**Status:** R0222 is a dated record. The running release is [R0232](r0232-live-release.md).
 
 ---
 

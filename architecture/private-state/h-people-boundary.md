@@ -172,10 +172,11 @@ The 21 models see the records for the one question and for no other person. A la
 | Only the owner's memories reach the models | Proven in the model · compared with the programs |
 | One signature, one use | Proven in the model · compared with the programs |
 | A deleted memory does not return by itself | Proven in the model · compared with the programs |
-| A question on its way in as memories turn off | May still be saved for its author |
-| The administrator of the computer | Can reach the stored files, because the rules govern accounts and programs |
+| A question on its way in as memories turn off | Not saved after the switch turns off |
+| A repair of the two stored copies touches one person alone | Proven in the model · compared with the programs |
+| The administrator of the computer | Can reach the stored files, though the saved words are encrypted · the working memory stays open to an administrator |
 
-[Memory path proof](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/tree/main/source/r0227-memory-path)
+[Memory path proof](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/tree/main/source/r0227-memory-path) · [Memory sync proof](https://github.com/kiddstechnical/Administrative-Learning-Location-Intelligence-System-Lean/tree/main/source/r0232-memory-sync)
 
 ---
 
